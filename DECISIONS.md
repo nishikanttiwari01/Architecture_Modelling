@@ -480,6 +480,18 @@ Use the format below for all material decisions. Do not delete superseded decisi
 - **Related chapters/files:** Chapters 14 and 33 to 36, `GLOSSARY.md`, `DIAGRAM_REGISTER.md`, Horizon Bank capabilities and `FIG-35-01` assets.
 - **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
 
+## DEC-044: Create BIAN Business Scenarios event-first with complementary local views
+
+- **Status:** Proposed
+- **Date:** 2026-07-12
+- **Decision:** Frame a local business event and outcomes before selecting candidate BIAN responsibilities, then keep the logical interaction view separate from human, BPMN, decision and implementation views.
+- **Context:** Chapter 36 must make Business Scenarios practical without presenting reference interactions as prescribed Horizon Bank workflow or deployment.
+- **Alternatives considered:** Start with Service Domain labels; use Service Domains as BPMN lanes; combine logical and technical interactions in one diagram.
+- **Reason:** Event-first framing exposes business purpose, while complementary views retain the semantics and evidence each stakeholder needs.
+- **Consequences:** `FIG-36-01` shows a governed feedback method. Candidate mappings are versioned and many-to-many; no Service Domain automatically becomes a process step, application or microservice.
+- **Related chapters/files:** Chapters 34 to 42, BIAN research notes and `FIG-36-01` assets.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending author approval.
+
 ## Decision template
 
 ```markdown

@@ -1,5 +1,7 @@
 # Changelog
 
+- Completed Chapter 36, *Creating BIAN-Aligned Business Scenarios*, with an event-first scenario method, interaction levels, human work, decisions, technical exchanges, events, controls, governance and reusable template.
+- Added and visually reviewed `FIG-36-01` at native 566 by 712 pixels; added four reviews, the quality gate, glossary definition and proposed `DEC-044`. Existing registered official BIAN and OMG sources were sufficient.
 - Completed Chapter 35, *Modelling Bank Value Streams with BIAN*, with a value-stream definition method, full-bank portfolio, six banking examples, capability and candidate BIAN mapping guidance, governance, measures, exercise and review checklist.
 - Added, rendered and visually inspected corrected `FIG-35-01` at native 690 by 814 pixels after its separate specification checkpoint; distinct row-aligned bands separate stages, capabilities and candidate BIAN analysis, and the figure remains at `Review`.
 - Added four Chapter 35 review passes, its quality gate, value-stream glossary terms and proposed decision `DEC-043`. Existing official Open Group and BIAN sources were sufficient, so no new source note was required.

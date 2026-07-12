@@ -54,7 +54,7 @@
 | 33 | Defining the Full Banking Operating Model | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-33-01` at Review; accept or revise `DEC-041` |
 | 34 | Complete Bank Business Process Architecture | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-34-01` at Review; accept or revise `DEC-042` |
 | 35 | Modelling Bank Value Streams with BIAN | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-35-01` at Review; accept or revise `DEC-043` |
-| 36 | Creating BIAN-Aligned Business Scenarios | Planned | 0 | 0 | 0 | 0 | 0 | — |
+| 36 | Creating BIAN-Aligned Business Scenarios | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-36-01` at Review; accept or revise `DEC-044` |
 | 37 | Practical Scenario 1: Customer Onboarding | Planned | 0 | 0 | 0 | 0 | 0 | — |
 | 38 | Practical Scenario 2: Open a Current Account | Planned | 0 | 0 | 0 | 0 | 0 | — |
 | 39 | Practical Scenario 3: Execute a Cross-Border Payment | Planned | 0 | 0 | 0 | 0 | 0 | — |
@@ -180,4 +180,6 @@ Chapter 34, **Complete Bank Business Process Architecture**, is `Ready for Autho
 
 Chapter 35, **Modelling Bank Value Streams with BIAN**, is `Ready for Author Approval`. It defines a full-bank value-stream portfolio and detailed customer-acquisition cross-map while keeping stakeholder value, capabilities, processes, journeys and candidate BIAN responsibilities distinct. `FIG-35-01` remains at `Review`, not `Approved`. `DEC-043` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-12.
 
-Last updated: 2026-07-12 (Chapter 35 completed)
+Chapter 36, **Creating BIAN-Aligned Business Scenarios**, is `Ready for Author Approval`. It defines a reusable event-first method for candidate BIAN interactions and complementary human, process, decision and implementation views. `FIG-36-01` remains at `Review`; `DEC-044` remains `Proposed`. Four reviews and the gate completed on 2026-07-12.
+
+Last updated: 2026-07-12 (Chapter 36 completed)

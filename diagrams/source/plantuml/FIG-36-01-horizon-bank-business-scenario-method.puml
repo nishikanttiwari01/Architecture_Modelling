@@ -1,0 +1,36 @@
+@startuml
+title Horizon Bank BIAN Business Scenario method
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam ArrowFontSize 11
+skinparam shadowing false
+skinparam ranksep 14
+skinparam rectangle {
+  BackgroundColor #F8FAFC
+  BorderColor #334155
+  FontColor #0F172A
+  RoundCorner 8
+}
+
+rectangle "1  FRAME\nBusiness objective | trigger | outcomes | scope\nExample: onboarding possible screening match" as FRAME #E0F2FE
+rectangle "2  NARRATE\nPlain-language main and alternative outcomes\nNo applications or protocols" as NARRATE
+rectangle "3  ASSESS BIAN 14.0\nCandidate Service Domains | responsibilities\nInteraction intent | rationale | gaps" as ASSESS #F1F5F9
+rectangle "4  MODEL LOGICAL INTERACTIONS\nArchetypal Business Scenario\nCandidate and many-to-many mappings" as SCENARIO #DBEAFE
+rectangle "5  ADD COMPLEMENTARY VIEWS\nPeople | BPMN process | DMN decisions\nApplications | interfaces | events | data | controls" as VIEWS #FEF3C7
+rectangle "6  VALIDATE\nBIAN source version | banking review\nLocal evidence | ownership | alternatives" as VALIDATE #DCFCE7
+rectangle "7  RECORD AND GOVERN\nScenario record | links | decisions | open gaps\nReview cycle and change impact" as RECORD #F3E8FF
+
+FRAME -down-> NARRATE : frames
+NARRATE -down-> ASSESS : derives candidate responsibilities
+ASSESS -down-> SCENARIO : models logical interactions
+SCENARIO -down-> VIEWS : is complemented by
+VIEWS -down-> VALIDATE : is validated against
+VALIDATE -down-> RECORD : records
+RECORD -left-> FRAME : feeds back
+
+note bottom
+  A Business Scenario is not a prescribed BPMN process or implementation.
+  A Service Domain is not a process step, team, application or microservice.
+end note
+@enduml

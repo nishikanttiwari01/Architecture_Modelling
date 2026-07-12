@@ -8,6 +8,7 @@ This file controls terminology across the manuscript. Add a term when it first b
 | Business Area | Broad grouping used to organise the BIAN Service Landscape. | Do not assume it is an organisational division. |
 | Business Domain | Focused grouping within a BIAN Business Area. | Use as a navigation grouping, not an application boundary. |
 | Service Operation | Logical business service exposed by a Service Domain. | Do not equate it automatically with a physical endpoint or topic. |
+| BIAN Business Scenario | An archetypal example of selected Service Domains interacting in response to a business event. | Not a prescribed bank process, customer journey or technical sequence; record BIAN version and local adaptation. |
 | Semantic API | Interface reference whose operations and information have consistent banking meaning. | Physical protocol and operational design remain implementation choices. |
 | Operating model | A governed set of connected models explaining how an organisation creates outcomes through capabilities, processes, responsibilities, people, information, technology, controls and measures. | Do not present one organisation chart or architecture diagram as the complete operating model. |
 | Traceability register | A governed record of qualified links between model elements, including scope, owner, version, rationale and evidence. | Prefer precise relationship verbs; do not imply unlike elements are equal. |
