@@ -1,0 +1,225 @@
+' Shared PlantUML visual language for the Part V full-bank diagram atlas.
+' Apply one semantic stereotype to every governed element. Keep the visible
+' stereotype or an equivalent text label so meaning survives greyscale output.
+
+' Palette tokens
+!define PART_V_BACKGROUND #FFFFFF
+!define PART_V_TEXT #17212B
+!define PART_V_LINE #374151
+
+!define PART_V_BUSINESS #1F4E79
+!define PART_V_BUSINESS_FILL #D9E7F5
+!define PART_V_BUSINESS_TEXT #0B1F33
+
+!define PART_V_APPLICATION #007C83
+!define PART_V_APPLICATION_FILL #D9F0F0
+!define PART_V_APPLICATION_TEXT #073C3F
+
+!define PART_V_CONTROL #B36B00
+!define PART_V_CONTROL_FILL #FFF0CC
+!define PART_V_CONTROL_TEXT #4D2C00
+
+!define PART_V_INFORMATION #6B4C9A
+!define PART_V_INFORMATION_FILL #ECE4F4
+!define PART_V_INFORMATION_TEXT #2F1D45
+
+!define PART_V_EXTERNAL #5F6368
+!define PART_V_EXTERNAL_FILL #ECEFF1
+!define PART_V_EXTERNAL_TEXT #25282B
+
+!define PART_V_EXCEPTION #B3261E
+!define PART_V_EXCEPTION_FILL #F8DDDA
+!define PART_V_EXCEPTION_TEXT #4A0D09
+
+' Canvas, typography and relationship defaults
+skinparam backgroundColor PART_V_BACKGROUND
+skinparam shadowing false
+skinparam roundCorner 8
+skinparam defaultFontName Arial
+skinparam defaultFontSize 14
+skinparam defaultFontColor PART_V_TEXT
+skinparam titleFontName Arial
+skinparam titleFontSize 18
+skinparam titleFontStyle bold
+skinparam titleFontColor PART_V_TEXT
+skinparam captionFontName Arial
+skinparam captionFontSize 12
+skinparam captionFontColor PART_V_TEXT
+skinparam legendFontName Arial
+skinparam legendFontSize 12
+skinparam legendFontColor PART_V_TEXT
+skinparam noteFontName Arial
+skinparam noteFontSize 12
+skinparam noteFontColor PART_V_TEXT
+skinparam ArrowColor PART_V_LINE
+skinparam ArrowFontColor PART_V_TEXT
+skinparam ArrowFontName Arial
+skinparam ArrowFontSize 12
+skinparam ArrowThickness 1.5
+skinparam sequenceArrowThickness 1.5
+skinparam sequenceMessageAlign center
+skinparam linetype ortho
+skinparam nodesep 35
+skinparam ranksep 40
+
+' Base element treatment
+skinparam rectangleBorderColor PART_V_LINE
+skinparam rectangleBackgroundColor #F8FAFC
+skinparam rectangleFontColor PART_V_TEXT
+skinparam rectangleBorderThickness 1.5
+skinparam componentBorderColor PART_V_LINE
+skinparam componentBackgroundColor #F8FAFC
+skinparam componentFontColor PART_V_TEXT
+skinparam componentBorderThickness 1.5
+skinparam databaseBorderColor PART_V_LINE
+skinparam databaseBackgroundColor #F8FAFC
+skinparam databaseFontColor PART_V_TEXT
+skinparam databaseBorderThickness 1.5
+skinparam nodeBorderColor PART_V_LINE
+skinparam nodeBackgroundColor #F8FAFC
+skinparam nodeFontColor PART_V_TEXT
+skinparam nodeBorderThickness 1.5
+skinparam cloudBorderColor PART_V_LINE
+skinparam cloudBackgroundColor #F8FAFC
+skinparam cloudFontColor PART_V_TEXT
+skinparam queueBorderColor PART_V_LINE
+skinparam queueBackgroundColor #F8FAFC
+skinparam queueFontColor PART_V_TEXT
+skinparam artifactBorderColor PART_V_LINE
+skinparam artifactBackgroundColor #F8FAFC
+skinparam artifactFontColor PART_V_TEXT
+skinparam packageBorderColor PART_V_LINE
+skinparam packageBackgroundColor #F8FAFC
+skinparam packageFontColor PART_V_TEXT
+skinparam frameBorderColor PART_V_LINE
+skinparam frameBackgroundColor #F8FAFC
+skinparam frameFontColor PART_V_TEXT
+skinparam stateBorderColor PART_V_LINE
+skinparam stateBackgroundColor #F8FAFC
+skinparam stateFontColor PART_V_TEXT
+skinparam usecaseBorderColor PART_V_LINE
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam usecaseFontColor PART_V_TEXT
+skinparam actorBorderColor PART_V_LINE
+skinparam actorBackgroundColor #FFFFFF
+skinparam actorFontColor PART_V_TEXT
+skinparam participantBorderColor PART_V_LINE
+skinparam participantBackgroundColor #F8FAFC
+skinparam participantFontColor PART_V_TEXT
+skinparam participantBorderThickness 1.5
+skinparam NoteBackgroundColor #FFFBEA
+skinparam NoteBorderColor #6B7280
+
+' <<business>>: customer outcomes, business responsibilities and ownership
+skinparam rectangleBackgroundColor<<business>> PART_V_BUSINESS_FILL
+skinparam rectangleBorderColor<<business>> PART_V_BUSINESS
+skinparam rectangleFontColor<<business>> PART_V_BUSINESS_TEXT
+skinparam componentBackgroundColor<<business>> PART_V_BUSINESS_FILL
+skinparam componentBorderColor<<business>> PART_V_BUSINESS
+skinparam componentFontColor<<business>> PART_V_BUSINESS_TEXT
+skinparam packageBackgroundColor<<business>> PART_V_BUSINESS_FILL
+skinparam packageBorderColor<<business>> PART_V_BUSINESS
+skinparam packageFontColor<<business>> PART_V_BUSINESS_TEXT
+skinparam actorBackgroundColor<<business>> PART_V_BUSINESS_FILL
+skinparam actorBorderColor<<business>> PART_V_BUSINESS
+skinparam actorFontColor<<business>> PART_V_BUSINESS_TEXT
+skinparam participantBackgroundColor<<business>> PART_V_BUSINESS_FILL
+skinparam participantBorderColor<<business>> PART_V_BUSINESS
+skinparam participantFontColor<<business>> PART_V_BUSINESS_TEXT
+skinparam stateBackgroundColor<<business>> PART_V_BUSINESS_FILL
+skinparam stateBorderColor<<business>> PART_V_BUSINESS
+skinparam stateFontColor<<business>> PART_V_BUSINESS_TEXT
+
+' <<application>>: logical applications, software services and interfaces
+skinparam rectangleBackgroundColor<<application>> PART_V_APPLICATION_FILL
+skinparam rectangleBorderColor<<application>> PART_V_APPLICATION
+skinparam rectangleFontColor<<application>> PART_V_APPLICATION_TEXT
+skinparam componentBackgroundColor<<application>> PART_V_APPLICATION_FILL
+skinparam componentBorderColor<<application>> PART_V_APPLICATION
+skinparam componentFontColor<<application>> PART_V_APPLICATION_TEXT
+skinparam packageBackgroundColor<<application>> PART_V_APPLICATION_FILL
+skinparam packageBorderColor<<application>> PART_V_APPLICATION
+skinparam packageFontColor<<application>> PART_V_APPLICATION_TEXT
+skinparam participantBackgroundColor<<application>> PART_V_APPLICATION_FILL
+skinparam participantBorderColor<<application>> PART_V_APPLICATION
+skinparam participantFontColor<<application>> PART_V_APPLICATION_TEXT
+skinparam nodeBackgroundColor<<application>> PART_V_APPLICATION_FILL
+skinparam nodeBorderColor<<application>> PART_V_APPLICATION
+skinparam nodeFontColor<<application>> PART_V_APPLICATION_TEXT
+skinparam queueBackgroundColor<<application>> PART_V_APPLICATION_FILL
+skinparam queueBorderColor<<application>> PART_V_APPLICATION
+skinparam queueFontColor<<application>> PART_V_APPLICATION_TEXT
+
+' <<control>>: decisions, risk, compliance and control responsibilities
+skinparam rectangleBackgroundColor<<control>> PART_V_CONTROL_FILL
+skinparam rectangleBorderColor<<control>> PART_V_CONTROL
+skinparam rectangleFontColor<<control>> PART_V_CONTROL_TEXT
+skinparam componentBackgroundColor<<control>> PART_V_CONTROL_FILL
+skinparam componentBorderColor<<control>> PART_V_CONTROL
+skinparam componentFontColor<<control>> PART_V_CONTROL_TEXT
+skinparam packageBackgroundColor<<control>> PART_V_CONTROL_FILL
+skinparam packageBorderColor<<control>> PART_V_CONTROL
+skinparam packageFontColor<<control>> PART_V_CONTROL_TEXT
+skinparam participantBackgroundColor<<control>> PART_V_CONTROL_FILL
+skinparam participantBorderColor<<control>> PART_V_CONTROL
+skinparam participantFontColor<<control>> PART_V_CONTROL_TEXT
+skinparam stateBackgroundColor<<control>> PART_V_CONTROL_FILL
+skinparam stateBorderColor<<control>> PART_V_CONTROL
+skinparam stateFontColor<<control>> PART_V_CONTROL_TEXT
+
+' <<information>>: data, accounting, reconciliation and reporting
+skinparam rectangleBackgroundColor<<information>> PART_V_INFORMATION_FILL
+skinparam rectangleBorderColor<<information>> PART_V_INFORMATION
+skinparam rectangleFontColor<<information>> PART_V_INFORMATION_TEXT
+skinparam componentBackgroundColor<<information>> PART_V_INFORMATION_FILL
+skinparam componentBorderColor<<information>> PART_V_INFORMATION
+skinparam componentFontColor<<information>> PART_V_INFORMATION_TEXT
+skinparam databaseBackgroundColor<<information>> PART_V_INFORMATION_FILL
+skinparam databaseBorderColor<<information>> PART_V_INFORMATION
+skinparam databaseFontColor<<information>> PART_V_INFORMATION_TEXT
+skinparam packageBackgroundColor<<information>> PART_V_INFORMATION_FILL
+skinparam packageBorderColor<<information>> PART_V_INFORMATION
+skinparam packageFontColor<<information>> PART_V_INFORMATION_TEXT
+skinparam participantBackgroundColor<<information>> PART_V_INFORMATION_FILL
+skinparam participantBorderColor<<information>> PART_V_INFORMATION
+skinparam participantFontColor<<information>> PART_V_INFORMATION_TEXT
+
+' <<external>>: external parties, infrastructure and surrounding context
+skinparam rectangleBackgroundColor<<external>> PART_V_EXTERNAL_FILL
+skinparam rectangleBorderColor<<external>> PART_V_EXTERNAL
+skinparam rectangleFontColor<<external>> PART_V_EXTERNAL_TEXT
+skinparam componentBackgroundColor<<external>> PART_V_EXTERNAL_FILL
+skinparam componentBorderColor<<external>> PART_V_EXTERNAL
+skinparam componentFontColor<<external>> PART_V_EXTERNAL_TEXT
+skinparam packageBackgroundColor<<external>> PART_V_EXTERNAL_FILL
+skinparam packageBorderColor<<external>> PART_V_EXTERNAL
+skinparam packageFontColor<<external>> PART_V_EXTERNAL_TEXT
+skinparam actorBackgroundColor<<external>> PART_V_EXTERNAL_FILL
+skinparam actorBorderColor<<external>> PART_V_EXTERNAL
+skinparam actorFontColor<<external>> PART_V_EXTERNAL_TEXT
+skinparam participantBackgroundColor<<external>> PART_V_EXTERNAL_FILL
+skinparam participantBorderColor<<external>> PART_V_EXTERNAL
+skinparam participantFontColor<<external>> PART_V_EXTERNAL_TEXT
+skinparam nodeBackgroundColor<<external>> PART_V_EXTERNAL_FILL
+skinparam nodeBorderColor<<external>> PART_V_EXTERNAL
+skinparam nodeFontColor<<external>> PART_V_EXTERNAL_TEXT
+skinparam cloudBackgroundColor<<external>> PART_V_EXTERNAL_FILL
+skinparam cloudBorderColor<<external>> PART_V_EXTERNAL
+skinparam cloudFontColor<<external>> PART_V_EXTERNAL_TEXT
+
+' <<exception>>: failures, breaches, rejected outcomes and repair states
+skinparam rectangleBackgroundColor<<exception>> PART_V_EXCEPTION_FILL
+skinparam rectangleBorderColor<<exception>> PART_V_EXCEPTION
+skinparam rectangleFontColor<<exception>> PART_V_EXCEPTION_TEXT
+skinparam componentBackgroundColor<<exception>> PART_V_EXCEPTION_FILL
+skinparam componentBorderColor<<exception>> PART_V_EXCEPTION
+skinparam componentFontColor<<exception>> PART_V_EXCEPTION_TEXT
+skinparam packageBackgroundColor<<exception>> PART_V_EXCEPTION_FILL
+skinparam packageBorderColor<<exception>> PART_V_EXCEPTION
+skinparam packageFontColor<<exception>> PART_V_EXCEPTION_TEXT
+skinparam participantBackgroundColor<<exception>> PART_V_EXCEPTION_FILL
+skinparam participantBorderColor<<exception>> PART_V_EXCEPTION
+skinparam participantFontColor<<exception>> PART_V_EXCEPTION_TEXT
+skinparam stateBackgroundColor<<exception>> PART_V_EXCEPTION_FILL
+skinparam stateBorderColor<<exception>> PART_V_EXCEPTION
+skinparam stateFontColor<<exception>> PART_V_EXCEPTION_TEXT
