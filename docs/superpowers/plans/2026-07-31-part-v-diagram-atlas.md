@@ -86,9 +86,9 @@ git commit -m "Establish Part V diagram production system"
 - Modify: `diagrams/specifications/FIG-31-01-part-v-navigation-and-traceability.md`
 - Modify: `diagrams/specifications/FIG-32-01-full-service-bank-operating-model.md`
 - Modify: `diagrams/specifications/FIG-33-01-horizon-bank-enterprise-business-architecture.md`
-- Modify: `diagrams/specifications/FIG-34-01-horizon-bank-application-landscape.md`
-- Modify: `diagrams/specifications/FIG-35-01-horizon-bank-data-authority-map.md`
-- Modify: `diagrams/specifications/FIG-36-01-critical-operation-dependency-map.md`
+- Modify: `diagrams/specifications/FIG-34-01-horizon-bank-application-and-integration-landscape.md`
+- Modify: `diagrams/specifications/FIG-35-01-horizon-bank-data-domain-and-authority-map.md`
+- Modify: `diagrams/specifications/FIG-36-01-critical-payment-dependency-map.md`
 - Create: the remaining 51 `FIG-31-02` through `FIG-56-02` specification files named from the approved design
 - Modify: `DIAGRAM_REGISTER.md`
 
