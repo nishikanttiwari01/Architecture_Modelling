@@ -51,6 +51,10 @@ skinparam legendFontColor PART_V_TEXT
 skinparam noteFontName Arial
 skinparam noteFontSize 12
 skinparam noteFontColor PART_V_TEXT
+skinparam stereotypeFontName Arial
+skinparam stereotypeFontSize 12
+skinparam stereotypeFontStyle bold
+skinparam stereotypeFontColor PART_V_TEXT
 skinparam ArrowColor PART_V_LINE
 skinparam ArrowFontColor PART_V_TEXT
 skinparam ArrowFontName Arial
@@ -223,3 +227,159 @@ skinparam participantFontColor<<exception>> PART_V_EXCEPTION_TEXT
 skinparam stateBackgroundColor<<exception>> PART_V_EXCEPTION_FILL
 skinparam stateBorderColor<<exception>> PART_V_EXCEPTION
 skinparam stateFontColor<<exception>> PART_V_EXCEPTION_TEXT
+
+' Monochrome-safe border and shape cues. These supplement the visible
+' stereotype text. They must not be removed merely because colour is present.
+' Business responsibilities use a heavier rounded solid boundary.
+skinparam rectangle<<business>> {
+  BorderStyle solid
+  BorderThickness 2
+  RoundCorner 8
+}
+skinparam component<<business>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+skinparam package<<business>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+skinparam actor<<business>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+skinparam participant<<business>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+skinparam state<<business>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+
+' Application responsibilities use a lighter, more rounded solid boundary.
+skinparam rectangle<<application>> {
+  BorderStyle solid
+  BorderThickness 1.5
+  RoundCorner 16
+}
+skinparam component<<application>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+skinparam package<<application>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+skinparam participant<<application>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+skinparam node<<application>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+skinparam queue<<application>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+
+' Controls use a heavier square-cornered solid boundary.
+skinparam rectangle<<control>> {
+  BorderStyle solid
+  BorderThickness 2
+  RoundCorner 0
+}
+skinparam component<<control>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+skinparam package<<control>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+skinparam participant<<control>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+skinparam state<<control>> {
+  BorderStyle solid
+  BorderThickness 2
+}
+
+' Information uses data shapes where possible and a square solid boundary.
+skinparam rectangle<<information>> {
+  BorderStyle solid
+  BorderThickness 1.5
+  RoundCorner 0
+}
+skinparam component<<information>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+skinparam database<<information>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+skinparam package<<information>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+skinparam participant<<information>> {
+  BorderStyle solid
+  BorderThickness 1.5
+}
+
+' External parties, infrastructure and context always use dashed boundaries.
+skinparam rectangle<<external>> {
+  BorderStyle dashed
+  BorderThickness 1.5
+}
+skinparam component<<external>> {
+  BorderStyle dashed
+  BorderThickness 1.5
+}
+skinparam package<<external>> {
+  BorderStyle dashed
+  BorderThickness 1.5
+}
+skinparam actor<<external>> {
+  BorderStyle dashed
+  BorderThickness 1.5
+}
+skinparam participant<<external>> {
+  BorderStyle dashed
+  BorderThickness 1.5
+}
+skinparam node<<external>> {
+  BorderStyle dashed
+  BorderThickness 1.5
+}
+skinparam cloud<<external>> {
+  BorderStyle dashed
+  BorderThickness 1.5
+}
+
+' Exceptions use the heaviest boundary and cut corners on rectangles.
+skinparam rectangle<<exception>> {
+  BorderStyle solid
+  BorderThickness 2.5
+  RoundCorner 0
+  DiagonalCorner 8
+}
+skinparam component<<exception>> {
+  BorderStyle solid
+  BorderThickness 2.5
+}
+skinparam package<<exception>> {
+  BorderStyle solid
+  BorderThickness 2.5
+}
+skinparam participant<<exception>> {
+  BorderStyle solid
+  BorderThickness 2.5
+}
+skinparam state<<exception>> {
+  BorderStyle solid
+  BorderThickness 2.5
+}
