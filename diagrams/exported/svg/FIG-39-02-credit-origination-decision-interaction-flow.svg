@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4220" height="1035" viewBox="0 0 4220 1035" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-39-02. Credit-origination decision and interaction flow</title>
+  <desc id="desc">FIG-39-02. Credit-origination decision and interaction flow</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="2110" y="26" text-anchor="middle" class="title">FIG-39-02. Credit-origination decision and interaction flow</text>
+<rect x="80" y="60" width="4100" height="75" rx="4" class="pool"/>
+<rect x="80" y="155" width="4100" height="75" rx="4" class="pool"/>
+<rect x="80" y="275" width="4100" height="720" rx="4" class="pool"/>
+<rect x="80" y="275" width="4100" height="170" class="lane"/>
+<text x="102" y="344" text-anchor="start" class="poolText">Channel and</text>
+<text x="102" y="362" text-anchor="start" class="poolText">origination</text>
+<rect x="80" y="445" width="4100" height="170" class="lane"/>
+<text x="102" y="506" text-anchor="start" class="poolText">Credit</text>
+<text x="102" y="523" text-anchor="start" class="poolText">assessment</text>
+<text x="102" y="540" text-anchor="start" class="poolText">and decision</text>
+<rect x="80" y="615" width="4100" height="170" class="lane"/>
+<text x="102" y="676" text-anchor="start" class="poolText">Documentation</text>
+<text x="102" y="693" text-anchor="start" class="poolText">and</text>
+<text x="102" y="710" text-anchor="start" class="poolText">fulfilment</text>
+<rect x="80" y="785" width="4100" height="210" class="lane"/>
+<text x="102" y="866" text-anchor="start" class="poolText">Loan and</text>
+<text x="102" y="883" text-anchor="start" class="poolText">facility</text>
+<text x="102" y="900" text-anchor="start" class="poolText">servicing</text>
+<circle cx="232" cy="342" r="22" class="event"/>
+<rect x="222" y="335" width="20" height="14" class="messageIcon"/>
+<path d="M222 335 L232 343 L242 335" class="iconLine"/>
+<text x="232" y="374" text-anchor="middle" class="small">Credit application</text>
+<text x="232" y="390" text-anchor="middle" class="small">submitted</text>
+<rect x="310" y="305" width="230" height="75" rx="10" class="task"/>
+<text x="425" y="332" text-anchor="middle" class="label">Capture and complete application</text>
+<text x="425" y="348" text-anchor="middle" class="label">(HB-APP-023 / HB-APP-024 / HB-</text>
+<text x="425" y="364" text-anchor="middle" class="label">APP-025)</text>
+<polygon points="622,312 654,344 622,376 590,344" class="gateway"/>
+<text x="622" y="349" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="622" y="384" text-anchor="middle" class="small">Information</text>
+<text x="622" y="400" text-anchor="middle" class="small">complete?</text>
+<rect x="710" y="350" width="190" height="65" rx="10" class="sendTask"/>
+<text x="805" y="380" text-anchor="middle" class="label">Request additional</text>
+<text x="805" y="396" text-anchor="middle" class="label">information</text>
+<polygon points="982,345 1014,377 982,409 950,377" class="gateway"/>
+<polygon points="982,361 997,372 991,390 973,390 967,372" class="eventMarker"/>
+<circle cx="982" cy="377" r="9" class="eventMarkerCircle"/>
+<text x="982" y="417" text-anchor="middle" class="small">Await additional</text>
+<text x="982" y="433" text-anchor="middle" class="small">information</text>
+<circle cx="1081" cy="321" r="21" class="event"/>
+<circle cx="1081" cy="321" r="16" class="innerEvent"/>
+<rect x="1071" y="314" width="20" height="14" class="messageIcon"/>
+<path d="M1071 314 L1081 322 L1091 314" class="iconLine"/>
+<text x="1082" y="264" text-anchor="middle" class="small">Additional</text>
+<text x="1082" y="280" text-anchor="middle" class="small">information</text>
+<text x="1082" y="296" text-anchor="middle" class="small">received</text>
+<circle cx="1081" cy="376" r="21" class="event"/>
+<circle cx="1081" cy="376" r="16" class="innerEvent"/>
+<rect x="1071" y="369" width="20" height="14" class="messageIcon"/>
+<path d="M1071 369 L1081 377 L1091 369" class="iconLine"/>
+<text x="1082" y="406" text-anchor="middle" class="small">Application</text>
+<text x="1082" y="422" text-anchor="middle" class="small">withdrawn</text>
+<circle cx="1081" cy="426" r="21" class="event"/>
+<circle cx="1081" cy="426" r="16" class="innerEvent"/>
+<circle cx="1081" cy="426" r="14" class="timerIcon"/>
+<path d="M1081 426 L1081 417 M1081 426 L1089 430" class="timerHand"/>
+<text x="1082" y="455" text-anchor="middle" class="small">Information-response</text>
+<text x="1082" y="471" text-anchor="middle" class="small">period expired</text>
+<rect x="710" y="485" width="220" height="75" rx="10" class="serviceTask"/>
+<text x="820" y="520" text-anchor="middle" class="label">Obtain permitted external</text>
+<text x="820" y="536" text-anchor="middle" class="label">credit information</text>
+<circle cx="880" cy="565" r="20" class="event"/>
+<circle cx="880" cy="565" r="15" class="innerEvent"/>
+<path d="M873 575 L879 555 L883 563 L889 555 L884 575 L880 567 Z" class="errorIcon"/>
+<text x="895" y="592" text-anchor="middle" class="small">Credit-information</text>
+<text x="895" y="608" text-anchor="middle" class="small">service unavailable</text>
+<rect x="1000" y="485" width="200" height="75" rx="10" class="userTask"/>
+<text x="1100" y="520" text-anchor="middle" class="label">Assess affordability or</text>
+<text x="1100" y="536" text-anchor="middle" class="label">business credit</text>
+<rect x="1260" y="485" width="220" height="75" rx="10" class="task"/>
+<text x="1370" y="520" text-anchor="middle" class="label">Evaluate fraud and policy (HB-</text>
+<text x="1370" y="536" text-anchor="middle" class="label">INT-061 Credit Rule Decision)</text>
+<rect x="1540" y="485" width="220" height="75" rx="10" class="userTask"/>
+<text x="1650" y="512" text-anchor="middle" class="label">Make authorised decision (HB-</text>
+<text x="1650" y="528" text-anchor="middle" class="label">APP-026 Credit Decision</text>
+<text x="1650" y="544" text-anchor="middle" class="label">Management)</text>
+<rect x="1820" y="485" width="190" height="75" rx="10" class="task"/>
+<text x="1915" y="520" text-anchor="middle" class="label">Record rationale and</text>
+<text x="1915" y="536" text-anchor="middle" class="label">conditions</text>
+<polygon points="2102,490 2134,522 2102,554 2070,522" class="gateway"/>
+<text x="2102" y="527" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2102" y="562" text-anchor="middle" class="small">Credit decision</text>
+<text x="2102" y="578" text-anchor="middle" class="small">outcome?</text>
+<polygon points="2272,490 2304,522 2272,554 2240,522" class="gateway"/>
+<text x="2272" y="527" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2272" y="567" text-anchor="middle" class="small">Exception or override authorised</text>
+<text x="2272" y="583" text-anchor="middle" class="small">by accountable credit role?</text>
+<rect x="2380" y="650" width="220" height="75" rx="10" class="sendTask"/>
+<text x="2490" y="676" text-anchor="middle" class="label">Issue offer (HB-APP-070</text>
+<text x="2490" y="692" text-anchor="middle" class="label">Enterprise Document and Content</text>
+<text x="2490" y="708" text-anchor="middle" class="label">Management)</text>
+<polygon points="2692,655 2724,687 2692,719 2660,687" class="gateway"/>
+<polygon points="2692,671 2707,682 2701,700 2683,700 2677,682" class="eventMarker"/>
+<circle cx="2692" cy="687" r="9" class="eventMarkerCircle"/>
+<text x="2692" y="724" text-anchor="middle" class="small">Await offer</text>
+<text x="2692" y="740" text-anchor="middle" class="small">response</text>
+<circle cx="2811" cy="646" r="21" class="event"/>
+<circle cx="2811" cy="646" r="16" class="innerEvent"/>
+<rect x="2801" y="639" width="20" height="14" class="messageIcon"/>
+<path d="M2801 639 L2811 647 L2821 639" class="iconLine"/>
+<text x="2812" y="602" text-anchor="middle" class="small">Offer accepted</text>
+<circle cx="2811" cy="696" r="21" class="event"/>
+<circle cx="2811" cy="696" r="16" class="innerEvent"/>
+<rect x="2801" y="689" width="20" height="14" class="messageIcon"/>
+<path d="M2801 689 L2811 697 L2821 689" class="iconLine"/>
+<text x="2825" y="727" text-anchor="middle" class="small">Offer declined or</text>
+<text x="2825" y="743" text-anchor="middle" class="small">application withdrawn</text>
+<circle cx="2811" cy="751" r="21" class="event"/>
+<circle cx="2811" cy="751" r="16" class="innerEvent"/>
+<circle cx="2811" cy="751" r="14" class="timerIcon"/>
+<path d="M2811 751 L2811 742 M2811 751 L2819 755" class="timerHand"/>
+<text x="2815" y="788" text-anchor="middle" class="small">Offer expired</text>
+<rect x="2890" y="625" width="220" height="75" rx="10" class="userTask"/>
+<text x="3000" y="660" text-anchor="middle" class="label">Complete documentation and</text>
+<text x="3000" y="676" text-anchor="middle" class="label">conditions</text>
+<polygon points="3202,630 3234,662 3202,694 3170,662" class="gateway"/>
+<text x="3202" y="667" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="3205" y="710" text-anchor="middle" class="small">Conditions satisfied?</text>
+<rect x="3310" y="830" width="230" height="75" rx="10" class="serviceTask"/>
+<text x="3425" y="864" text-anchor="middle" class="label">Book agreement and loan or</text>
+<text x="3425" y="880" text-anchor="middle" class="label">facility (HB-APP-027)</text>
+<circle cx="3490" cy="910" r="20" class="event"/>
+<circle cx="3490" cy="910" r="15" class="innerEvent"/>
+<path d="M3483 920 L3489 900 L3493 908 L3499 900 L3494 920 L3490 912 Z" class="errorIcon"/>
+<text x="3490" y="942" text-anchor="middle" class="small">Booking rejected</text>
+<rect x="3600" y="830" width="190" height="75" rx="10" class="serviceTask"/>
+<text x="3695" y="872" text-anchor="middle" class="label">Release disbursement</text>
+<circle cx="3745" cy="910" r="20" class="event"/>
+<circle cx="3745" cy="910" r="15" class="innerEvent"/>
+<path d="M3738 920 L3744 900 L3748 908 L3754 900 L3749 920 L3745 912 Z" class="errorIcon"/>
+<text x="3745" y="934" text-anchor="middle" class="small">Disbursement</text>
+<text x="3745" y="950" text-anchor="middle" class="small">failed</text>
+<rect x="3840" y="830" width="220" height="75" rx="10" class="sendTask"/>
+<text x="3950" y="864" text-anchor="middle" class="label">Send HB-INT-040 Loan Accounting</text>
+<text x="3950" y="880" text-anchor="middle" class="label">Message and reconcile</text>
+<circle cx="4122" cy="867" r="22" class="end"/>
+<text x="4118" y="897" text-anchor="middle" class="small">Loan booked and</text>
+<text x="4118" y="913" text-anchor="middle" class="small">disbursed</text>
+<circle cx="2402" cy="572" r="22" class="end"/>
+<text x="2402" y="608" text-anchor="middle" class="small">Application declined</text>
+<circle cx="2972" cy="767" r="22" class="end"/>
+<text x="2975" y="800" text-anchor="middle" class="small">Application withdrawn or</text>
+<text x="2975" y="816" text-anchor="middle" class="small">offer expired</text>
+<circle cx="3222" cy="922" r="22" class="end"/>
+<text x="3220" y="954" text-anchor="middle" class="small">Fulfilment failed with owned</text>
+<text x="3220" y="970" text-anchor="middle" class="small">repair</text>
+<path d="M1260 625 L1250 625 L1250 700 L1260 700" class="iconLine"/>
+<text x="1264" y="654" text-anchor="start" class="small">Mortgage return route from HB-APP-026 to HB-APP-024 is a catalogue gap. Do not infer a confirmed</text>
+<text x="1264" y="670" text-anchor="start" class="small">interface.</text>
+<text x="102" y="90" text-anchor="start" class="poolText">Applicant</text>
+<text x="102" y="152" text-anchor="start" class="poolText">Credit information</text>
+<text x="102" y="168" text-anchor="start" class="poolText">service (HB-</text>
+<text x="102" y="186" text-anchor="start" class="poolText">EXT-013 Credit</text>
+<text x="102" y="202" text-anchor="start" class="poolText">Information</text>
+<text x="102" y="220" text-anchor="start" class="poolText">Connectivity)</text>
+<rect x="90" y="251" width="116" height="22" rx="3" class="poolBadge"/>
+<text x="100" y="267" text-anchor="start" class="poolText">Horizon Bank</text>
+<path d="M254 342 L310 342" class="flow"/>
+<path d="M540 342 L590 344" class="flow"/>
+<path d="M622 376 L622 522 L710 522" class="flow"/>
+<path d="M654 344 L710 382" class="flow"/>
+<path d="M900 382 L950 377" class="flow"/>
+<path d="M1014 360 L1060 321" class="flow"/>
+<path d="M1014 377 L1060 376" class="flow"/>
+<path d="M1014 395 L1060 426" class="flow"/>
+<path d="M930 522 L1000 522" class="flow"/>
+<path d="M1200 522 L1260 522" class="flow"/>
+<path d="M1480 522 L1540 522" class="flow"/>
+<path d="M1760 522 L1820 522" class="flow"/>
+<path d="M2010 522 L2070 522" class="flow"/>
+<path d="M2134 505 L2380 687" class="flow"/>
+<path d="M2134 522 L2240 522" class="flow"/>
+<path d="M2134 540 L2240 540" class="flow"/>
+<path d="M2102 554 L2402 550" class="flow"/>
+<path d="M2304 505 L2380 687" class="flow"/>
+<path d="M2304 540 L2380 572" class="flow"/>
+<path d="M2600 687 L2660 687" class="flow"/>
+<path d="M2724 670 L2790 646" class="flow"/>
+<path d="M2724 687 L2790 696" class="flow"/>
+<path d="M2724 704 L2790 751" class="flow"/>
+<path d="M2832 646 L2890 662" class="flow"/>
+<path d="M3110 662 L3170 662" class="flow"/>
+<path d="M3202 694 L3202 867 L3310 867" class="flow"/>
+<path d="M3234 662 L3244 900" class="flow"/>
+<path d="M3540 867 L3600 867" class="flow"/>
+<path d="M3790 867 L3840 867" class="flow"/>
+<path d="M4060 867 L4100 867" class="flow"/>
+<path d="M232 135 L232 320" class="message"/>
+<path d="M820 485 L820 230" class="message"/>
+</svg>

@@ -1,0 +1,62 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-31-02. BIAN Concepts and Modelling Boundaries
+top to bottom direction
+skinparam packageStyle rectangle
+skinparam linetype polyline
+
+package "BIAN 14.0 reference" <<external>> {
+  rectangle "Service Landscape\nNavigation across reference content" as SL <<external>>
+  rectangle "Business Area\nBroad grouping" as BA <<external>>
+  rectangle "Business Domain\nRelated responsibility grouping" as BD <<external>>
+  rectangle "Service Domain\nDiscrete banking responsibility" as SD <<external>>
+  rectangle "Business Scenario\nCollaboration across responsibilities" as BS <<external>>
+  rectangle "Service Operation\nOffered behaviour" as SO <<external>>
+  database "Control Record\nLifecycle information" as CR <<information>>
+  rectangle "Business Object Model\nShared semantic reference" as BOM <<information>>
+  SL --> BA : provides navigation across
+  BA --> BD : groups
+  BD --> SD : groups
+  SD --> SO : offers
+  SD --> CR : uses lifecycle information\norganised through
+  SD --> BS : participates in
+  BOM --> SO : informs semantic comparison for
+  BOM --> CR : informs semantic comparison for
+}
+
+package "Horizon Bank-owned model" <<business>> {
+  rectangle "HB-DOM-050\nPayments" as HBD <<business>>
+  rectangle "HB-CAP-050\nPayment Management" as HBC <<business>>
+  rectangle "HB-PROC-04\nExecute and Settle Payments" as HBP <<business>>
+  rectangle "HB-APP-034\nPayment Orchestration" as HBA <<application>>
+  database "HB-DATA-08\nPayments, Clearing and Settlement" as HBDATA <<information>>
+  rectangle "HB-BIAN-02\nPayment Responsibility Candidate\nUnverified candidate mapping record" as HBMAP <<control>>
+  HBD --> HBC : organises
+  HBC --> HBP : supports
+  HBP --> HBA : supported by
+  HBP --> HBDATA : uses information in
+}
+
+package "Separate physical design" <<control>> {
+  rectangle "Deployable service?" as Q1 <<control>>
+  rectangle "Application boundary?" as Q2 <<control>>
+  rectangle "Database boundary?" as Q3 <<control>>
+  rectangle "Team boundary?" as Q4 <<control>>
+}
+
+SD ..> HBMAP : exact BIAN objects pending verification
+HBMAP ..> HBD : records a candidate assessment between
+HBA --> Q1 : requires separate decisions about
+HBA --> Q2 : requires separate decisions about
+HBA --> Q3 : requires separate decisions about
+HBA --> Q4 : requires separate decisions about
+
+note bottom
+  Warning: a BIAN Business Scenario is not a complete Horizon Bank process,
+  and a Control Record is not one database record.
+end note
+legend bottom
+  Solid lines = local or BIAN conceptual relationships
+  Dotted lines = unverified candidate-reference assessment
+endlegend
+@enduml

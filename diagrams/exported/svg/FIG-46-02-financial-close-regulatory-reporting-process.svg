@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5720" height="1180" viewBox="0 0 5720 1180" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-46-02. Financial close and regulatory reporting process</title>
+  <desc id="desc">FIG-46-02. Financial close and regulatory reporting process</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="2860" y="26" text-anchor="middle" class="title">FIG-46-02. Financial close and regulatory reporting process</text>
+<rect x="80" y="60" width="5600" height="960" rx="4" class="pool"/>
+<rect x="80" y="1060" width="5600" height="80" rx="4" class="pool"/>
+<rect x="80" y="60" width="5600" height="170" class="lane"/>
+<text x="102" y="121" text-anchor="start" class="poolText">Product and</text>
+<text x="102" y="138" text-anchor="start" class="poolText">subledger</text>
+<text x="102" y="155" text-anchor="start" class="poolText">owners</text>
+<rect x="80" y="230" width="5600" height="180" class="lane"/>
+<text x="102" y="296" text-anchor="start" class="poolText">General</text>
+<text x="102" y="313" text-anchor="start" class="poolText">Ledger and</text>
+<text x="102" y="330" text-anchor="start" class="poolText">close</text>
+<rect x="80" y="410" width="5600" height="170" class="lane"/>
+<text x="102" y="462" text-anchor="start" class="poolText">Reconciliation</text>
+<text x="102" y="480" text-anchor="start" class="poolText">and</text>
+<text x="102" y="496" text-anchor="start" class="poolText">financial</text>
+<text x="102" y="514" text-anchor="start" class="poolText">control</text>
+<rect x="80" y="580" width="5600" height="220" class="lane"/>
+<text x="102" y="666" text-anchor="start" class="poolText">Regulatory</text>
+<text x="102" y="683" text-anchor="start" class="poolText">data and</text>
+<text x="102" y="700" text-anchor="start" class="poolText">reporting</text>
+<rect x="80" y="800" width="5600" height="220" class="lane"/>
+<text x="102" y="886" text-anchor="start" class="poolText">Approver or</text>
+<text x="102" y="903" text-anchor="start" class="poolText">accountable</text>
+<text x="102" y="920" text-anchor="start" class="poolText">executive</text>
+<circle cx="211" cy="136" r="21" class="event"/>
+<circle cx="211" cy="136" r="14" class="timerIcon"/>
+<path d="M211 136 L211 127 M211 136 L219 140" class="timerHand"/>
+<polygon points="311,105 342,136 311,167 280,136" class="gateway"/>
+<path d="M296 136 L326 136 M311 121 L311 151" class="parallelMarker"/>
+<rect x="390" y="80" width="190" height="65" rx="10" class="task"/>
+<text x="485" y="118" text-anchor="middle" class="label">Complete source populations</text>
+<rect x="390" y="155" width="190" height="65" rx="10" class="task"/>
+<text x="485" y="184" text-anchor="middle" class="label">Process accounting events</text>
+<text x="485" y="200" text-anchor="middle" class="label">(HB-CTRL-28)</text>
+<polygon points="661,105 692,136 661,167 630,136" class="gateway"/>
+<path d="M646 136 L676 136 M661 121 L661 151" class="parallelMarker"/>
+<polygon points="771,105 802,136 771,167 740,136" class="gateway"/>
+<text x="771" y="141" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="850" y="280" width="230" height="75" rx="10" class="serviceTask"/>
+<text x="965" y="306" text-anchor="middle" class="label">Post balanced journal batches</text>
+<text x="965" y="322" text-anchor="middle" class="label">(HB-INT-082; HB-APP-058 → HB-</text>
+<text x="965" y="338" text-anchor="middle" class="label">APP-059)</text>
+<circle cx="1040" cy="360" r="20" class="event"/>
+<circle cx="1040" cy="360" r="15" class="innerEvent"/>
+<path d="M1033 370 L1039 350 L1043 358 L1049 350 L1044 370 L1040 362 Z" class="errorIcon"/>
+<polygon points="1161,285 1192,316 1161,347 1130,316" class="gateway"/>
+<text x="1161" y="321" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1240" y="455" width="230" height="75" rx="10" class="task"/>
+<text x="1355" y="482" text-anchor="middle" class="label">Run reconciliations (HB-INT-083</text>
+<text x="1355" y="498" text-anchor="middle" class="label">/ HB-INT-085; HB-REC-030, 031,</text>
+<text x="1355" y="514" text-anchor="middle" class="label">036)</text>
+<polygon points="1551,460 1582,491 1551,522 1520,491" class="gateway"/>
+<text x="1551" y="496" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1630" y="455" width="180" height="75" rx="10" class="userTask"/>
+<text x="1720" y="498" text-anchor="middle" class="label">Investigate breaks</text>
+<polygon points="1891,460 1922,491 1891,522 1860,491" class="gateway"/>
+<text x="1891" y="496" text-anchor="middle" class="gatewayMarker">X</text>
+<polygon points="2051,285 2082,316 2051,347 2020,316" class="gateway"/>
+<text x="2051" y="321" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="2130" y="280" width="220" height="75" rx="10" class="task"/>
+<text x="2240" y="306" text-anchor="middle" class="label">Propose adjustment preserving</text>
+<text x="2240" y="322" text-anchor="middle" class="label">original event or journal</text>
+<text x="2240" y="338" text-anchor="middle" class="label">reference</text>
+<rect x="2400" y="855" width="240" height="80" rx="10" class="userTask"/>
+<text x="2520" y="884" text-anchor="middle" class="label">Obtain adjustment decision from</text>
+<text x="2520" y="900" text-anchor="middle" class="label">accountable finance role</text>
+<text x="2520" y="916" text-anchor="middle" class="label">(maker/approver separation)</text>
+<polygon points="2721,285 2752,316 2721,347 2690,316" class="gateway"/>
+<text x="2721" y="321" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="2800" y="280" width="220" height="75" rx="10" class="task"/>
+<text x="2910" y="314" text-anchor="middle" class="label">Confirm intercompany and</text>
+<text x="2910" y="330" text-anchor="middle" class="label">consolidation</text>
+<polygon points="3101,285 3132,316 3101,347 3070,316" class="gateway"/>
+<text x="3101" y="321" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="3180" y="280" width="180" height="75" rx="10" class="userTask"/>
+<text x="3270" y="322" text-anchor="middle" class="label">Attest close (HB-CTRL-30)</text>
+<polygon points="3441,285 3472,316 3441,347 3410,316" class="gateway"/>
+<text x="3441" y="321" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="3520" y="630" width="230" height="75" rx="10" class="task"/>
+<text x="3635" y="664" text-anchor="middle" class="label">Assemble regulatory dataset (HB-</text>
+<text x="3635" y="680" text-anchor="middle" class="label">APP-082 / HB-INT-087)</text>
+<rect x="3800" y="630" width="230" height="75" rx="10" class="task"/>
+<text x="3915" y="664" text-anchor="middle" class="label">Validate lineage and adjustments</text>
+<text x="3915" y="680" text-anchor="middle" class="label">(HB-CTRL-32; HB-REC-033)</text>
+<polygon points="4111,635 4142,666 4111,697 4080,666" class="gateway"/>
+<text x="4111" y="671" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="4190" y="855" width="240" height="80" rx="10" class="userTask"/>
+<text x="4310" y="892" text-anchor="middle" class="label">Obtain submission authority from</text>
+<text x="4310" y="908" text-anchor="middle" class="label">accountable executive</text>
+<polygon points="4511,635 4542,666 4511,697 4480,666" class="gateway"/>
+<text x="4511" y="671" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="4590" y="630" width="210" height="75" rx="10" class="serviceTask"/>
+<text x="4695" y="664" text-anchor="middle" class="label">Submit regulatory return (HB-</text>
+<text x="4695" y="680" text-anchor="middle" class="label">APP-062 via HB-APP-078)</text>
+<circle cx="4760" cy="710" r="20" class="event"/>
+<circle cx="4760" cy="710" r="15" class="innerEvent"/>
+<path d="M4753 720 L4759 700 L4763 708 L4769 700 L4764 720 L4760 712 Z" class="errorIcon"/>
+<polygon points="4881,635 4912,666 4881,697 4850,666" class="gateway"/>
+<polygon points="4881,650 4896,661 4890,679 4872,679 4866,661" class="eventMarker"/>
+<circle cx="4881" cy="666" r="9" class="eventMarkerCircle"/>
+<circle cx="4990" cy="620" r="20" class="event"/>
+<circle cx="4990" cy="620" r="15" class="innerEvent"/>
+<rect x="4980" y="613" width="20" height="14" class="messageIcon"/>
+<path d="M4980 613 L4990 621 L5000 613" class="iconLine"/>
+<circle cx="4990" cy="670" r="20" class="event"/>
+<circle cx="4990" cy="670" r="15" class="innerEvent"/>
+<rect x="4980" y="663" width="20" height="14" class="messageIcon"/>
+<path d="M4980 663 L4990 671 L5000 663" class="iconLine"/>
+<circle cx="4990" cy="720" r="20" class="event"/>
+<circle cx="4990" cy="720" r="15" class="innerEvent"/>
+<circle cx="4990" cy="720" r="13" class="timerIcon"/>
+<path d="M4990 720 L4990 711 M4990 720 L4998 724" class="timerHand"/>
+<rect x="5060" y="630" width="200" height="75" rx="10" class="task"/>
+<text x="5160" y="664" text-anchor="middle" class="label">Assess rejection or</text>
+<text x="5160" y="680" text-anchor="middle" class="label">correction</text>
+<polygon points="5341,635 5372,666 5341,697 5310,666" class="gateway"/>
+<text x="5341" y="671" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="5420" y="630" width="220" height="75" rx="10" class="serviceTask"/>
+<text x="5530" y="656" text-anchor="middle" class="label">Version affected data and</text>
+<text x="5530" y="672" text-anchor="middle" class="label">resubmit; preserve original</text>
+<text x="5530" y="688" text-anchor="middle" class="label">return</text>
+<rect x="3520" y="720" width="420" height="65" rx="8" class="subProcess"/>
+<text x="3730" y="740" text-anchor="middle" class="label">Late-source or correction event subprocess</text>
+<rect x="3722" y="767" width="16" height="16" class="markerBadge"/>
+<path d="M3725 775 L3735 775 M3730 770 L3730 780" class="iconLine"/>
+<circle cx="5441" cy="896" r="21" class="end"/>
+<circle cx="5621" cy="671" r="21" class="end"/>
+<circle cx="5161" cy="901" r="21" class="end"/>
+<path d="M190 840 L180 840 L180 940 L190 940" class="iconLine"/>
+<text x="194" y="882" text-anchor="start" class="small">HB-CTRL-28 accounting-event completeness; HB-CTRL-29 manual journal and adjustment approval; HB-CTRL-30 close attestation; HB-CTRL-32 reporting lineage and submission. HB-APP-079 schedules work; technical transfer uses HB-APP-078. No deadline or timer duration is</text>
+<text x="194" y="898" text-anchor="start" class="small">asserted.</text>
+<rect x="90" y="36" width="116" height="22" rx="3" class="poolBadge"/>
+<text x="100" y="52" text-anchor="start" class="poolText">Horizon Bank</text>
+<text x="102" y="1068" text-anchor="start" class="poolText">HB-EXT-015</text>
+<text x="102" y="1084" text-anchor="start" class="poolText">Prudential and</text>
+<text x="102" y="1102" text-anchor="start" class="poolText">Conduct Reporting</text>
+<text x="102" y="1118" text-anchor="start" class="poolText">Gateway</text>
+<path d="M232 136 L280 136" class="flow"/>
+<path d="M342 120 L390 112" class="flow"/>
+<path d="M342 152 L390 187" class="flow"/>
+<path d="M580 112 L630 120" class="flow"/>
+<path d="M580 187 L630 152" class="flow"/>
+<path d="M692 136 L740 136" class="flow"/>
+<path d="M771 167 L771 317 L850 317" class="flow"/>
+<path d="M1080 317 L1130 316" class="flow"/>
+<path d="M1192 316 L1210 316 L1210 492 L1240 492" class="flow"/>
+<path d="M1470 492 L1520 491" class="flow"/>
+<path d="M1551 460 L1551 316 L2020 316" class="flow"/>
+<path d="M2082 316 L2130 317" class="flow"/>
+<path d="M2350 317 L2370 317 L2370 895 L2400 895" class="flow"/>
+<path d="M2640 895 L2660 895 L2660 316 L2690 316" class="flow"/>
+<path d="M2752 316 L2800 317" class="flow"/>
+<path d="M3020 317 L3070 316" class="flow"/>
+<path d="M3132 316 L3180 317" class="flow"/>
+<path d="M3360 317 L3410 316" class="flow"/>
+<path d="M3441 347 L3441 667 L3520 667" class="flow"/>
+<path d="M3750 667 L3800 667" class="flow"/>
+<path d="M4030 667 L4080 666" class="flow"/>
+<path d="M4142 666 L4160 666 L4160 895 L4190 895" class="flow"/>
+<path d="M4430 895 L4450 895 L4450 666 L4480 666" class="flow"/>
+<path d="M4542 666 L4590 667" class="flow"/>
+<path d="M4800 667 L4850 666" class="flow"/>
+<path d="M4912 650 L4970 620" class="flow"/>
+<path d="M5010 670 L5060 667" class="flow"/>
+<path d="M5260 667 L5310 666" class="flow"/>
+<path d="M5372 666 L5420 667" class="flow"/>
+<path d="M5640 667 L5600 671" class="flow"/>
+<path d="M4695 705 L4695 1060" class="message"/>
+<path d="M4881 1060 L4881 697" class="message"/>
+</svg>

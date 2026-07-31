@@ -1,0 +1,81 @@
+@startuml
+title FIG-55-02. Full-Bank Coverage Audit Flow
+!include ../../styles/part-v-plantuml-style.puml
+skinparam activity {
+  BackgroundColor #D9E7F5
+  BorderColor #1F4E79
+  DiamondBackgroundColor #FFF0CC
+  DiamondBorderColor #B36B00
+}
+
+start
+:1 Freeze audit basis\nrepository revision, catalogue versions, BIAN version, audit date; <<business>>
+:2 Validate structure\nschemas, identifiers, controlled values and references; <<control>>
+if (Structural validation passes?) then (Yes)
+else (No)
+  :Blocking finding; stop coverage calculation; <<exception>>
+  :9 Assign owner, action and verification method; <<control>>
+  :10 Repair and rerun the same check; <<application>>
+  --> 2
+endif
+:3 Establish required population independently\ndomain families, products, critical operations and all 20 HB-SCN-* records; <<business>>
+note right
+  Current audit basis fact:
+  20 governed scenarios; 26 coverage rows;
+  all 20 scenarios referenced; row-level gaps remain visible.
+  Existing rows never supply their own denominator.
+end note
+if (Required population independently defined?) then (Yes)
+else (No)
+  :Return to scope governance; <<exception>>
+  --> 3
+endif
+:4 Test breadth; <<control>>
+if (Breadth complete?) then (Yes)
+else (No)
+  :8 Classify finding: Blocking, Important, Routine or Observation; <<exception>>
+  :9 Assign owner, action and verification method; <<control>>
+  :10 Repair and rerun breadth; <<application>>
+  --> 4
+endif
+:5 Test depth; count Pending separately; <<control>>
+if (Depth complete?) then (Yes)
+else (No)
+  :Pending -> Gap population, never Covered; <<exception>>
+  :8 Classify finding: Blocking, Important, Routine or Observation; <<exception>>
+  :9 Assign owner, action and verification method; <<control>>
+  :10 Repair and rerun depth; <<application>>
+  --> 5
+endif
+:6 Test coherence; <<control>>
+if (Coherent?) then (Yes)
+else (No)
+  :8 Classify finding: Blocking, Important, Routine or Observation; <<exception>>
+  :9 Assign owner, action and verification method; <<control>>
+  :10 Repair and rerun coherence; <<application>>
+  --> 6
+endif
+:7 Sample source-to-outcome trace beyond matrix; <<control>>
+note right
+  HB-SCN-09 Execute an Immediate Domestic Payment / HB-COV-010
+  HB-PRD-07; HB-VS-04; HB-APP-033; HB-APP-034; HB-APP-035;
+  HB-SOR-08; HB-INT-064; HB-EXT-003; HB-ACC-14;
+  HB-REC-012; HB-REC-013; HB-CTRL-14; HB-CTRL-15;
+  HB-CRIT-02; HB-TECH-009;
+  HB-BIAN-02 Payment Responsibility Candidate: Pending / Unverified
+end note
+if (Sample evidence sufficient?) then (Yes)
+  :11 Close only on fresh evidence; <<business>>
+  :Audit evidence closed; <<business>>
+else (No)
+  :8 Classify finding: Blocking, Important, Routine or Observation; <<exception>>
+  if (Authorised exception permitted and current?) then (Yes)
+    :Report separately: affected ID, scope, approver,\ncompensating control, review or expiry; <<control>>
+  else (No or expired)
+    :9 Assign owner, action and verification method; <<control>>
+    :10 Repair and rerun sampled evidence; <<application>>
+    --> 7
+  endif
+endif
+stop
+@enduml

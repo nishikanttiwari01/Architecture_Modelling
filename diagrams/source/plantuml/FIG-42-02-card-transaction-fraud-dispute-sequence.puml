@@ -1,0 +1,49 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-42-02. Card Transaction, Fraud and Dispute Sequence
+skinparam defaultFontSize 22
+skinparam titleFontSize 30
+skinparam ArrowFontSize 20
+skinparam linetype ortho
+top to bottom direction
+rectangle "HB-SCN-10 Authorise, Clear and Dispute a Card Transaction" as scn <<business>>
+
+package "1. Real-time authorisation" {
+ rectangle "HB-APP-046\nMerchant Transaction Gateway" as gateway <<application>>
+ rectangle "HB-APP-045\nMerchant Acquiring Management" as acquirer <<application>>
+ rectangle "HB-EXT-006 / 007\nlogical acceptance and scheme boundaries" as network <<external>>
+ rectangle "HB-APP-042\nCard Processing and Clearing" as processor <<application>>
+ rectangle "HB-APP-041\nCard Authorisation" as issuer <<application>>
+ rectangle "HB-APP-043\nCard Fraud Decisioning" as fraud <<control>>
+ gateway --> acquirer : HB-INT-104 Merchant Acceptance Network Exchange
+ gateway --> processor : HB-INT-070 Card Clearing and Acquiring Exchange\nthrough HB-EXT-006
+ processor --> issuer : HB-INT-042 Card Authorisation Message
+ fraud --> issuer : HB-INT-044 Card Fraud Decision
+}
+
+package "2. Later presentment and settlement" {
+ rectangle "HB-APP-046\nMerchant Transaction Gateway" as gateway2 <<application>>
+ rectangle "HB-APP-042\nCard Processing and Clearing" as processor2 <<application>>
+ rectangle "Issuer and finance endpoints" as finance <<information>>
+ gateway2 --> processor2 : HB-INT-070 presentment and clearing exchange
+ processor2 --> finance : governed clearing and settlement evidence
+}
+
+package "3. Claim, fraud hand-over and dispute" {
+ rectangle "HB-APP-043\nCard Fraud Decisioning" as fraud2 <<control>>
+ rectangle "HB-APP-044\nCard Disputes and Chargebacks\nHB-CTRL-19" as dispute <<exception>>
+ rectangle "HB-EXT-006\nCard Scheme Network" as scheme <<external>>
+ rectangle "HB-APP-042\nCard Processing and Clearing" as processor3 <<application>>
+ rectangle "Financial-adjustment endpoint" as adjustment <<information>>
+ fraud2 --> dispute : HB-INT-045 Card Fraud Case Handover
+ dispute --> scheme : HB-INT-071 Card Dispute Network File
+ scheme --> processor3 : governed external dispute exchange
+ dispute --> adjustment : authorised case outcome only
+}
+scn .. gateway : starts purchase trace
+processor .. processor2 : authorisation evidence retained
+fraud .. fraud2 : protective action may create case
+note bottom
+Authorisation, clearing, settlement and dispute are separate states. Scheme versions, stand-in policy and deadlines remain unverified.
+end note
+@enduml

@@ -1,0 +1,91 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-34-02. Cross-Border Payment Application Trace
+hide footbox
+autonumber 1
+skinparam ParticipantPadding 4
+skinparam BoxPadding 4
+skinparam maxMessageSize 38
+
+actor "Corporate user" as User <<business>>
+box "Channel and identity"
+participant "HB-APP-006" as Channel <<application>>
+participant "HB-APP-008" as IAM <<application>>
+participant "HB-APP-033" as Initiation <<application>>
+end box
+box "Payment control and orchestration"
+participant "HB-APP-010" as Entitlement <<application>>
+participant "HB-APP-018" as Screening <<control>>
+participant "HB-APP-020" as Deposit <<application>>
+participant "HB-APP-039" as FX <<application>>
+participant "HB-APP-034" as Orchestration <<application>>
+end box
+box "Clearing, correspondent and settlement"
+participant "HB-APP-035" as Clearing <<application>>
+participant "HB-EXT-004" as Network <<external>>
+participant "HB-APP-038" as Correspondent <<application>>
+participant "HB-APP-036" as Settlement <<application>>
+end box
+box "Finance and repair"
+participant "HB-APP-056" as Liquidity <<application>>
+participant "HB-APP-037" as Repair <<exception>>
+participant "HB-APP-060" as Recon <<information>>
+end box
+
+note over Channel,Initiation
+  HB-APP-006 Corporate Digital Banking | HB-APP-008 Customer Identity and Access Management
+  HB-APP-033 Payment Initiation Service
+end note
+note over Entitlement,Orchestration
+  HB-APP-010 Customer Entitlement and Mandate Service | HB-APP-018 Name and Sanctions Screening
+  HB-APP-020 Deposit Account Processing | HB-APP-039 Foreign Exchange Pricing and Booking
+  HB-APP-034 Payment Orchestration
+end note
+note over Clearing,Settlement
+  HB-APP-035 Payment Routing and Clearing | HB-EXT-004 Cross-Border Financial Messaging Network
+  HB-APP-038 Correspondent Banking Management | HB-APP-036 Settlement and Nostro Management
+end note
+note over Liquidity,Recon
+  HB-APP-056 Funding and Liquidity Management | HB-APP-037 Payment Investigations and Exceptions
+  HB-APP-060 Enterprise Reconciliation
+end note
+
+User -> Channel : submit cross-border payment
+IAM -> Channel : HB-INT-011 Corporate Customer Authentication
+Initiation -> Channel : HB-INT-025 Corporate Payment Initiation
+Initiation -> Orchestration : HB-INT-036 Accepted Payment Command
+Entitlement -> Orchestration : HB-INT-015 Payment Entitlement Decision
+Screening -> Orchestration : HB-INT-026 Transaction Sanctions Screening
+Deposit -> Orchestration : HB-INT-027 Funds and Account Control
+opt Foreign exchange required
+  FX -> Orchestration : HB-INT-038 Foreign Exchange Quote
+end
+Orchestration -> Clearing : HB-INT-037 Payment Clearing Instruction
+Clearing -> Network : HB-INT-105 Cross-Border Financial Message
+Network --> Clearing : acknowledgement or rejection
+Clearing --> Correspondent : governed interface pending
+Clearing --> Settlement : governed interface pending
+Settlement -> Liquidity : HB-INT-066 Intraday Settlement Position Event
+
+alt Screening referral
+  Orchestration -> Repair : hold for owned screening disposition
+else Clearing or external-network rejection
+  Clearing -> Repair : preserve payment identity; investigate or repair
+else Delayed settlement
+  Settlement -> Repair : withhold final status; owned repair
+else Reconciliation break
+  Recon -> Repair : finance reconciliation owner assigns repair
+end
+
+group Completion evidence
+  Recon -> Initiation : HB-REC-012 Payment Instruction to Processing Status\n(input interface gap)
+  Recon -> Clearing : HB-REC-013 Payment Clearing Submission and Response\n(input interface gap)
+  Recon -> Settlement : HB-REC-014 Settlement Account and Payment Ledger\n(input interface gap)
+  Recon -> Correspondent : HB-REC-015 Correspondent Cash and Nostro\n(input interface gap)
+  Recon -> FX : HB-REC-016 Foreign-Exchange Trade and Settlement\n(input interface gap)
+end
+note over Repair,Recon
+  Retry preserves payment identity and duplicate control.
+  No retry count, timeout or ungoverned customer-status interface is asserted.
+end note
+@enduml

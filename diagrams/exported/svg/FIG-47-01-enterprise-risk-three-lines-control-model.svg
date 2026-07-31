@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1135" height="997" viewBox="0 0 1135 997" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-47-01-enterprise-risk-three-lines-control-model</title>
+  <desc id="dsc">FIG-47-01-enterprise-risk-three-lines-control-model</desc>
+  <rect x="0" y="0" width="1135" height="997" fill="#FFFFFF"/>
+  <text x="576.0" y="58.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#111827">FIG-47-01. Enterprise risk and three-lines control model</text>
+  <rect x="260.0" y="183.0" width="630.0" height="100.0" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="3"/>
+  <text x="575.0" y="212.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#111827">GOVERNANCE</text>
+  <text x="575.0" y="240.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#111827">HB-ORG-01 Group Board and Executive Governance</text>
+  <text x="575.0" y="269.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#111827">sets direction and oversees follow-up</text>
+  <rect x="130.0" y="401.0" width="720.0" height="126.4" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="490.0" y="429.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">BUSINESS OWNERSHIP / FIRST LINE</text>
+  <text x="490.0" y="457.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-ORG-08 Retail • HB-ORG-09 Corporate • HB-ORG-11 Treasury •</text>
+  <text x="490.0" y="486.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-ORG-15 Operations</text>
+  <text x="490.0" y="514.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">owns products, processes, transactions, evidence and their risks</text>
+  <rect x="895.0" y="401.0" width="220.0" height="183.6" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="1005.0" y="429.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">LEGAL ADVISORY</text>
+  <text x="1005.0" y="457.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-ORG-21</text>
+  <text x="1005.0" y="486.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">owns legal matter</text>
+  <text x="1005.0" y="514.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">and advice; not</text>
+  <text x="1005.0" y="543.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">compliance or audit</text>
+  <text x="1005.0" y="572.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">authority</text>
+  <rect x="70.0" y="639.0" width="440.0" height="110.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="1"/>
+  <text x="290.0" y="673.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">SECOND LINE: RISK</text>
+  <text x="290.0" y="701.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-ORG-13 Enterprise and Financial Risk</text>
+  <text x="290.0" y="730.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">sets frameworks, monitors and challenges</text>
+  <rect x="640.0" y="639.0" width="440.0" height="155.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="1"/>
+  <text x="860.0" y="667.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">SECOND LINE: COMPLIANCE</text>
+  <text x="860.0" y="695.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-ORG-14 Compliance, Financial Crime</text>
+  <text x="860.0" y="724.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">and Conduct</text>
+  <text x="860.0" y="752.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">oversees obligations and challenges</text>
+  <text x="860.0" y="781.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">controls</text>
+  <rect x="180.0" y="867.0" width="790.0" height="110.0" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="3"/>
+  <text x="575.0" y="901.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">INDEPENDENT ASSURANCE / THIRD LINE</text>
+  <text x="575.0" y="929.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-ORG-22 Internal Audit</text>
+  <text x="575.0" y="958.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">assesses but does not operate or approve first- or second-line work</text>
+  <path d="M556.6 283.0 L513.2 401.0" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="513.2,401.0 512.3,391.0 520.4,394.0" fill="#333333"/>
+  <rect x="451.9" y="292.5" width="180.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="541.9" y="316.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">sets direction and</text>
+  <text x="541.9" y="345.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">oversees</text>
+  <path d="M337.9 639.0 L435.0 527.4" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="435.0,527.4 432.4,537.0 425.8,531.3" fill="#333333"/>
+  <rect x="263.9" y="552.6" width="245.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="386.4" y="576.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">monitors and challenges</text>
+  <text x="386.4" y="605.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">risk ownership</text>
+  <path d="M746.3 639.0 L582.7 527.4" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="582.7,527.4 592.6,528.9 587.7,536.1" fill="#333333"/>
+  <rect x="539.5" y="552.6" width="250.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="664.5" y="576.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">oversees obligations and</text>
+  <text x="664.5" y="605.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">challenges controls</text>
+  <path d="M575.0 867.0 L575.0 283.0" fill="none" stroke="#6B4C9A" stroke-width="3"/>
+  <polygon points="575.0,283.0 579.3,292.0 570.7,292.0" fill="#6B4C9A"/>
+  <rect x="457.5" y="357.5" width="235.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="575.0" y="381.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">provides direct</text>
+  <text x="575.0" y="410.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">independent assurance</text>
+  <path d="M506.2 867.0 L358.8 749.0" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polygon points="358.8,749.0 368.5,751.2 363.1,758.0" fill="#333333"/>
+  <rect x="344.0" y="763.1" width="177.0" height="89.8" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="432.5" y="787.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">assesses risk</text>
+  <text x="432.5" y="815.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">framework; never</text>
+  <text x="432.5" y="844.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">operates it</text>
+  <path d="M895.0 426.3 L657.8 283.0" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polygon points="657.8,283.0 667.7,283.9 663.2,291.4" fill="#333333"/>
+  <rect x="638.4" y="326.9" width="238.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="757.4" y="350.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">advises governing body</text>
+  <path d="M895.0 486.7 L850.0 484.2" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polygon points="850.0,484.2 859.2,480.4 858.8,489.0" fill="#333333"/>
+  <rect x="795.4" y="371.5" width="165.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="877.9" y="395.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">advises first line</text>
+  <path d="M575.0 867.0 L575.0 283.0" fill="none" stroke="#6B4C9A" stroke-width="1.5"/>
+  <polygon points="575.0,283.0 579.3,292.0 570.7,292.0" fill="#6B4C9A"/>
+  <rect x="474.0" y="637.8" width="202.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="575.0" y="661.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">reports independent</text>
+  <text x="575.0" y="690.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">finding</text>
+</svg>

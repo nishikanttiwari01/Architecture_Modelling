@@ -1,0 +1,80 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-32-03. Deposit Interest Posting
+hide footbox
+autonumber 1
+skinparam ParticipantPadding 4
+skinparam maxMessageSize 38
+
+actor "Business-day\nschedule" as Schedule <<business>>
+participant "HB-APP-013" as Product <<application>>
+participant "HB-APP-014" as Pricing <<application>>
+participant "HB-APP-020" as Deposit <<application>>
+participant "HB-APP-021" as Accrual <<application>>
+participant "HB-APP-076" as Events <<application>>
+participant "HB-APP-058" as Subledger <<application>>
+participant "HB-APP-059" as GL <<application>>
+participant "HB-APP-060" as Recon <<application>>
+participant "HB-APP-022" as Statement <<application>>
+
+note over Product,Accrual
+  HB-APP-013 Enterprise Product Catalogue | HB-APP-014 Pricing and Fee Management
+  HB-APP-020 Deposit Account Processing | HB-APP-021 Interest and Fee Accrual
+end note
+note over Events,Statement
+  HB-APP-076 Enterprise Event Streaming Platform | HB-APP-058 Product Subledger Platform
+  HB-APP-059 General Ledger | HB-APP-060 Enterprise Reconciliation
+  HB-APP-022 Statement and Correspondence Management
+end note
+
+note over Product,Pricing
+  HB-SOR-05 Product Definition and Price Authority
+end note
+note over Deposit
+  HB-SOR-02 Deposit Account Authority
+end note
+note over GL
+  HB-SOR-04 General Ledger Authority
+end note
+
+group Terms and account
+  Product -> Pricing : governed product context
+  Pricing -> Deposit : HB-INT-019 Deposit Price Retrieval
+  Schedule -> Accrual : triggers governed accrual processing
+  Deposit --> Accrual : governed calculation input\n(interface record pending)
+end
+group Calculation and transport
+  note over Accrual
+    HB-CTRL-09 Deposit Interest and Fee Calculation
+  end note
+  Accrual -> Events : HB-INT-028 Deposit Accrual Event\ncarrying accrual result
+  note over Accrual,Events
+    HB-ACC-01 Deposit Interest Accrued is the business/accounting
+    consequence, not the transport message.
+  end note
+  Events --> Subledger : event-consumer interface pending in catalogue
+end
+group Accounting and reconciliation
+  Subledger -> GL : HB-INT-082 Subledger Journal Batch
+  note over Subledger,GL
+    HB-CTRL-28 Accounting-Event Completeness and Mapping
+  end note
+  Recon -> Accrual : HB-REC-004 Deposit Interest Accrual
+  Recon -> GL : HB-REC-030 Subledger to General Ledger
+end
+group Customer communication
+  GL --> Statement : posted outcome trigger pending in catalogue
+  note over Statement
+    HB-CTRL-43 Customer Statement and Communication Completeness
+  end note
+  Recon -> Statement : HB-REC-006 Customer Statement Completeness
+end
+
+alt Rejected or missing accounting message
+  Subledger -> Recon : owned repair path; interface pending
+  Recon -> Subledger : replay within duplicate controls
+  Recon -> GL : require HB-REC-004 and HB-REC-030 before closure
+else Posted and reconciled
+  Statement --> Deposit : customer communication evidence retained
+end
+@enduml

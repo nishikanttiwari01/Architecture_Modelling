@@ -90,6 +90,12 @@ The answers define a migration seam. A seam is a boundary across which responsib
 
 This table is a responsibility view, not a delivery schedule. Dates, volumes and quantitative recovery objectives need approved business evidence and are intentionally absent.
 
+![Payment-responsibility transition roadmap](../../diagrams/exported/svg/FIG-53-01-legacy-modernisation-transition-roadmap.svg)
+
+*Figure FIG-53-01. Payment-responsibility transition roadmap for Horizon Bank. Selected populations move through controlled coexistence with one authority, reconciled outcomes and temporary exit conditions; the figure is a responsibility roadmap, not a dated delivery commitment.*
+
+Each lane keeps current, coexistence and target responsibility distinct. `HB-APP-034` coordinates only an authorised population, and `HB-INT-036` retains its registered direction from `HB-APP-033`. Failed reconciliation blocks authority transfer, while temporary routing, correlation and manual controls carry owners and exit conditions.
+
 ## Select a modernisation strategy by responsibility
 
 Several strategies can coexist in one programme:
@@ -184,6 +190,12 @@ The operational rehearsal should include:
 - recovery followed by reconciliation and controlled failback.
 
 `HB-SCN-19 Recover Payment Service after Cyber Disruption` provides the broader recovery scenario. `HB-APP-086 Enterprise Observability Platform`, `HB-APP-087 Information Technology Service Management`, `HB-APP-088 Configuration and Service Inventory` and `HB-APP-090 Resilience Orchestration and Recovery` support the target operating model. `HB-APP-087` is a current record, while `HB-APP-086`, `HB-APP-088` and `HB-APP-090` are proposed target records. A transition cannot assume the proposed responsibilities already provide complete evidence.
+
+![BPMN data-migration and cutover control flow](../../diagrams/exported/svg/FIG-53-02-data-migration-cutover-control-flow.svg)
+
+*Figure FIG-53-02. BPMN control flow for data migration and cutover. Population, authority, technical checks and business reconciliation gate cutover; a material issue leads to rollback only when business effects are reversible, otherwise to governed forward recovery.*
+
+The flow treats `HB-REC-012` and `HB-REC-014` as separate business checks. A completed `HB-ACC-14` financial effect cannot be erased by switching a route back, so the irreversible branch uses investigation and forward repair. Decommissioning is a later evidence decision and may be deferred without undoing a reconciled cutover.
 
 ## Decommission the old responsibility, not only the server
 

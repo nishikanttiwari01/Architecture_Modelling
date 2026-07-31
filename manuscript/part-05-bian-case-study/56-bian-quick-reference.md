@@ -161,6 +161,12 @@ The trace must preserve the distinction among portfolio view, order authority `H
 
 Together these scenarios show two time horizons: transaction completion and enterprise evidence. An integrated model must represent both.
 
+![Integrated scenario navigation map](../../diagrams/exported/svg/FIG-56-01-integrated-scenario-navigation-map.svg)
+
+*Figure FIG-56-01. Four deterministic scenario panels with six-card navigation traces. Each panel presents a readable outcome, business, application, authority, interaction and evidence path; cited chapters, catalogue records and exact coverage rows retain the omitted full-stack detail.*
+
+The arrows mean `navigate to the next viewpoint`, not runtime invocation or authority transfer. Each panel uses the same six-card serpentine reading order and evidence footer. The selected records are a navigation aid, while the cited coverage rows and chapters retain the omitted many-to-many detail and known gaps.
+
 ## Service Domain assessment template
 
 Use this template before adding or changing a candidate mapping.
@@ -230,6 +236,12 @@ Use this sequence as a first filter:
 7. **Does a BIAN candidate help clarify semantics?** Record the mapping, source and confidence, but decide implementation separately.
 8. **Can the transition operate and recover safely?** If no, redesign coexistence, data authority, reconciliation and rollback.
 9. **Is evidence sufficient for the relevant quality gate?** If no, keep the status and gap honest.
+
+![Practitioner modelling decision tree](../../diagrams/exported/svg/FIG-56-02-practitioner-modelling-decision-tree.svg)
+
+*Figure FIG-56-02. Practitioner decision tree for selecting an integrated banking-scenario model set. The architecture question selects one primary view, while financial integrity, controls, operations and transition add focused complementary views where the scenario requires them.*
+
+The tree does not select a universally best notation. It first makes the scenario contract explicit, then chooses one primary question and adds only the complementary views required by financial state, control evidence or operational consequence. Missing BIAN, physical or quantitative evidence remains an explicit limitation rather than a guessed answer.
 
 ## Common integrated-modelling mistakes
 

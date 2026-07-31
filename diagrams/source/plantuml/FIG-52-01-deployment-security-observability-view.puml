@@ -1,0 +1,76 @@
+@startuml
+title FIG-52-01. Deployment, Security and Observability View
+!include ../../styles/part-v-plantuml-style.puml
+left to right direction
+skinparam packageStyle rectangle
+
+package "External trust boundary: internet or external network" <<external>> {
+  actor "Customer or\noperations channel" as Channel <<external>>
+  cloud "Payment external networks" as Networks <<external>>
+}
+package "Access and integration trust boundary" <<application>> {
+  node "HB-APP-075 API Management Platform\nTarget / Proposed" as API <<application>>
+  node "HB-APP-077 Enterprise Messaging Platform\nCurrent" as Msg <<application>>
+  node "HB-APP-078 Managed File Transfer Platform\nCurrent" as MFT <<application>>
+}
+package "Service identity trust boundary: explicit policy decision" <<control>> {
+  node "Service identity and\npolicy enforcement point" as PEP <<control>>
+  node "HB-APP-011\nWorkforce Identity Governance" as WIG <<control>>
+  node "HB-APP-089\nSecrets and Cryptographic Key Management" as Keys <<control>>
+}
+package "Payment runtime trust boundary" <<application>> {
+  node "Instrumented runtime" as Runtime <<application>> {
+    artifact "HB-APP-034 Payment Orchestration\nLogical application mapped to one or more deployment units\nPhysical mapping pending" as Orch <<application>>
+    artifact "HB-APP-035 Payment Routing and Clearing\nLogical application mapped to one or more deployment units\nPhysical mapping pending" as Clearing <<application>>
+    artifact "HB-APP-036 Settlement and Nostro Management\nLogical application mapped to one or more deployment units\nPhysical mapping pending" as Settlement <<application>>
+  }
+}
+package "Data custody trust boundary" <<information>> {
+  database "HB-SOR-08\nPayment Instruction and Processing Authority" as SOR8 <<information>>
+  database "HB-SOR-09\nSettlement and Correspondent Position Authority" as SOR9 <<information>>
+  database "Backup and recovery copy\nnot authoritative while inactive" as Backup <<external>>
+}
+package "Telemetry trust boundary: collection before broad storage" <<control>> {
+  node "Telemetry collection and redaction\ntraces, metrics and logs; no secrets" as Collect <<control>>
+  node "HB-APP-086\nEnterprise Observability Platform" as Observe <<application>>
+  node "HB-APP-085\nSecurity Operations Platform" as SecOps <<control>>
+  node "HB-APP-087\nInformation Technology Service Management" as ITSM <<application>>
+  node "HB-APP-088\nConfiguration and Service Inventory" as Inventory <<information>>
+  actor "HB-ORG-123\nApplication Service Owner Role" as Owner <<business>>
+}
+rectangle "Security escalation exception\nDenied policy, unavailable keys, suspicious access or redaction failure\nBlock unsafe processing; open incident and preserve evidence" as SecurityEscalation <<exception>>
+
+Channel --> API : authenticated request
+Networks --> Msg : governed external exchange
+API --> PEP : obtain explicit access decision
+Msg --> PEP : authenticate service identity
+WIG --> PEP : workforce identity and access context
+Keys --> PEP : governed secrets and keys
+PEP --> Runtime : authorised access only
+Orch --> SOR8 : governed processing state
+Clearing --> SOR8 : governed clearing state
+Settlement --> SOR9 : governed settlement position
+SOR8 ..> Backup : protected recovery copy, no authority transfer
+SOR9 ..> Backup : protected recovery copy, no authority transfer
+Runtime ..> Collect : traces, metrics and logs
+Collect --> Observe : redacted governed telemetry
+Keys ..> SecOps : HB-INT-097 Cryptographic Audit Event
+Observe ..> SecOps : HB-INT-096 Security-Relevant Observability Event
+Observe --> ITSM : HB-INT-098 Operational Alert to Incident
+Inventory --> ITSM : HB-INT-054 Service and Ownership Inventory
+ITSM --> Owner : incident and evidence routed to service owner
+PEP --> SecurityEscalation : denied policy or suspicious access
+Keys --> SecurityEscalation : unavailable or compromised key
+Collect --> SecurityEscalation : redaction failure
+SecurityEscalation --> SecOps : governed security escalation
+
+rectangle "HB-TECH-009 Payments Processing Classification\nHB-TECH-027 Cybersecurity and Secrets Control-Plane Classification\nHB-TECH-028 Observability and Service Operations Classification\nHB-CRIT-02 Make a Time-Critical Payment" as Outcomes <<business>>
+Runtime ..> Outcomes : supports / depends on
+Observe ..> Outcomes : observes outcome
+
+note bottom
+  Physical environment, product, region, node and quantity: governed gap.
+  Denied policy, unavailable keys or redaction failure blocks the unsafe path.
+  A restored recovery copy resumes authority only after validation and reconciliation.
+end note
+@enduml

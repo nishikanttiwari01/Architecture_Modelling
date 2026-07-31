@@ -1,0 +1,75 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-37-02. Onboarding Interaction and Information Authority
+hide footbox
+autonumber 1
+
+participant "HB-APP-001\nPublic Banking Web" as Web <<application>>
+participant "HB-APP-012\nCustomer Relationship Management" as CRM <<application>>
+participant "HB-APP-071\nEnterprise Workflow Platform" as Workflow <<application>>
+participant "HB-APP-016\nCustomer Onboarding Orchestrator" as Onboard <<application>>
+participant "HB-APP-015\nParty Master and Customer Information" as Party <<information>>
+participant "HB-APP-017\nKnow Your Customer Case Management" as KYC <<control>>
+participant "HB-APP-018\nName and Sanctions Screening" as Screen <<control>>
+participant "HB-APP-067\nFinancial Crime Investigation Case Management" as FCI <<control>>
+participant "HB-APP-070\nEnterprise Document and Content Management" as Docs <<information>>
+participant "HB-APP-008\nCustomer Identity and Access Management" as IAM <<application>>
+participant "HB-APP-073\nNotification and Communications Hub" as Comms <<application>>
+
+group Capture
+  Web -> CRM : HB-INT-001 Public Lead Capture
+  CRM -> Onboard : application and prospect context
+  Workflow -> Onboard : HB-INT-057 Onboarding Workflow Handoff\nassignment
+  Onboard -> Docs : retain consent and evidence\nHB-DATA-06 Case, Document and Evidence
+end
+
+group Resolve and assess
+  Onboard -> Party : resolve existing party\nHB-DATA-01 Party and Customer
+  alt Existing party or possible duplicate
+    Party -> Onboard : candidate party and duplicate-review outcome\nHB-CTRL-05 Party Identity Resolution and Duplicate Review
+  else New prospect
+    Party -> Onboard : no governed party found
+  end
+  Onboard -> KYC : initiate due-diligence assessment
+  Screen -> KYC : HB-INT-022 Screening Decision for Due Diligence\nscreening result, not final relationship decision
+  alt Screening referral
+    KYC -> FCI : HB-INT-058 Due-Diligence Investigation Handoff
+    note over FCI,KYC
+      Specialist return interface is a catalogue gap;
+      no governed return ID is invented.
+    end note
+  end
+end
+
+group Authorised decision
+  note over KYC
+    HB-CTRL-01 Customer Due-Diligence Review
+    Due-diligence case and decision-evidence authority
+  end note
+  alt Approved
+    KYC -> Onboard : authorised approval disposition
+  else Refused or restricted
+    KYC -> Docs : retain rationale and evidence
+    Onboard -> Comms : customer outcome request
+  end
+end
+
+group Establish and communicate
+  Onboard -> Party : HB-INT-020 Onboarded Party Establishment
+  alt Party established or linked
+    Party -> Onboard : party identifier; HB-SOR-01 Party Identity Authority
+    Onboard -> IAM : provision governed access\nHB-CTRL-06 Consent, Mandate and Entitlement Enforcement
+    Onboard -> Comms : communication request
+  else Establishment fails
+    Onboard -> Party : idempotent retry by business key
+    Onboard -> Workflow : owned repair assignment
+  end
+end
+
+note over Party,Comms
+  Authority band: HB-APP-015 = party identity (HB-SOR-01) | HB-APP-017 = due-diligence decision evidence |
+  HB-APP-008 = credential lifecycle | HB-APP-070 = document content and retention |
+  HB-APP-073 = communication delivery status. HB-DATA-02 Product and Agreement is context only here.
+  HB-CTRL-36 Privacy, Retention and Legal-Hold Enforcement applies to retained evidence.
+end note
+@enduml

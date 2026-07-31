@@ -100,6 +100,14 @@ The opening process begins only when the customer and product context is underst
 9. activate the account only after fulfilment controls complete;
 10. notify the customer and hand the account to normal servicing.
 
+Figure FIG-38-01 answers how transaction-account opening and recurring servicing differ from the additional placement, accrual, maturity and early-break branch of a term deposit. The process also exposes withdrawal, expiry, referral, calculation-repair and unresolved-closure outcomes.
+
+![Deposit and account lifecycle](../../diagrams/exported/svg/FIG-38-01-deposit-account-lifecycle.svg)
+
+*Figure FIG-38-01. Deposit and account lifecycle. It separates opening, funding and recurring servicing from the additional placement, maturity and early-break decisions of a term deposit.*
+
+The BPMN model remains a logical process. It excludes country-specific rates, tax, dormancy and timer rules, detailed journals, payment clearing, physical topology and exact BIAN mappings.
+
 A Business Process Model and Notation (BPMN) model should show referred, abandoned, duplicate, failed-fulfilment and delayed-funding outcomes. It should also show which work belongs to customer onboarding and which belongs to account fulfilment. Repeating all KYC work inside every product process creates inconsistent decisions and poor customer experience.
 
 `HB-CAP-031 Deposit Account Opening` owns the account-establishment ability. It depends on `HB-CAP-024 Product Eligibility Management`, `HB-CAP-038 Mandate and Signatory Management`, `HB-CAP-013 Customer Onboarding` and `HB-CAP-149 Operational Control Evidence Management`.
@@ -148,6 +156,14 @@ The logical estate deliberately separates stable responsibilities:
 | `HB-APP-059 General Ledger` | Approved legal-entity books |
 | `HB-APP-060 Enterprise Reconciliation` | Matching and break management |
 | `HB-APP-073 Notification and Communications Hub` | Delivery through approved channels |
+
+Figure FIG-38-02 answers which application and information responsibilities control product terms, account state, balances, calculations, statements, financial books and delivery evidence. The relationship verbs and authority labels show how these records are aligned without treating them as one record.
+
+![Deposit servicing application and data view](../../diagrams/exported/svg/FIG-38-02-deposit-servicing-application-data-view.svg)
+
+*Figure FIG-38-02. Deposit servicing application and data view. It shows the separate authorities for product terms, booked account state, calculations, statements, ledger balances and delivery evidence, together with the controls that keep them aligned.*
+
+The view is logical, not a recommendation for separate purchased products or databases. Reconciliation compares sources and assigns authorised repair; it does not silently change a source, and downstream consumers of the deposit accrual event remain outside scope.
 
 This is not an argument for eleven purchased products. Some responsibilities may share a platform. The logical boundaries remain valuable because `HB-APP-020` can be authoritative for booked account state while `HB-APP-059` is authoritative for the legal-entity general ledger. Combining the boxes on a deployment diagram would not combine their accounting responsibilities.
 

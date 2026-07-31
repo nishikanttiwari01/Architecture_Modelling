@@ -156,6 +156,12 @@ Pass when decisions, sources, status, exceptions and review findings are current
 
 Fail when a merged file is treated as approved without the authorised review.
 
+![Architecture measures and quality-gate model](../../diagrams/exported/svg/FIG-55-01-architecture-measures-quality-gate-model.svg)
+
+*Figure FIG-55-01. Balanced architecture measures and evidence-based quality gates. Delivery and coverage measures support review but do not prove outcomes; a blocking gate failure cannot be averaged away, and Pending remains a visible gap.*
+
+The upper contract defines how every measure becomes reviewable. The five measure families then inform explicit gates whose outcomes remain separate. A bounded exception requires its own scope, approver, compensating control and review condition, and it never changes a failed blocking gate into an aggregate pass.
+
 ## Audit the full-bank coverage matrix reproducibly
 
 The master matrix joins the dimensions that a reviewer needs to follow across the bank. Its required columns include business domain, business line, legal entity, segment, product, value stream, capability, process, organisation, application, authoritative data or system of record, interface, external network, accounting event, reconciliation, control, critical operation, technology or resilience classification, BIAN mapping, scenario, chapter, status and gap.
@@ -206,6 +212,12 @@ Every finding needs an affected ID, owner, action and verification method. Sever
 ### Step 9: Re-run after repair
 
 Repeat the same validation and audit query. Close a finding only when fresh evidence satisfies its acceptance condition.
+
+![Reproducible full-bank coverage audit flow](../../diagrams/exported/svg/FIG-55-02-full-bank-coverage-audit-flow.svg)
+
+*Figure FIG-55-02. Reproducible full-bank coverage audit flow. The denominator comes from governed required scope, Pending remains a gap, semantic coherence and source evidence are checked beyond the matrix, and findings close only after the same checks are rerun.*
+
+Structural failure stops coverage calculation before any percentage can be produced. The `HB-SCN-09` sample shows that a populated `HB-BIAN-02` field is still `Pending / Unverified`, not verified coverage. Repairs return to the exact failed stage and close only on fresh evidence.
 
 ## Worked audit: immediate domestic payment
 

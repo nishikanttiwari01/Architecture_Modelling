@@ -1,0 +1,62 @@
+@startuml
+title FIG-51-01. Interaction-Style Selection Model
+!include ../../styles/part-v-plantuml-style.puml
+skinparam activity {
+  BackgroundColor #D9E7F5
+  BorderColor #1F4E79
+  DiamondBackgroundColor #FFF0CC
+  DiamondBorderColor #B36B00
+}
+start
+repeat
+  :Define or refine trigger, expected outcome, producer, consumer and authority; <<business>>
+  if (Meaning clear?) then (Yes)
+  else (No)
+    :Meaning unclear: return to contract definition; <<exception>>
+  endif
+repeat while (Meaning unclear?) is (Yes) not (No)
+if (Immediate bounded decision or enquiry?) then (Yes)
+  :API\nHB-INT-015 Payment Entitlement Decision; <<application>>
+  if (Protocol response is business completion?) then (Yes)
+  else (No)
+    :Durable acceptance plus later event/status; <<application>>
+  endif
+else (No)
+  if (One logical owner asked to perform an action?) then (Yes)
+    :Command\nHB-INT-036 Accepted Payment Command; <<application>>
+  else (No)
+    if (Authoritative fact already occurred?) then (Yes)
+      :Event\nHB-INT-066 Intraday Settlement Position Event; <<application>>
+    else (No)
+      if (Bilateral or mixed asynchronous protocol?) then (Yes)
+        :Message\nHB-INT-105 Cross-Border Financial Message; <<application>>
+      else (No)
+        if (Scheduled or grouped controlled population?) then (Yes)
+          :Batch\nHB-INT-082 Subledger Journal Batch; <<information>>
+        else (No)
+          if (Governed bulk document or external submission?) then (Yes)
+            :File\nHB-INT-088 Regulatory Return Submission; <<information>>
+          else (No)
+            if (Human assignment, evidence case hand-off or variable path?) then (Yes)
+              :Workflow\nHB-INT-067 Correspondent Investigation Exchange; <<control>>
+            else (No)
+              :Needs several semantics: compose styles explicitly,\nnot one technology; <<control>>
+            endif
+          endif
+        endif
+      endif
+    endif
+  endif
+endif
+if (Crosses an independently governed network?) then (Yes)
+  :Add external network boundary:\nidentity, calendar, finality, support and contingency; <<external>>
+else (No)
+endif
+:Apply contract checks:\n1 Authority and business completion\n2 Identity and access\n3 Classification\n4 Time and cut-off\n5 Idempotency and duplicates\n6 Correlation\n7 Versioning\n8 Failure, owner and reconciliation; <<control>>
+if (Duplicate or uncertain-outcome behaviour defined?) then (Yes)
+  :Interaction style and governed contract ready for review; <<business>>
+else (No)
+  :Contract incomplete; <<exception>>
+endif
+stop
+@enduml

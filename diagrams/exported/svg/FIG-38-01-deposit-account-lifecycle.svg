@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3520" height="910" viewBox="0 0 3520 910" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-38-01. Deposit and account lifecycle</title>
+  <desc id="desc">FIG-38-01. Deposit and account lifecycle</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="1760" y="26" text-anchor="middle" class="title">FIG-38-01. Deposit and account lifecycle</text>
+<rect x="80" y="60" width="3400" height="70" rx="4" class="pool"/>
+<rect x="80" y="170" width="3400" height="700" rx="4" class="pool"/>
+<rect x="80" y="170" width="3400" height="140" class="lane"/>
+<text x="102" y="224" text-anchor="start" class="poolText">Channel and</text>
+<text x="102" y="242" text-anchor="start" class="poolText">fulfilment</text>
+<rect x="80" y="310" width="3400" height="140" class="lane"/>
+<text x="102" y="364" text-anchor="start" class="poolText">Product and</text>
+<text x="102" y="382" text-anchor="start" class="poolText">pricing</text>
+<rect x="80" y="450" width="3400" height="140" class="lane"/>
+<text x="102" y="496" text-anchor="start" class="poolText">Deposit</text>
+<text x="102" y="513" text-anchor="start" class="poolText">account</text>
+<text x="102" y="530" text-anchor="start" class="poolText">servicing</text>
+<rect x="80" y="590" width="3400" height="140" class="lane"/>
+<text x="102" y="636" text-anchor="start" class="poolText">Interest,</text>
+<text x="102" y="653" text-anchor="start" class="poolText">fees and</text>
+<text x="102" y="670" text-anchor="start" class="poolText">correspondence</text>
+<rect x="80" y="730" width="3400" height="140" class="lane"/>
+<text x="102" y="784" text-anchor="start" class="poolText">Finance and</text>
+<text x="102" y="802" text-anchor="start" class="poolText">reconciliation</text>
+<circle cx="218" cy="240" r="18" class="event"/>
+<rect x="208" y="233" width="20" height="14" class="messageIcon"/>
+<path d="M208 233 L218 241 L228 233" class="iconLine"/>
+<text x="225" y="266" text-anchor="middle" class="small">Eligible customer</text>
+<text x="225" y="282" text-anchor="middle" class="small">requests deposit</text>
+<text x="225" y="298" text-anchor="middle" class="small">product</text>
+<rect x="290" y="350" width="190" height="60" rx="10" class="task"/>
+<text x="385" y="361" text-anchor="middle" class="label">Retrieve authorised product</text>
+<text x="385" y="377" text-anchor="middle" class="label">and price · HB-APP-013 /</text>
+<text x="385" y="393" text-anchor="middle" class="label">HB-APP-014 · HB-CTRL-07 ·</text>
+<text x="385" y="409" text-anchor="middle" class="label">HB-INT-019</text>
+<rect x="530" y="210" width="180" height="60" rx="10" class="task"/>
+<text x="620" y="237" text-anchor="middle" class="label">Confirm customer, mandate</text>
+<text x="620" y="253" text-anchor="middle" class="label">and due-diligence status</text>
+<polygon points="795,205 830,240 795,275 760,240" class="gateway"/>
+<text x="795" y="245" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="795" y="282" text-anchor="middle" class="small">Eligibility</text>
+<text x="795" y="298" text-anchor="middle" class="small">outcome?</text>
+<rect x="870" y="350" width="150" height="60" rx="10" class="task"/>
+<text x="945" y="377" text-anchor="middle" class="label">Evaluate eligibility</text>
+<text x="945" y="393" text-anchor="middle" class="label">referral</text>
+<rect x="1060" y="210" width="140" height="60" rx="10" class="task"/>
+<text x="1130" y="245" text-anchor="middle" class="label">Present terms</text>
+<polygon points="1275,205 1310,240 1275,275 1240,240" class="gateway"/>
+<polygon points="1275,224 1290,235 1284,253 1266,253 1260,235" class="eventMarker"/>
+<circle cx="1275" cy="240" r="9" class="eventMarkerCircle"/>
+<text x="1275" y="282" text-anchor="middle" class="small">Await terms</text>
+<text x="1275" y="298" text-anchor="middle" class="small">response</text>
+<circle cx="1378" cy="240" r="18" class="event"/>
+<circle cx="1378" cy="240" r="13" class="innerEvent"/>
+<rect x="1368" y="233" width="20" height="14" class="messageIcon"/>
+<path d="M1368 233 L1378 241 L1388 233" class="iconLine"/>
+<text x="1378" y="274" text-anchor="middle" class="small">Terms accepted</text>
+<circle cx="1458" cy="240" r="18" class="event"/>
+<circle cx="1458" cy="240" r="13" class="innerEvent"/>
+<rect x="1448" y="233" width="20" height="14" class="messageIcon"/>
+<path d="M1448 233 L1458 241 L1468 233" class="iconLine"/>
+<text x="1458" y="290" text-anchor="middle" class="small">Customer</text>
+<text x="1458" y="306" text-anchor="middle" class="small">withdraws</text>
+<circle cx="1538" cy="240" r="18" class="event"/>
+<circle cx="1538" cy="240" r="13" class="innerEvent"/>
+<circle cx="1538" cy="240" r="11" class="timerIcon"/>
+<path d="M1538 240 L1538 231 M1538 240 L1546 244" class="timerHand"/>
+<text x="1540" y="269" text-anchor="middle" class="small">Terms-response</text>
+<text x="1540" y="285" text-anchor="middle" class="small">period expired</text>
+<circle cx="1638" cy="240" r="18" class="end"/>
+<text x="1640" y="282" text-anchor="middle" class="small">Refused,</text>
+<text x="1640" y="298" text-anchor="middle" class="small">withdrawn or</text>
+<text x="1640" y="314" text-anchor="middle" class="small">failed</text>
+<rect x="1600" y="485" width="160" height="60" rx="10" class="task"/>
+<text x="1680" y="512" text-anchor="middle" class="label">Create agreement and</text>
+<text x="1680" y="528" text-anchor="middle" class="label">account · HB-APP-020</text>
+<polygon points="1835,340 1870,375 1835,410 1800,375" class="gateway"/>
+<text x="1835" y="380" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="1835" y="418" text-anchor="middle" class="small">Product</text>
+<text x="1835" y="434" text-anchor="middle" class="small">path?</text>
+<polygon points="1945,480 1980,515 1945,550 1910,515" class="gateway"/>
+<text x="1945" y="520" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="1945" y="559" text-anchor="middle" class="small">Funding required</text>
+<text x="1945" y="575" text-anchor="middle" class="small">before activation?</text>
+<rect x="2020" y="485" width="150" height="60" rx="10" class="sendTask"/>
+<text x="2095" y="512" text-anchor="middle" class="label">Send funding</text>
+<text x="2095" y="528" text-anchor="middle" class="label">instructions</text>
+<polygon points="2245,480 2280,515 2245,550 2210,515" class="gateway"/>
+<polygon points="2245,499 2260,510 2254,528 2236,528 2230,510" class="eventMarker"/>
+<circle cx="2245" cy="515" r="9" class="eventMarkerCircle"/>
+<text x="2245" y="556" text-anchor="middle" class="small">Await required</text>
+<text x="2245" y="572" text-anchor="middle" class="small">funding</text>
+<circle cx="2348" cy="515" r="18" class="event"/>
+<circle cx="2348" cy="515" r="13" class="innerEvent"/>
+<rect x="2338" y="508" width="20" height="14" class="messageIcon"/>
+<path d="M2338 508 L2348 516 L2358 508" class="iconLine"/>
+<text x="2350" y="544" text-anchor="middle" class="small">Funding</text>
+<text x="2350" y="560" text-anchor="middle" class="small">confirmed</text>
+<circle cx="2428" cy="515" r="18" class="event"/>
+<circle cx="2428" cy="515" r="13" class="innerEvent"/>
+<rect x="2418" y="508" width="20" height="14" class="messageIcon"/>
+<path d="M2418 508 L2428 516 L2438 508" class="iconLine"/>
+<text x="2428" y="544" text-anchor="middle" class="small">Customer</text>
+<text x="2428" y="560" text-anchor="middle" class="small">withdraws</text>
+<circle cx="2508" cy="515" r="18" class="event"/>
+<circle cx="2508" cy="515" r="13" class="innerEvent"/>
+<circle cx="2508" cy="515" r="11" class="timerIcon"/>
+<path d="M2508 515 L2508 506 M2508 515 L2516 519" class="timerHand"/>
+<text x="2510" y="544" text-anchor="middle" class="small">Funding period</text>
+<text x="2510" y="560" text-anchor="middle" class="small">expired</text>
+<rect x="2590" y="485" width="140" height="60" rx="10" class="task"/>
+<text x="2660" y="512" text-anchor="middle" class="label">Activate account ·</text>
+<text x="2660" y="528" text-anchor="middle" class="label">HB-CTRL-08</text>
+<rect x="2770" y="465" width="150" height="60" rx="8" class="subProcess"/>
+<text x="2845" y="477" text-anchor="middle" class="label">Recurring deposit</text>
+<text x="2845" y="493" text-anchor="middle" class="label">servicing</text>
+<rect x="2837" y="507" width="16" height="16" class="markerBadge"/>
+<path d="M2840 515 L2850 515 M2845 510 L2845 520" class="iconLine"/>
+<rect x="2770" y="535" width="150" height="50" rx="8" class="subProcess"/>
+<text x="2845" y="547" text-anchor="middle" class="label">Term-deposit</text>
+<text x="2845" y="563" text-anchor="middle" class="label">servicing</text>
+<rect x="2837" y="567" width="16" height="16" class="markerBadge"/>
+<path d="M2840 575 L2850 575 M2845 570 L2845 580" class="iconLine"/>
+<circle cx="2848" cy="585" r="18" class="event"/>
+<circle cx="2848" cy="585" r="13" class="innerEvent"/>
+<rect x="2838" y="578" width="20" height="14" class="messageIcon"/>
+<path d="M2838 578 L2848 586 L2858 578" class="iconLine"/>
+<rect x="1700" y="625" width="170" height="60" rx="10" class="task"/>
+<text x="1785" y="644" text-anchor="middle" class="label">Calculate interest and</text>
+<text x="1785" y="660" text-anchor="middle" class="label">fees · HB-APP-021 · HB-</text>
+<text x="1785" y="676" text-anchor="middle" class="label">CTRL-09</text>
+<polygon points="1945,620 1980,655 1945,690 1910,655" class="gateway"/>
+<text x="1945" y="660" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="1945" y="688" text-anchor="middle" class="small">Accrual</text>
+<text x="1945" y="704" text-anchor="middle" class="small">calculation</text>
+<text x="1945" y="720" text-anchor="middle" class="small">successful?</text>
+<rect x="2020" y="640" width="160" height="60" rx="10" class="task"/>
+<text x="2100" y="659" text-anchor="middle" class="label">Own calculation</text>
+<text x="2100" y="675" text-anchor="middle" class="label">exception and</text>
+<text x="2100" y="691" text-anchor="middle" class="label">controlled rerun</text>
+<rect x="2020" y="765" width="180" height="60" rx="10" class="task"/>
+<text x="2110" y="784" text-anchor="middle" class="label">Publish HB-INT-028</text>
+<text x="2110" y="800" text-anchor="middle" class="label">Deposit Accrual Event to</text>
+<text x="2110" y="816" text-anchor="middle" class="label">HB-APP-076</text>
+<rect x="2240" y="625" width="180" height="60" rx="10" class="task"/>
+<text x="2330" y="644" text-anchor="middle" class="label">Generate statement or</text>
+<text x="2330" y="660" text-anchor="middle" class="label">notice · HB-APP-022 · HB-</text>
+<text x="2330" y="676" text-anchor="middle" class="label">CTRL-43</text>
+<rect x="2460" y="625" width="170" height="60" rx="10" class="task"/>
+<text x="2545" y="652" text-anchor="middle" class="label">Resolve returned</text>
+<text x="2545" y="668" text-anchor="middle" class="label">communication</text>
+<circle cx="2698" cy="655" r="18" class="event"/>
+<circle cx="2698" cy="655" r="13" class="innerEvent"/>
+<circle cx="2698" cy="655" r="11" class="timerIcon"/>
+<path d="M2698 655 L2698 646 M2698 655 L2706 659" class="timerHand"/>
+<text x="2700" y="687" text-anchor="middle" class="small">Governed maturity</text>
+<text x="2700" y="703" text-anchor="middle" class="small">date reached</text>
+<rect x="3010" y="650" width="150" height="60" rx="10" class="task"/>
+<text x="3085" y="677" text-anchor="middle" class="label">Governed early-break</text>
+<text x="3085" y="693" text-anchor="middle" class="label">referral</text>
+<rect x="2750" y="765" width="160" height="60" rx="10" class="task"/>
+<text x="2830" y="792" text-anchor="middle" class="label">Process maturity</text>
+<text x="2830" y="808" text-anchor="middle" class="label">instruction</text>
+<polygon points="2985,760 3020,795 2985,830 2950,795" class="gateway"/>
+<text x="2985" y="800" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2985" y="836" text-anchor="middle" class="small">Maturity</text>
+<text x="2985" y="852" text-anchor="middle" class="small">instruction?</text>
+<rect x="2250" y="765" width="220" height="60" rx="10" class="task"/>
+<text x="2360" y="784" text-anchor="middle" class="label">Compare HB-REC-003 / 004 / 005</text>
+<text x="2360" y="800" text-anchor="middle" class="label">/ 006 · HB-APP-058 / 060; do</text>
+<text x="2360" y="816" text-anchor="middle" class="label">not change sources</text>
+<rect x="2500" y="765" width="160" height="60" rx="10" class="task"/>
+<text x="2580" y="792" text-anchor="middle" class="label">Resolve closure</text>
+<text x="2580" y="808" text-anchor="middle" class="label">conditions</text>
+<polygon points="2715,760 2750,795 2715,830 2680,795" class="gateway"/>
+<text x="2715" y="800" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2715" y="836" text-anchor="middle" class="small">Closure conditions</text>
+<text x="2715" y="852" text-anchor="middle" class="small">resolved?</text>
+<rect x="3190" y="600" width="130" height="60" rx="10" class="task"/>
+<text x="3255" y="635" text-anchor="middle" class="label">Close and retain</text>
+<circle cx="3428" cy="488" r="18" class="end"/>
+<text x="3025" y="520" text-anchor="middle" class="small">Active account</text>
+<circle cx="3428" cy="608" r="18" class="end"/>
+<text x="3025" y="635" text-anchor="middle" class="small">Matured or rolled</text>
+<text x="3025" y="651" text-anchor="middle" class="small">over</text>
+<circle cx="3428" cy="548" r="18" class="end"/>
+<text x="3025" y="572" text-anchor="middle" class="small">Closed and</text>
+<text x="3025" y="588" text-anchor="middle" class="small">retained</text>
+<text x="102" y="88" text-anchor="start" class="poolText">Customer</text>
+<rect x="90" y="146" width="116" height="22" rx="3" class="poolBadge"/>
+<text x="100" y="162" text-anchor="start" class="poolText">Horizon Bank</text>
+<path d="M236 240 L260 240 L260 380 L290 380" class="flow"/>
+<path d="M480 380 L500 380 L500 240 L530 240" class="flow"/>
+<path d="M710 240 L760 240" class="flow"/>
+<path d="M830 240 L1060 240" class="flow"/>
+<text x="948" y="227" text-anchor="middle" class="small">[eligible]</text>
+<path d="M795 275 L795 380 L870 380" class="flow"/>
+<text x="822" y="337" text-anchor="middle" class="small">[refer]</text>
+<path d="M795 205 L795 180 L1638 180 L1638 222" class="flow"/>
+<text x="1022" y="167" text-anchor="middle" class="small">[refuse]</text>
+<path d="M1020 380 L1040 380 L1040 240 L1060 240" class="flow"/>
+<path d="M1200 240 L1240 240" class="flow"/>
+<path d="M1310 220 L1360 240" class="flow"/>
+<text x="1335" y="197" text-anchor="middle" class="small">[accepted]</text>
+<path d="M1310 240 L1440 240" class="flow"/>
+<text x="1382" y="227" text-anchor="middle" class="small">[withdrawn]</text>
+<path d="M1310 260 L1520 240" class="flow"/>
+<text x="1435" y="277" text-anchor="middle" class="small">[expired]</text>
+<path d="M1476 240 L1620 240" class="flow"/>
+<path d="M1556 240 L1620 240" class="flow"/>
+<path d="M1396 240 L1580 240 L1580 515 L1600 515" class="flow"/>
+<path d="M1760 515 L1780 515 L1780 375 L1800 375" class="flow"/>
+<path d="M1870 360 L1890 360 L1890 515 L1910 515" class="flow"/>
+<text x="1900" y="424" text-anchor="middle" class="small">[transaction</text>
+<text x="1900" y="440" text-anchor="middle" class="small">account]</text>
+<path d="M1870 390 L1880 390 L1880 515 L1910 515" class="flow"/>
+<text x="1848" y="404" text-anchor="middle" class="small">[term</text>
+<text x="1848" y="420" text-anchor="middle" class="small">deposit]</text>
+<path d="M1980 515 L2020 515" class="flow"/>
+<text x="2000" y="502" text-anchor="middle" class="small">[yes]</text>
+<path d="M1945 550 L1945 580 L2570 580 L2570 515 L2590 515" class="flow"/>
+<text x="2015" y="567" text-anchor="middle" class="small">[no]</text>
+<path d="M2170 515 L2210 515" class="flow"/>
+<path d="M2280 495 L2330 515" class="flow"/>
+<text x="2320" y="469" text-anchor="middle" class="small">[funding</text>
+<text x="2320" y="485" text-anchor="middle" class="small">confirmed]</text>
+<path d="M2280 515 L2410 515" class="flow"/>
+<text x="2352" y="502" text-anchor="middle" class="small">[withdrawn]</text>
+<path d="M2280 535 L2490 515" class="flow"/>
+<text x="2405" y="552" text-anchor="middle" class="small">[expired]</text>
+<path d="M2366 515 L2590 515" class="flow"/>
+<path d="M2446 515 L2446 300 L1638 300 L1638 258" class="flow"/>
+<path d="M2526 515 L2526 300 L1638 300 L1638 258" class="flow"/>
+<path d="M2730 500 L2770 495" class="flow"/>
+<text x="2760" y="474" text-anchor="middle" class="small">[transaction</text>
+<text x="2760" y="490" text-anchor="middle" class="small">account]</text>
+<path d="M2730 530 L2770 560" class="flow"/>
+<text x="2748" y="544" text-anchor="middle" class="small">[term</text>
+<text x="2748" y="560" text-anchor="middle" class="small">deposit]</text>
+<path d="M2770 495 L1680 495 L1680 655 L1700 655" class="flow"/>
+<path d="M2770 560 L1660 560 L1660 655 L1700 655" class="flow"/>
+<path d="M1870 655 L1910 655" class="flow"/>
+<path d="M1945 690 L1945 795 L2020 795" class="flow"/>
+<text x="1965" y="747" text-anchor="middle" class="small">[yes]</text>
+<path d="M1980 655 L2020 670" class="flow"/>
+<text x="2012" y="642" text-anchor="middle" class="small">[exception]</text>
+<path d="M2020 670 L1990 670 L1990 610 L1785 610 L1785 625" class="flow"/>
+<path d="M2200 795 L2220 795 L2220 655 L2240 655" class="flow"/>
+<path d="M2420 655 L2460 655" class="flow"/>
+<path d="M2630 655 L2680 655" class="flow"/>
+<path d="M2848 603 L2848 680 L3010 680" class="flow"/>
+<text x="2798" y="589" text-anchor="middle" class="small">[early-break</text>
+<text x="2798" y="605" text-anchor="middle" class="small">referral]</text>
+<path d="M3085 710 L3085 795 L2910 795" class="flow"/>
+<path d="M2716 655 L2730 655 L2730 795 L2750 795" class="flow"/>
+<path d="M2910 795 L2950 795" class="flow"/>
+<path d="M2985 760 L2985 608 L3010 608" class="flow"/>
+<text x="3022" y="684" text-anchor="middle" class="small">[roll</text>
+<text x="3022" y="700" text-anchor="middle" class="small">over]</text>
+<path d="M2950 795 L2470 795" class="flow"/>
+<text x="2722" y="782" text-anchor="middle" class="small">[repay]</text>
+<path d="M3020 795 L3350 795 L3350 680 L3160 680" class="flow"/>
+<text x="2882" y="842" text-anchor="middle" class="small">[refer]</text>
+<path d="M2470 795 L2500 795" class="flow"/>
+<path d="M2660 795 L2680 795" class="flow"/>
+<path d="M2750 795 L2750 850 L3255 850 L3255 660" class="flow"/>
+<text x="2735" y="642" text-anchor="middle" class="small">[yes]</text>
+<path d="M2680 795 L2660 795" class="flow"/>
+<text x="2632" y="824" text-anchor="middle" class="small">[no · unresolved</text>
+<text x="2632" y="840" text-anchor="middle" class="small">closure item]</text>
+<path d="M3320 630 L3365 630 L3365 548 L3410 548" class="flow"/>
+<path d="M2920 495 L3410 488" class="flow"/>
+<text x="2960" y="469" text-anchor="middle" class="small">[remains</text>
+<text x="2960" y="485" text-anchor="middle" class="small">serviceable]</text>
+<path d="M218 130 L218 222" class="message"/>
+<text x="310" y="142" text-anchor="middle" class="small">Eligible customer</text>
+<text x="310" y="158" text-anchor="middle" class="small">requests deposit</text>
+<text x="310" y="174" text-anchor="middle" class="small">product</text>
+<path d="M1378 130 L1378 222" class="message"/>
+<text x="1438" y="149" text-anchor="middle" class="small">Terms</text>
+<text x="1438" y="165" text-anchor="middle" class="small">accepted</text>
+<path d="M1458 130 L1458 222" class="message"/>
+<text x="1522" y="149" text-anchor="middle" class="small">Customer</text>
+<text x="1522" y="165" text-anchor="middle" class="small">withdraws</text>
+<path d="M2348 130 L2348 497" class="message"/>
+<text x="2410" y="149" text-anchor="middle" class="small">Funding</text>
+<text x="2410" y="165" text-anchor="middle" class="small">confirmed</text>
+<path d="M2428 130 L2428 497" class="message"/>
+<text x="2492" y="149" text-anchor="middle" class="small">Customer</text>
+<text x="2492" y="165" text-anchor="middle" class="small">withdraws</text>
+<path d="M2848 130 L2848 567" class="message"/>
+<text x="2920" y="141" text-anchor="middle" class="small">Early-break</text>
+<text x="2920" y="157" text-anchor="middle" class="small">request</text>
+<text x="2920" y="173" text-anchor="middle" class="small">received</text>
+</svg>

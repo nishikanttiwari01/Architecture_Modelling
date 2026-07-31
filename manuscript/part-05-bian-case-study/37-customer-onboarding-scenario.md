@@ -131,6 +131,14 @@ A Decision Model and Notation (DMN) model can support repeatable classifications
 
 Horizon Bank's controlled application boundary reflects this distinction. `HB-APP-071 Enterprise Workflow Platform` can run reusable human tasks, and `HB-APP-072 Enterprise Business Rules Platform` can execute controlled deterministic rules. Specialist ownership remains with `HB-APP-017 Know Your Customer Case Management` and the appropriate reviewer.
 
+Figure FIG-37-01 answers what happens next as a prospect applies, supplies evidence, passes through due diligence and receives an authorised outcome. The BPMN collaboration makes the customer messages, five bank responsibility lanes, waits, referrals and failed-establishment repair visible.
+
+![Customer relationship lifecycle](../../diagrams/exported/svg/FIG-37-01-customer-relationship-lifecycle.svg)
+
+*Figure FIG-37-01. Customer relationship lifecycle. It shows how Horizon Bank coordinates application, identity resolution, due diligence, authorised review, relationship establishment and later reassessment; country-specific evidence and timing rules remain outside the figure.*
+
+The process stops before product-account opening and detailed decision logic. It does not define jurisdiction-specific evidence, thresholds or timer durations, and orchestration does not become party-identity or screening authority.
+
 ## Application responsibilities
 
 The full journey uses several logical applications because their responsibilities, owners and authority differ.
@@ -166,6 +174,14 @@ HB-APP-071 --HB-INT-057--> HB-APP-016
 HB-APP-017 --HB-INT-058--> HB-APP-067, when specialist investigation is required
 HB-APP-073 --HB-INT-094--> HB-APP-004
 ```
+
+Figure FIG-37-02 answers which logical applications, decisions, records and controls participate in the same onboarding path. Authority notes distinguish party identity, due-diligence evidence, credentials, documents and communication delivery rather than assigning one global source of truth.
+
+![Onboarding interaction and information authority](../../diagrams/exported/svg/FIG-37-02-onboarding-interaction-information-authority.svg)
+
+*Figure FIG-37-02. Onboarding interaction and information authority. It separates orchestration, party identity, due-diligence decisions, evidence and credentials while showing the governed hand-offs and referral path.*
+
+The sequence is not the human-work BPMN model or a physical protocol design. It marks the missing specialist return interface as a catalogue gap and excludes product opening, credential payloads, jurisdiction rules and exact BIAN mappings.
 
 The arrow does not mean each step succeeds immediately. For `HB-INT-020 Onboarded Party Establishment`, the design needs idempotency, a correlation identifier and an explicit response if the party already exists. `HB-INT-022 Screening Decision for Due Diligence` must distinguish a screening result from the authorised disposition of a potential match. As registered, `HB-INT-057 Onboarding Workflow Handoff` is produced by `HB-APP-071 Enterprise Workflow Platform` for `HB-APP-016 Customer Onboarding Orchestrator`; it needs task ownership, deadline, escalation and restart behaviour. `HB-INT-094 Communication Delivery Event` is produced by `HB-APP-073 Notification and Communications Hub` for `HB-APP-004 Contact Centre Workbench`. Other service-channel consumers would require their own governed interface records.
 

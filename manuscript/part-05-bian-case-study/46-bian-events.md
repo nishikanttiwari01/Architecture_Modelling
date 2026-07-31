@@ -80,6 +80,12 @@ An accounting event is a governed statement that an occurrence has a financial e
 
 The event should contain or reference the originating transaction, legal entity, product, accounting date, value date, currency, amount, event type and rule version. It should not carry an uncontrolled debit and credit selected by the source application. `HB-CTRL-28 Accounting-Event Completeness and Mapping` tests event coverage and mapping governance.
 
+![Eight-stage finance and accounting event backbone with representative events, controls, reconciliations and exceptions](../../diagrams/exported/svg/FIG-46-01-finance-accounting-event-architecture.svg)
+
+Figure FIG-46-01. Finance and accounting event architecture. The eight-stage backbone is illustrated with three representative event traces and grouped governance, reconciliation and exception callouts; the governed catalogues retain the omitted detail.
+
+The paired continuation marker represents a publication gutter, not an integration. Product applications provide governed events to finance; they do not post uncontrolled debit or credit lines directly to the General Ledger.
+
 ### Simplified accounting examples
 
 The following entries are teaching examples, not Horizon Bank accounting policy. Exact recognition, measurement, account names, timing and presentation depend on the agreement, legal entity and approved framework. `Debit` and `credit` show the direction of a balanced entry, while the accounting-event ID preserves the business meaning that caused it.
@@ -172,6 +178,12 @@ For events, use a stable event identifier, originating record, effective time an
 6. `HB-APP-082` assembles a governed dataset with lineage and adjustments.
 7. `HB-APP-062` validates and approves the return, sends it through `HB-INT-088` and retains the acknowledgement under `HB-SOR-24`.
 8. `HB-REC-033` confirms the report-to-source trace. Any correction creates a new governed version and resubmission path.
+
+![BPMN financial-close and regulatory-reporting process with parallel source completion, reconciliation, attestation, submission and correction](../../diagrams/exported/svg/FIG-46-02-financial-close-regulatory-reporting-process.svg)
+
+Figure FIG-46-02. Financial close and regulatory reporting process. It shows how source completion, reconciliation, adjustments, consolidation, attestation, submission and correction are governed and why an acknowledgement alone does not complete the process.
+
+Parallel preparation does not remove the need for joins, approvals and retained evidence. Schedules, technical transfer mechanisms and jurisdiction-specific return rules remain external to this representative process.
 
 The scenario is not complete merely because a file left the bank. Completion includes accepted books, governed exceptions, approval, transmission evidence and an observable response or escalation.
 

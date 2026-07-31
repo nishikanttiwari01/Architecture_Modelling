@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1235" viewBox="0 0 1800 1235" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-34-01. Horizon Bank Application and Integration Landscape</title>
+  <desc id="dsc">FIG-34-01. Horizon Bank Application and Integration Landscape</desc>
+  <rect x="0" y="0" width="1800" height="1235" fill="#FFFFFF"/>
+  <text x="900.0" y="36.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">FIG-34-01. Horizon Bank Application and Integration Landscape</text>
+  <rect x="25.0" y="65.0" width="850.0" height="1040.0" rx="8" ry="8" fill="#FFFFFF" stroke="#007C83" stroke-width="2"/>
+  <text x="450.0" y="85.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111827">Horizon Bank logical application families · bank boundary</text>
+  <rect x="925.0" y="65.0" width="850.0" height="1040.0" rx="8" ry="8" fill="#FFFFFF" stroke="#007C83" stroke-width="2"/>
+  <text x="1350.0" y="85.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111827">Horizon Bank logical application families and external ecosystems</text>
+  <rect x="45.0" y="105.0" width="390.0" height="135.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1.5"/>
+  <text x="51.0" y="125.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">CHANNELS</text>
+  <text x="51.0" y="143.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-001 Public Banking Web [Current]</text>
+  <text x="51.0" y="161.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-002 Retail Mobile Banking [Current]</text>
+  <text x="51.0" y="179.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-006 Corporate Digital Banking [Current]</text>
+  <rect x="465.0" y="105.0" width="390.0" height="205.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1.5"/>
+  <text x="471.0" y="123.0" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">JOURNEY AND WORKFLOW</text>
+  <text x="471.0" y="138.6" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-012 Customer Relationship Management [Current]</text>
+  <text x="471.0" y="154.2" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-016 Customer Onboarding Orchestrator [Target]</text>
+  <text x="471.0" y="169.8" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-017 Know Your Customer Case Management [Current]</text>
+  <text x="471.0" y="185.4" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-070 Enterprise Document and Content Management</text>
+  <text x="471.0" y="201.0" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">[Current]</text>
+  <text x="471.0" y="216.6" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-071 Enterprise Workflow Platform [Target]</text>
+  <text x="471.0" y="232.2" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-074 Enterprise Case Management [Target]</text>
+  <rect x="45.0" y="270.0" width="390.0" height="120.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1.5"/>
+  <text x="51.0" y="290.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">PARTY AND CUSTOMER</text>
+  <text x="51.0" y="308.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-015 Party Master and Customer Information</text>
+  <text x="51.0" y="326.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">[Target]</text>
+  <text x="51.0" y="344.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-018 Name and Sanctions Screening [Current]</text>
+  <rect x="465.0" y="340.0" width="390.0" height="120.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1.5"/>
+  <text x="471.0" y="360.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">PRODUCT CATALOGUE AND PRICING</text>
+  <text x="471.0" y="378.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-013 Enterprise Product Catalogue [Target]</text>
+  <text x="471.0" y="396.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-014 Pricing and Fee Management [Target]</text>
+  <rect x="45.0" y="420.0" width="390.0" height="215.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1.5"/>
+  <text x="51.0" y="438.0" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">PRODUCT PROCESSORS</text>
+  <text x="51.0" y="453.6" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-020 Deposit Account Processing [Current]</text>
+  <text x="51.0" y="469.2" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-027 Loan and Facility Servicing [Current]</text>
+  <text x="51.0" y="484.8" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-042 Card Processing and Clearing [Current]</text>
+  <text x="51.0" y="500.4" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-048 Trade Finance Processing [Current]</text>
+  <text x="51.0" y="516.0" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-051 Securities Processing [Current]</text>
+  <text x="51.0" y="531.6" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">HB-APP-054 Treasury Trading and Position Management [Current]</text>
+  <rect x="465.0" y="490.0" width="390.0" height="215.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1.5"/>
+  <text x="471.0" y="510.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">TRANSACTION PROCESSORS</text>
+  <text x="471.0" y="528.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-034 Payment Orchestration [Target]</text>
+  <text x="471.0" y="546.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-036 Settlement and Nostro Management [Current]</text>
+  <text x="471.0" y="564.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-037 Payment Investigations and Exceptions</text>
+  <text x="471.0" y="582.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">[Current]</text>
+  <text x="471.0" y="619.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Domain processors exchange governed API, command,</text>
+  <text x="471.0" y="637.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">event, message, workflow, batch or file contracts. Platforms</text>
+  <text x="471.0" y="655.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">carry interactions; they do not own domain semantics.</text>
+  <rect x="45.0" y="665.0" width="390.0" height="185.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="51.0" y="685.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">RISK AND CONTROL</text>
+  <text x="51.0" y="703.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-018 Name and Sanctions Screening [Current]</text>
+  <text x="51.0" y="721.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-030 Credit Exposure Aggregation [Target]</text>
+  <text x="51.0" y="739.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-065 Anti-Money Laundering Transaction</text>
+  <text x="51.0" y="757.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Monitoring [Current]</text>
+  <text x="51.0" y="794.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Provides decisions, monitoring or case outcomes; not one</text>
+  <text x="51.0" y="812.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">final approval layer.</text>
+  <rect x="465.0" y="735.0" width="390.0" height="205.0" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="1.5"/>
+  <text x="471.0" y="755.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">FINANCE</text>
+  <text x="471.0" y="773.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-058 Product Subledger Platform [Target]</text>
+  <text x="471.0" y="791.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-059 General Ledger [Current]</text>
+  <text x="471.0" y="809.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-060 Enterprise Reconciliation [Target]</text>
+  <text x="471.0" y="827.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-062 Regulatory Reporting [Current]</text>
+  <text x="471.0" y="864.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Processors produce accounting consequences and</text>
+  <text x="471.0" y="882.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">governed extracts.</text>
+  <rect x="45.0" y="885.0" width="390.0" height="190.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1.5"/>
+  <text x="51.0" y="905.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">INTEGRATION</text>
+  <text x="51.0" y="923.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-075 API Management Platform [Target]</text>
+  <text x="51.0" y="941.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-076 Enterprise Event Streaming Platform [Target]</text>
+  <text x="51.0" y="959.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-077 Enterprise Messaging Platform [Current]</text>
+  <text x="51.0" y="977.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-078 Managed File Transfer Platform [Current]</text>
+  <text x="51.0" y="996.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-079 Enterprise Batch Scheduler [Current]</text>
+  <rect x="465.0" y="970.0" width="390.0" height="125.0" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="1.5"/>
+  <text x="471.0" y="990.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">DATA AND ANALYTICS</text>
+  <text x="471.0" y="1008.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-081 Enterprise Analytical Data Platform [Target]</text>
+  <text x="471.0" y="1026.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-082 Regulatory Data Platform [Target]</text>
+  <text x="471.0" y="1044.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-083 Metadata and Data Lineage Platform [Target]</text>
+  <rect x="945.0" y="105.0" width="810.0" height="220.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="951.0" y="125.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">SECURITY AND OPERATIONS</text>
+  <text x="951.0" y="143.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-085 Security Operations Platform [Current]</text>
+  <text x="951.0" y="161.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-086 Enterprise Observability Platform [Target]</text>
+  <text x="951.0" y="179.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-087 Information Technology Service Management [Current]</text>
+  <text x="951.0" y="197.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-089 Secrets and Cryptographic Key Management [Current]</text>
+  <text x="951.0" y="216.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-090 Resilience Orchestration and Recovery [Target]</text>
+  <text x="951.0" y="252.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Protects, observes and recovers the estate.</text>
+  <rect x="945.0" y="355.0" width="390.0" height="190.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="951.0" y="375.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">PAYMENTS AND CORRESPONDENT BANKING · external</text>
+  <text x="951.0" y="393.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-001 High-Value Payment Network</text>
+  <text x="951.0" y="411.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-002 Retail Payment Clearing Network</text>
+  <text x="951.0" y="429.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-003 Immediate Payment Network</text>
+  <text x="951.0" y="447.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-004 Cross-Border Financial Messaging Network</text>
+  <text x="951.0" y="466.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-005 Correspondent Banking Connectivity</text>
+  <rect x="1365.0" y="355.0" width="390.0" height="125.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="1371.0" y="375.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">CARDS AND MERCHANT ACCEPTANCE · external</text>
+  <text x="1371.0" y="393.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-006 Card Scheme Network</text>
+  <text x="1371.0" y="411.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-007 Merchant Acceptance Connectivity</text>
+  <rect x="1365.0" y="515.0" width="390.0" height="150.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="1371.0" y="535.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">SECURITIES AND MARKETS · external</text>
+  <text x="1371.0" y="553.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-008 Securities Trading Venue Connectivity</text>
+  <text x="1371.0" y="571.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-009 Securities Depository and Custody</text>
+  <text x="1371.0" y="589.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Connectivity</text>
+  <text x="1371.0" y="607.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-010 Market and Reference Data Connectivity</text>
+  <rect x="945.0" y="585.0" width="390.0" height="245.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="951.0" y="605.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">IDENTITY, SCREENING, CREDIT, TAX, REGULATORY,</text>
+  <text x="951.0" y="623.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">TRADE-FINANCE AND ECOSYSTEM CONNECTIVITY ·</text>
+  <text x="951.0" y="641.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">external</text>
+  <text x="951.0" y="659.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-011 Identity Verification Connectivity</text>
+  <text x="951.0" y="677.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-012 Screening Data Connectivity</text>
+  <text x="951.0" y="696.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-013 Credit Information Connectivity</text>
+  <text x="951.0" y="714.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-014 Tax Authority Reporting Gateway</text>
+  <text x="951.0" y="732.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-015 Prudential and Conduct Reporting Gateway</text>
+  <text x="951.0" y="750.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-016 Trade Finance Messaging Network</text>
+  <text x="951.0" y="768.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-EXT-017 Open Banking and Ecosystem Connectivity</text>
+  <rect x="1365.0" y="700.0" width="390.0" height="130.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="1371.0" y="753.6" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">External classes connect only through labelled API, message, file,</text>
+  <text x="1371.0" y="769.2" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">batch or network interactions. The figure asserts no provider,</text>
+  <text x="1371.0" y="784.8" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">membership, service level or unverified contract.</text>
+  <rect x="945.0" y="865.0" width="810.0" height="110.0" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="2.5"/>
+  <text x="951.0" y="897.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">OWNED REPAIR PATH</text>
+  <text x="951.0" y="915.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-037 Payment Investigations and Exceptions [Current] -&gt; HB-APP-074 Enterprise Case Management [Target] -&gt;</text>
+  <text x="951.0" y="934.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-APP-071 Enterprise Workflow Platform [Target]</text>
+  <text x="951.0" y="952.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">The domain case owner remains explicit.</text>
+  <rect x="945.0" y="1000.0" width="810.0" height="80.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1350.0" y="1035.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">CURRENT–TARGET COEXISTENCE</text>
+  <text x="1350.0" y="1054.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">transition adapter or managed coexistence · no invented application record or retirement date</text>
+  <rect x="25.0" y="1140.0" width="1750.0" height="75.0" rx="8" ry="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+  <text x="31.0" y="1181.7" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">Lifecycle tag is primary: [Current] uses a solid standard border; [Target] is written explicitly and requires transition governance. Family bands are view groupings, not catalogue records. The catalogue retains all 90 applications.</text>
+  <path d="M240.0 240.0 L240.0 420.0" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <polygon points="240.0,420.0 235.7,411.0 244.3,411.0" fill="#374151"/>
+  <rect x="160.5" y="254.8" width="159.0" height="35.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="240.0" y="268.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">submits governed business</text>
+  <text x="240.0" y="284.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">interaction to</text>
+  <path d="M240.0 635.0 L240.0 885.0" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <polygon points="240.0,885.0 235.7,876.0 244.3,876.0" fill="#374151"/>
+  <rect x="171.5" y="814.6" width="137.0" height="50.8" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="240.0" y="828.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">processors publish and</text>
+  <text x="240.0" y="844.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">consume governed</text>
+  <text x="240.0" y="859.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">contracts through</text>
+  <path d="M542.0 705.0 L344.3 885.0" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <polygon points="344.3,885.0 348.1,875.7 353.9,882.1" fill="#374151"/>
+  <rect x="364.0" y="846.6" width="125.0" height="50.8" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="426.5" y="860.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">payment processor</text>
+  <text x="426.5" y="876.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">exchanges governed</text>
+  <text x="426.5" y="891.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">contracts through</text>
+  <path d="M435.0 913.8 L465.0 903.7" fill="none" stroke="#6B4C9A" stroke-width="1.5"/>
+  <polygon points="465.0,903.7 457.9,910.7 455.1,902.4" fill="#6B4C9A"/>
+  <rect x="389.9" y="940.3" width="159.0" height="35.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="469.4" y="954.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">delivers accounting and</text>
+  <text x="469.4" y="969.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">reconciliation exchanges to</text>
+  <path d="M435.0 1004.4 L465.0 1008.1" fill="none" stroke="#6B4C9A" stroke-width="1.5"/>
+  <polygon points="465.0,1008.1 455.5,1011.3 456.6,1002.7" fill="#6B4C9A"/>
+  <rect x="371.1" y="1091.7" width="130.0" height="50.8" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="436.1" y="1105.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">delivers governed</text>
+  <text x="436.1" y="1121.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">analytical and lineage</text>
+  <text x="436.1" y="1136.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">exchanges to</text>
+  <path d="M1151.6 325.0 L853.9 490.0" fill="none" stroke="#B36B00" stroke-width="2"/>
+  <polygon points="853.9,490.0 859.7,481.8 863.9,489.4" fill="#B36B00"/>
+  <rect x="898.7" y="322.2" width="133.0" height="35.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="965.2" y="336.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">protects, observes and</text>
+  <text x="965.2" y="351.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">recovers</text>
+  <path d="M855.0 537.6 L945.0 509.9" fill="none" stroke="#5F6368" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polygon points="945.0,509.9 937.7,516.7 935.1,508.4" fill="#5F6368"/>
+  <rect x="852.1" y="539.8" width="137.0" height="50.8" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="920.6" y="553.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">exchanges released</text>
+  <text x="920.6" y="569.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">payment across explicit</text>
+  <text x="920.6" y="585.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">external boundary</text>
+  <path d="M435.0 921.0 L945.0 766.5" fill="none" stroke="#5F6368" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polygon points="945.0,766.5 937.6,773.3 935.1,765.0" fill="#5F6368"/>
+  <rect x="765.1" y="696.0" width="132.0" height="50.8" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="831.1" y="710.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">uses labelled API,</text>
+  <text x="831.1" y="725.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">message, file, batch or</text>
+  <text x="831.1" y="741.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1D2939">network interaction</text>
+</svg>

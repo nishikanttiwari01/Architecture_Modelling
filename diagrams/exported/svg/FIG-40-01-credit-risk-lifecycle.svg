@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="1047" viewBox="0 0 1110 1047" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-40-01-credit-risk-lifecycle</title>
+  <desc id="dsc">FIG-40-01-credit-risk-lifecycle</desc>
+  <rect x="0" y="0" width="1110" height="1047" fill="#FFFFFF"/>
+  <text x="576.0" y="58.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#111827">FIG-40-01. Credit-risk lifecycle</text>
+  <rect x="70.0" y="198.0" width="250.0" height="85.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="195.0" y="233.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-028</text>
+  <text x="195.0" y="262.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Collateral Management</text>
+  <rect x="450.0" y="198.0" width="260.0" height="97.8" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="580.0" y="226.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-029</text>
+  <text x="580.0" y="254.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Limit and Covenant</text>
+  <text x="580.0" y="283.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Management</text>
+  <ellipse cx="955.0" cy="246.2" rx="135.0" ry="63.2" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="3"/>
+  <text x="955.0" y="211.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#111827">HB-APP-030</text>
+  <text x="955.0" y="239.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#111827">Credit Exposure</text>
+  <text x="955.0" y="268.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#111827">Aggregation</text>
+  <text x="955.0" y="296.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#111827">derived at effective time</text>
+  <rect x="70.0" y="436.0" width="250.0" height="97.8" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="1"/>
+  <text x="195.0" y="464.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-027</text>
+  <text x="195.0" y="492.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Loan and Facility</text>
+  <text x="195.0" y="521.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Servicing</text>
+  <rect x="450.0" y="416.0" width="260.0" height="126.4" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="580.0" y="444.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-076</text>
+  <text x="580.0" y="472.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Event Streaming Platform</text>
+  <text x="580.0" y="501.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">transport, not business</text>
+  <text x="580.0" y="529.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">authority</text>
+  <rect x="70.0" y="674.0" width="250.0" height="97.8" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="1"/>
+  <text x="195.0" y="702.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-031</text>
+  <text x="195.0" y="730.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Collections</text>
+  <text x="195.0" y="759.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Management</text>
+  <rect x="450.0" y="674.0" width="260.0" height="85.0" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="1"/>
+  <text x="580.0" y="709.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-032</text>
+  <text x="580.0" y="738.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Recovery and Workout</text>
+  <rect x="820.0" y="654.0" width="270.0" height="126.4" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="1"/>
+  <text x="955.0" y="682.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-058 / 060</text>
+  <text x="955.0" y="710.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Accounting and</text>
+  <text x="955.0" y="739.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">reconciliation</text>
+  <text x="955.0" y="767.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-ACC-11 / 12 / 13</text>
+  <rect x="70.0" y="897.0" width="1020.0" height="130.0" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="3"/>
+  <text x="580.0" y="926.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">OWNED EXCEPTION PATHS</text>
+  <text x="580.0" y="955.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">stale exposure → risk owner • arrears delivery gap → integration owner • cure or restructure →</text>
+  <text x="580.0" y="984.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">collections authority • write-off with continuing recovery → finance and recovery owners • reconciliation</text>
+  <text x="580.0" y="1012.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">break → evidence owner</text>
+  <path d="M320.0 242.6 L450.0 244.7" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="450.0,244.7 440.9,248.9 441.1,240.3" fill="#333333"/>
+  <rect x="319.0" y="227.4" width="132.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="385.0" y="251.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">updates limit</text>
+  <path d="M710.0 246.7 L820.0 246.5" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="820.0,246.5 811.0,250.8 811.0,242.1" fill="#333333"/>
+  <rect x="699.5" y="230.3" width="131.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="765.0" y="254.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">qualifies use</text>
+  <path d="M320.0 445.6 L820.0 288.6" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="820.0,288.6 812.7,295.4 810.1,287.2" fill="#333333"/>
+  <rect x="498.5" y="350.8" width="143.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="570.0" y="374.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">supplies state</text>
+  <path d="M320.0 483.0 L450.0 481.1" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="450.0,481.1 441.1,485.6 440.9,476.9" fill="#333333"/>
+  <rect x="271.8" y="381.0" width="224.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="383.7" y="405.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">publishes HB-INT-032</text>
+  <path d="M480.2 542.4 L272.3 674.0" fill="none" stroke="#B3261E" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polygon points="272.3,674.0 277.5,665.5 282.2,672.8" fill="#B3261E"/>
+  <rect x="312.7" y="591.9" width="127.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="376.2" y="615.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">delivery gap</text>
+  <path d="M853.3 309.4 L681.7 416.0" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="681.7,416.0 687.1,407.6 691.7,414.9" fill="#333333"/>
+  <rect x="655.5" y="346.4" width="224.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="767.5" y="370.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">publishes HB-INT-034</text>
+  <path d="M320.0 720.8 L450.0 718.7" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="450.0,718.7 441.1,723.1 440.9,714.5" fill="#333333"/>
+  <rect x="273.8" y="631.7" width="220.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="383.8" y="655.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">HB-INT-035 accepted</text>
+  <path d="M710.0 716.7 L820.0 716.9" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="820.0,716.9 811.0,721.3 811.0,712.6" fill="#333333"/>
+  <rect x="678.2" y="615.8" width="174.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="765.2" y="639.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">accounting event</text>
+  <path d="M820.0 716.9 L710.0 716.7" fill="none" stroke="#B3261E" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polygon points="710.0,716.7 719.0,712.4 719.0,721.1" fill="#B3261E"/>
+  <rect x="668.8" y="785.3" width="192.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="764.8" y="809.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">recovery continues</text>
+</svg>

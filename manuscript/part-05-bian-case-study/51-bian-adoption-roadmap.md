@@ -74,6 +74,12 @@ An interface is a governed point of interaction. Its style describes how informa
 
 The style does not necessarily determine the wire protocol. A command may be sent through an API or durable queue. A file can be transferred interactively or on a schedule. The catalogue type expresses the business interaction; the detailed contract records transport and runtime behaviour.
 
+![Question-first interaction-style selection model](../../diagrams/exported/svg/FIG-51-01-interaction-style-selection-model.svg)
+
+*Figure FIG-51-01. Question-first interaction-style selection model. The business meaning and completion rule select API, command, event, message, batch, file or workflow; an external network adds a trust and operating boundary rather than replacing the exchange style.*
+
+The model is a first filter, not a transport selector. Every result still requires the same authority, identity, classification, timing, duplicate, correlation, version and operational checks. Several styles may be composed explicitly when one exchange contains more than one semantic role.
+
 ## A minimum governed contract
 
 Every material interface needs enough information for designers, consumers, control owners and operators to reach the same interpretation.
@@ -218,6 +224,12 @@ These records do not claim that Horizon Bank is a member of a named scheme or us
 11. `HB-REC-012`, `HB-REC-014` and `HB-REC-015` compare instruction, processing, settlement, ledger and correspondent evidence.
 
 The trace includes APIs, a command, messages, an event, external networks and workflow. Using one integration style for every step would make the model less accurate.
+
+![Payment contract and event sequence](../../diagrams/exported/svg/FIG-51-02-payment-contract-event-sequence.svg)
+
+*Figure FIG-51-02. Payment contract and event sequence. Synchronous entitlement and screening decisions precede a durable accepted-payment command, while clearing, correspondent exchange, settlement-position events and later status remain separate observable outcomes with explicit repair paths.*
+
+The sequence separates receipt, acceptance, clearing and settlement. A duplicate command returns the earlier result without creating a second clearing instruction, while an unknown external outcome enters investigation and reconciliation before replay or closure. The later customer-status path is conceptual and therefore carries no invented interface identifier.
 
 ## Choosing the style
 

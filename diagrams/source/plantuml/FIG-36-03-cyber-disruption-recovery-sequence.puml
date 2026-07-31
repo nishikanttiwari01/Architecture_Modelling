@@ -1,0 +1,102 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-36-03. Cyber-Disruption Recovery Sequence
+hide footbox
+skinparam ParticipantPadding 4
+skinparam BoxPadding 4
+skinparam maxMessageSize 40
+
+note across
+  HB-SCN-19 Recover Payment Service after Cyber Disruption
+  HB-CRIT-02 Make a Time-Critical Payment | HB-CRIT-18 Contain and Recover from a Material Cyber Incident
+  HB-CRIT-19 Coordinate Enterprise Service Recovery
+end note
+
+box "Detection and incident"
+participant "HB-APP-086" as Obs <<application>>
+participant "HB-APP-085" as Sec <<control>>
+participant "HB-APP-087" as ITSM <<application>>
+end box
+box "Business decision and payment"
+participant "Payment, settlement, account and finance owners" as Owners <<business>>
+participant "HB-APP-034" as Pay <<application>>
+end box
+box "Recovery and service operation"
+participant "HB-APP-088" as Inventory <<application>>
+participant "HB-APP-089" as Keys <<control>>
+participant "HB-APP-090" as Recovery <<application>>
+end box
+box "Reconciliation and communication"
+participant "Reconciliation owners\nHB-REC-012 to HB-REC-016 where applicable" as Recon <<information>>
+participant "HB-APP-073" as Comms <<application>>
+end box
+
+note over Obs,ITSM
+  HB-APP-086 Enterprise Observability Platform | HB-APP-085 Security Operations Platform
+  HB-APP-087 Information Technology Service Management
+end note
+note over Owners,Pay
+  Payment, settlement, account and finance owners | HB-APP-034 Payment Orchestration
+end note
+note over Inventory,Recovery
+  HB-APP-088 Configuration and Service Inventory | HB-APP-089 Secrets and Cryptographic Key Management
+  HB-APP-090 Resilience Orchestration and Recovery
+end note
+note over Recon,Comms
+  Reconciliation owners | HB-APP-073 Notification and Communications Hub
+end note
+
+Obs -> Sec : 1. HB-INT-096 Security-Relevant Observability Event
+Obs -> ITSM : 1. HB-INT-098 Operational Alert to Incident
+activate Sec
+Sec -> Keys : 2. assess under HB-CTRL-38 Security Monitoring and Incident Response;\ncontain identities and keys; preserve evidence
+Sec -> Owners : 2. authorised scope and containment assessment
+
+alt Benign or contained; no recovery invocation
+  Owners -> ITSM : retain disposition and evidence
+else Material disruption
+  Owners -> Pay : 3. decide stop, queue, restrict or reroute eligible instructions
+  note over Owners,Pay
+    Screening and duplicate controls cannot be bypassed.
+  end note
+  alt Unsafe degraded mode
+    Owners -> Pay : reject mode; remain stopped or restricted
+  else Authorised degraded mode
+    Recovery -> Inventory : 4. obtain dependency context
+    Recovery -> ITSM : 4. HB-INT-099 Recovery Workflow Handoff
+    Recovery -> Keys : 5. restore verified artefacts, identities and keys under\nHB-CTRL-40 Backup, Restore and Recovery Test
+    note over Recovery
+      Physical clean-room design is a stated gap.
+    end note
+    alt Restore or identity/key validation fails
+      Recovery -> ITSM : recovery blocked; retain restricted service
+    else Validation succeeds
+      Owners -> Recon : 6. establish replay boundary and compare populations
+      Recon -> Recon : HB-REC-012 Payment Instruction to Processing Status
+      Recon -> Recon : HB-REC-013 Payment Clearing Submission and Response
+      Recon -> Recon : HB-REC-014 Settlement Account and Payment Ledger
+      Recon -> Recon : HB-REC-015 Correspondent Cash and Nostro
+      Recon -> Recon : HB-REC-016 Foreign-Exchange Trade and Settlement, when applicable
+      alt Reconciliation break unresolved
+        Recon -> Owners : prevent normal-service declaration
+      else Reconciled
+        Owners --> Comms : 7. governed communication request interface pending
+        Comms -> Owners : delivery evidence
+        Owners -> ITSM : 8. validate normal service; control failback; retain evidence
+        alt Failback fails
+          ITSM -> Owners : continue restricted service and repair
+        else Failback validated
+          ITSM -> Sec : close only with incident, recovery, reconciliation and communication evidence
+        end
+      end
+    end
+  end
+end
+deactivate Sec
+
+note across
+  Classifications: HB-TECH-009 Payments Processing Classification |
+  HB-TECH-027 Cybersecurity and Secrets Control-Plane Classification |
+  HB-TECH-030 Backup, Recovery and Continuity Services Classification
+end note
+@enduml

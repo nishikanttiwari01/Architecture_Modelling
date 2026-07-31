@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2940" height="1220" viewBox="0 0 2940 1220" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-53-02. Data-migration and cutover control flow</title>
+  <desc id="desc">FIG-53-02. Data-migration and cutover control flow</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="1470" y="26" text-anchor="middle" class="title">FIG-53-02. Data-migration and cutover control flow</text>
+<rect x="40" y="60" width="2860" height="1120" rx="4" class="pool"/>
+<rect x="70" y="60" width="2830" height="260" class="lane"/>
+<text x="92" y="166" text-anchor="start" class="poolText">Business and</text>
+<text x="92" y="183" text-anchor="start" class="poolText">data</text>
+<text x="92" y="200" text-anchor="start" class="poolText">ownership</text>
+<rect x="70" y="320" width="2830" height="300" class="lane"/>
+<text x="92" y="454" text-anchor="start" class="poolText">Migration</text>
+<text x="92" y="472" text-anchor="start" class="poolText">delivery</text>
+<rect x="70" y="620" width="2830" height="260" class="lane"/>
+<text x="92" y="734" text-anchor="start" class="poolText">Finance and</text>
+<text x="92" y="752" text-anchor="start" class="poolText">control</text>
+<rect x="70" y="880" width="2830" height="300" class="lane"/>
+<text x="92" y="1006" text-anchor="start" class="poolText">Operations</text>
+<text x="92" y="1023" text-anchor="start" class="poolText">and decision</text>
+<text x="92" y="1040" text-anchor="start" class="poolText">authority</text>
+<circle cx="138" cy="168" r="18" class="event"/>
+<rect x="128" y="161" width="20" height="14" class="messageIcon"/>
+<path d="M128 161 L138 169 L148 161" class="iconLine"/>
+<rect x="190" y="125" width="180" height="80" rx="10" class="userTask"/>
+<text x="280" y="162" text-anchor="middle" class="label">Define population and</text>
+<text x="280" y="178" text-anchor="middle" class="label">exclusions</text>
+<rect x="400" y="125" width="190" height="80" rx="10" class="userTask"/>
+<text x="495" y="162" text-anchor="middle" class="label">Assign authority before,</text>
+<text x="495" y="178" text-anchor="middle" class="label">during and after</text>
+<polygon points="655,140 680,165 655,190 630,165" class="gateway"/>
+<text x="655" y="170" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="720" y="125" width="210" height="80" rx="10" class="userTask"/>
+<text x="825" y="162" text-anchor="middle" class="label">Approve transformation and</text>
+<text x="825" y="178" text-anchor="middle" class="label">defaulting rules</text>
+<rect x="760" y="390" width="180" height="80" rx="10" class="serviceTask"/>
+<text x="850" y="427" text-anchor="middle" class="label">Extract controlled</text>
+<text x="850" y="443" text-anchor="middle" class="label">snapshot</text>
+<circle cx="858" cy="470" r="18" class="event"/>
+<circle cx="858" cy="470" r="13" class="innerEvent"/>
+<path d="M851 480 L857 460 L861 468 L867 460 L862 480 L858 472 Z" class="errorIcon"/>
+<rect x="980" y="390" width="180" height="80" rx="10" class="serviceTask"/>
+<text x="1070" y="427" text-anchor="middle" class="label">Repair transformation</text>
+<text x="1070" y="443" text-anchor="middle" class="label">with lineage</text>
+<rect x="1200" y="390" width="180" height="80" rx="10" class="serviceTask"/>
+<text x="1290" y="435" text-anchor="middle" class="label">Load rehearsal target</text>
+<rect x="1600" y="390" width="180" height="80" rx="10" class="serviceTask"/>
+<text x="1690" y="435" text-anchor="middle" class="label">Run technical controls</text>
+<polygon points="1835,405 1860,430 1835,455 1810,430" class="gateway"/>
+<text x="1835" y="435" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1900" y="680" width="230" height="90" rx="10" class="serviceTask"/>
+<text x="2015" y="722" text-anchor="middle" class="label">Run business reconciliations:</text>
+<text x="2015" y="738" text-anchor="middle" class="label">HB-REC-012 and HB-REC-014</text>
+<rect x="2170" y="685" width="190" height="80" rx="10" class="userTask"/>
+<text x="2265" y="722" text-anchor="middle" class="label">Review reconciliation</text>
+<text x="2265" y="738" text-anchor="middle" class="label">breaks</text>
+<polygon points="2425,700 2450,725 2425,750 2400,725" class="gateway"/>
+<text x="2425" y="730" text-anchor="middle" class="gatewayMarker">X</text>
+<polygon points="2525,700 2550,725 2525,750 2500,725" class="gateway"/>
+<text x="2525" y="730" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="2580" y="930" width="160" height="75" rx="10" class="userTask"/>
+<text x="2660" y="972" text-anchor="middle" class="label">Authorise cutover</text>
+<circle cx="2788" cy="968" r="18" class="event"/>
+<circle cx="2788" cy="968" r="13" class="innerEvent"/>
+<circle cx="2788" cy="968" r="11" class="timerIcon"/>
+<path d="M2788 968 L2788 959 M2788 968 L2796 972" class="timerHand"/>
+<rect x="2420" y="1030" width="190" height="80" rx="10" class="serviceTask"/>
+<text x="2515" y="1067" text-anchor="middle" class="label">Switch governed population</text>
+<text x="2515" y="1083" text-anchor="middle" class="label">route</text>
+<circle cx="2518" cy="1110" r="18" class="event"/>
+<circle cx="2518" cy="1110" r="13" class="innerEvent"/>
+<circle cx="2518" cy="1110" r="11" class="timerIcon"/>
+<path d="M2518 1110 L2518 1101 M2518 1110 L2526 1114" class="timerHand"/>
+<circle cx="2588" cy="1110" r="18" class="event"/>
+<circle cx="2588" cy="1110" r="13" class="innerEvent"/>
+<path d="M2581 1120 L2587 1100 L2591 1108 L2597 1100 L2592 1120 L2588 1112 Z" class="errorIcon"/>
+<rect x="2180" y="1030" width="190" height="80" rx="10" class="serviceTask"/>
+<text x="2275" y="1075" text-anchor="middle" class="label">Monitor cutover outcomes</text>
+<polygon points="2105,1045 2130,1070 2105,1095 2080,1070" class="gateway"/>
+<text x="2105" y="1075" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1840" y="1030" width="200" height="80" rx="10" class="userTask"/>
+<text x="1940" y="1067" text-anchor="middle" class="label">Decide rollback or forward</text>
+<text x="1940" y="1083" text-anchor="middle" class="label">recovery</text>
+<polygon points="1765,1045 1790,1070 1765,1095 1740,1070" class="gateway"/>
+<text x="1765" y="1075" text-anchor="middle" class="gatewayMarker">X</text>
+<circle cx="1598" cy="1028" r="18" class="end"/>
+<circle cx="1598" cy="1108" r="18" class="end"/>
+<circle cx="2038" cy="938" r="18" class="event"/>
+<circle cx="2038" cy="938" r="13" class="innerEvent"/>
+<polygon points="1325,1045 1350,1070 1325,1095 1300,1070" class="gateway"/>
+<text x="1325" y="1075" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1050" y="1030" width="210" height="80" rx="10" class="serviceTask"/>
+<text x="1155" y="1067" text-anchor="middle" class="label">Revoke old access, jobs and</text>
+<text x="1155" y="1083" text-anchor="middle" class="label">routes</text>
+<rect x="820" y="1030" width="190" height="80" rx="10" class="userTask"/>
+<text x="915" y="1075" text-anchor="middle" class="label">Approve decommissioning</text>
+<circle cx="758" cy="1070" r="18" class="end"/>
+<circle cx="1338" cy="1138" r="18" class="end"/>
+<circle cx="618" cy="1058" r="18" class="end"/>
+<rect x="50" y="36" width="292" height="22" rx="3" class="poolBadge"/>
+<text x="60" y="44" text-anchor="start" class="poolText">Horizon Bank migration</text>
+<text x="60" y="60" text-anchor="start" class="poolText">and cutover</text>
+<path d="M156 168 L190 165" class="flow"/>
+<path d="M370 165 L400 165" class="flow"/>
+<path d="M590 165 L630 165" class="flow"/>
+<path d="M680 165 L720 165" class="flow"/>
+<path d="M825 205 L850 390" class="flow"/>
+<path d="M940 430 L980 430" class="flow"/>
+<path d="M1160 430 L1200 430" class="flow"/>
+<path d="M1380 430 L1600 430" class="flow"/>
+<path d="M1780 430 L1810 430" class="flow"/>
+<path d="M1835 455 L2015 680" class="flow"/>
+<path d="M2130 725 L2170 725" class="flow"/>
+<path d="M2360 725 L2400 725" class="flow"/>
+<path d="M2450 725 L2500 725" class="flow"/>
+<path d="M2525 750 L2660 930" class="flow"/>
+<path d="M2740 968 L2770 968" class="flow"/>
+<path d="M2788 986 L2515 1030" class="flow"/>
+<path d="M2420 1070 L2370 1070" class="flow"/>
+<path d="M2180 1070 L2130 1070" class="flow"/>
+<path d="M2105 1045 L2038 956" class="flow"/>
+<path d="M2080 1070 L2040 1070" class="flow"/>
+<path d="M1840 1070 L1790 1070" class="flow"/>
+<path d="M1740 1070 L1598 1046" class="flow"/>
+<path d="M1765 1095 L1598 1090" class="flow"/>
+<path d="M2020 938 L1325 1045" class="flow"/>
+<path d="M1300 1070 L1260 1070" class="flow"/>
+<path d="M1050 1070 L1010 1070" class="flow"/>
+<path d="M1835 405 L1070 390" class="flow"/>
+<path d="M2425 750 L2265 765" class="flow"/>
+<path d="M2525 700 L618 1040" class="flow"/>
+<path d="M1325 1095 L1338 1120" class="flow"/>
+<path d="M820 1070 L776 1070" class="flow"/>
+</svg>

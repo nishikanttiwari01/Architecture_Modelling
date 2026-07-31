@@ -1,0 +1,24 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-34-03. Integration-Style Portfolio
+top to bottom direction
+skinparam linetype ortho
+
+rectangle "Immediate interaction\nAPI: provides an immediate governed result to a consumer\nHB-INT-015 Payment Entitlement Decision: HB-APP-010 -> HB-APP-034\nHB-INT-038 Foreign Exchange Quote: HB-APP-039 -> HB-APP-034\nReview: timing | producer/consumer authority | duplicate or replay | failure owner | evidence\nException: timeout or rejection" as API <<application>>
+rectangle "Asynchronous interaction\nCOMMAND: requests an accountable responsibility to act\nHB-INT-020 Onboarded Party Establishment: HB-APP-016 -> HB-APP-015\nHB-INT-036 Accepted Payment Command: HB-APP-033 -> HB-APP-034\nReview: timing | producer/consumer authority | duplicate or replay | failure owner | evidence\nException: duplicate or rejected action" as CMD <<application>>
+rectangle "Asynchronous interaction\nEVENT: announces a completed or observed fact to authorised consumers\nHB-INT-021 Party Master Change Event: HB-APP-015 -> HB-APP-076\nHB-INT-066 Intraday Settlement Position Event: HB-APP-036 -> HB-APP-056\nReview: timing | producer/consumer authority | duplicate or replay | failure owner | evidence\nException: duplication, ordering or replay" as EVT <<application>>
+rectangle "Asynchronous interaction\nMESSAGE: carries a defined asynchronous exchange\nHB-INT-037 Payment Clearing Instruction: HB-APP-034 -> HB-APP-035\nHB-INT-073 Trade Finance Network Message: HB-APP-048 -> HB-APP-038\nthrough HB-EXT-016 Trade Finance Messaging Network\nReview: timing | producer/consumer authority | duplicate or replay | failure owner | evidence\nException: undeliverable message" as MSG <<application>>
+rectangle "Owned human or case work\nWORKFLOW: transfers owned work, deadline and evidence\nHB-INT-035 Collections to Recovery Handover: HB-APP-031 -> HB-APP-032\nHB-INT-058 Due-Diligence Investigation Handoff: HB-APP-017 -> HB-APP-067\nReview: timing | producer/consumer authority | duplicate or replay | failure owner | evidence\nException: overdue or declined hand-off" as WF <<control>>
+rectangle "Scheduled or contractual exchange\nBATCH: delivers scheduled or grouped processing with population and restart controls\nHB-INT-082 Subledger Journal Batch: HB-APP-058 -> HB-APP-059\nHB-INT-087 Regulatory Dataset Batch: HB-APP-082 -> HB-APP-062\nReview: timing | producer/consumer authority | duplicate or replay | failure owner | evidence\nException: incomplete population or failed restart" as BATCH <<information>>
+rectangle "Scheduled or contractual exchange\nFILE: exchanges a governed file with receipt, completeness and acknowledgement controls\nHB-INT-071 Card Dispute Network File: HB-APP-044 -> HB-APP-042\nthrough HB-EXT-006 Card Scheme Network\nHB-INT-088 Regulatory Return Submission: HB-APP-062 -> HB-APP-078\nthrough HB-EXT-015 Prudential and Conduct Reporting Gateway\nReview: timing | producer/consumer authority | duplicate or replay | failure owner | evidence\nException: missing, duplicate or unacknowledged file" as FILE <<information>>
+
+API -[hidden]down-> CMD
+CMD -[hidden]down-> EVT
+EVT -[hidden]down-> MSG
+MSG -[hidden]down-> WF
+WF -[hidden]down-> BATCH
+BATCH -[hidden]down-> FILE
+legend bottom
+  The rows compare semantics, not maturity. Platforms, protocols and service levels are outside scope.
+endlegend
+@enduml

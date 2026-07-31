@@ -1,0 +1,56 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-41-02. Cross-Border Payment and Foreign-Exchange Sequence
+skinparam defaultFontSize 22
+skinparam titleFontSize 30
+skinparam ArrowFontSize 20
+skinparam linetype ortho
+top to bottom direction
+
+rectangle "HB-SCN-02 Execute Cross-Border Payment" as scn <<business>>
+
+package "1. Accept and control" {
+  rectangle "HB-APP-033\nPayment Initiation" as init <<application>>
+  rectangle "HB-APP-034\nPayment Orchestration" as orch <<application>>
+  rectangle "HB-APP-010\nEntitlement and Mandate" as ent <<application>>
+  rectangle "HB-APP-018\nName and Sanctions Screening" as screen <<control>>
+  rectangle "HB-APP-020\nDeposit Account Processing" as deposit <<application>>
+  rectangle "HB-APP-039\nFX Pricing and Booking" as fx <<application>>
+  init --> orch : HB-INT-036 Accepted Payment Command
+  ent --> orch : HB-INT-015 Payment Entitlement Decision
+  screen --> orch : HB-INT-026 Transaction Sanctions Screening
+  deposit --> orch : HB-INT-027 Funds and Account Control
+  fx --> orch : HB-INT-038 Foreign Exchange Quote\nwhen FX is required
+}
+
+package "2. Route and exchange" {
+  rectangle "HB-APP-034\nPayment Orchestration" as orch2 <<application>>
+  rectangle "HB-APP-035\nPayment Routing and Clearing" as clearing <<application>>
+  rectangle "HB-EXT-004\nCross-Border Messaging Network" as msg <<external>>
+  rectangle "HB-APP-038\nCorrespondent Banking Management" as corr <<application>>
+  rectangle "HB-APP-037\nPayment Investigations" as inv <<exception>>
+  orch2 --> clearing : HB-INT-037 Payment Clearing Instruction
+  clearing --> msg : HB-INT-105 Cross-Border Financial Message
+  msg --> corr : governed external exchange
+  clearing --> inv : route unavailable or unknown outcome
+}
+
+package "3. Settle, report and reconcile" {
+  rectangle "HB-APP-038\nCorrespondent Banking Management" as corr2 <<application>>
+  rectangle "HB-EXT-005\nCorrespondent Connectivity" as extcorr <<external>>
+  rectangle "HB-APP-036\nSettlement and Nostro" as settle <<application>>
+  rectangle "HB-APP-056\nFunding and Liquidity" as liq <<application>>
+  rectangle "Finance and customer-status consumers" as consumers <<information>>
+  corr2 --> extcorr : external correspondent exchange
+  corr2 --> settle : HB-INT-065 Correspondent Settlement Instruction
+  settle --> liq : HB-INT-066 Intraday Settlement Position Event
+  settle --> consumers : settlement evidence before posting and status
+}
+
+scn .. init : begins with authorised instruction
+orch .. orch2 : controlled instruction continues
+corr .. corr2 : correspondent context continues
+note bottom
+Acknowledgement is not settlement finality. Corridor rules, fees, cut-offs, legal finality and correspondent arrangements remain unverified.
+end note
+@enduml

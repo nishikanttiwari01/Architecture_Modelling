@@ -1,0 +1,52 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-33-03. Customer Relationship and Transaction Threads
+top to bottom direction
+skinparam packageStyle rectangle
+skinparam linetype polyline
+skinparam nodesep 24
+skinparam ranksep 28
+
+package "LANE 1 · Relationship outcome" as REL <<business>> {
+  rectangle "CONTEXT\nHB-SEG-01 Retail" as R0 <<business>>
+  rectangle "VALUE STREAM\nHB-VS-01 Establish and Manage Relationship" as R1 <<business>>
+  rectangle "DOMAIN\nHB-DOM-011 Party and Customer Management\nHB-DOM-012 Customer Acquisition and Onboarding\nHB-DOM-014 Customer Servicing and Exit" as R2 <<business>>
+  rectangle "CAPABILITY\nHB-CAP-011 Party Identity Management\nHB-CAP-013 Customer Onboarding\nHB-CAP-014 Customer Due-Diligence Coordination\nHB-CAP-018 Customer Servicing" as R3 <<business>>
+  rectangle "PROCESS\nHB-PROC-105 Establish and Maintain Party and Customer Records\nHB-PROC-106 Onboard a Customer\nHB-PROC-108 Service, Resolve Complaints and Exit Customers" as R4 <<business>>
+  rectangle "ORGANISATION\nHB-ORG-07 Customer, Sales, Channels and Service\nHB-ORG-14 Compliance, Financial Crime and Conduct\nHB-ORG-15 Banking Operations" as R5 <<control>>
+  rectangle "SCENARIO\nHB-SCN-01 Establish Retail Customer Relationship" as R6 <<business>>
+  R0 --> R1 : progresses through
+  R1 --> R2 : traverses
+  R2 --> R3 : needs
+  R3 --> R4 : performed through
+  R4 --> R5 : accountable to or performed by
+  R5 --> R6 : tested by
+}
+
+package "LANE 2 · Transaction outcome" as TX <<business>> {
+  rectangle "CONTEXT\nHB-PRD-07 Payment and Cash Management" as T0 <<business>>
+  rectangle "VALUE STREAM\nHB-VS-04 Execute and Settle Transaction\nHB-VS-09 Record, Reconcile and Report" as T1 <<business>>
+  rectangle "DOMAIN\nHB-DOM-051 Payment Initiation and Execution\nHB-DOM-052 Clearing, Settlement and Correspondent Banking\nHB-DOM-054 Payment Investigations and Reporting" as T2 <<business>>
+  rectangle "CAPABILITY\nHB-CAP-051 Payment Initiation\nHB-CAP-053 Payment Clearing\nHB-CAP-054 Payment Settlement" as T3 <<business>>
+  rectangle "PROCESS\nHB-PROC-120 Initiate, Validate and Route a Payment\nHB-PROC-121 Clear, Settle and Manage Correspondent Payments" as T4 <<business>>
+  rectangle "ORGANISATION\nHB-ORG-111 Payments Director Role\nHB-ORG-28 Payment and Card Operations\nHB-ORG-12 Finance, Accounting, Tax and Reporting" as T5 <<control>>
+  rectangle "SCENARIO\nHB-SCN-02 Execute Cross-Border Payment" as T6 <<business>>
+  rectangle "REPAIR BRANCH\nHB-VS-08 Resolve Exception\nHB-CAP-057 Payment Investigation and Repair\nHB-PROC-123 Investigate, Repair and Report Payments" as TR <<exception>>
+  rectangle "HB-BIAN-02 Payment Responsibility Candidate\nUnverified candidate-reference assessment" as TB <<external>>
+  T0 --> T1 : progresses through
+  T1 --> T2 : traverses
+  T2 --> T3 : needs
+  T3 --> T4 : performed through
+  T4 --> T5 : accountable to or performed by
+  T5 --> T6 : tested by
+  T1 -[#B3261E]-> TR : exception enters governed repair
+  TR -[#B3261E]-> T6 : resolved outcome rejoins before testing
+  TB ..> T5 : candidate reference assessment
+}
+
+REL -[hidden]down-> TX
+legend bottom
+  Both lanes use the identical model-type sequence: Context | Value stream | Domain | Capability | Process | Organisation | Scenario.
+  Red labelled branch = owned repair and rejoin | Dotted line = unverified BIAN candidate-reference assessment.
+endlegend
+@enduml

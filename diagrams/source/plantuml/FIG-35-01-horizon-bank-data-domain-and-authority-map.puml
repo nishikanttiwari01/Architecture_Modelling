@@ -1,0 +1,64 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-35-01. Horizon Bank Data-Domain and Authority Map
+top to bottom direction
+skinparam packageStyle rectangle
+skinparam linetype polyline
+
+package "Data domains: business meaning and accountability" <<information>> {
+  rectangle "HB-DATA-01 Party and Customer\nHB-DATA-02 Product and Agreement\nHB-DATA-03 Account and Transaction\nHB-DATA-04 Credit and Collateral\nHB-DATA-05 Finance and Accounting" as DG1 <<information>>
+  rectangle "HB-DATA-06 Case, Document and Evidence\nHB-DATA-07 Trade Finance\nHB-DATA-08 Payments, Clearing and Settlement\nHB-DATA-09 Cards and Merchant Acquiring\nHB-DATA-10 Wealth, Advice and Portfolio" as DG2 <<information>>
+  rectangle "HB-DATA-11 Securities, Custody and Asset Servicing\nHB-DATA-12 Treasury, Markets, Funding, Liquidity and Capital\nHB-DATA-13 Enterprise Risk and Models\nHB-DATA-14 Compliance, Financial Crime and Fraud\nHB-DATA-15 Reference and Market Data" as DG3 <<information>>
+  rectangle "HB-DATA-16 Regulatory, Statutory, Tax and Management Reporting\nHB-DATA-17 Workforce, Supplier and Facilities\nHB-DATA-18 Technology Service, Configuration and Observability\nHB-DATA-19 Security, Identity and Access\nHB-DATA-20 Customer Interaction and Communication" as DG4 <<information>>
+  DG1 -[hidden]down-> DG2
+  DG2 -[hidden]down-> DG3
+  DG3 -[hidden]down-> DG4
+}
+
+package "Representative lifecycle-qualified authorities" <<information>> {
+  rectangle "HB-SOR-01 Party Identity Authority\nHB-APP-015 Party Master and Customer Information" as S1 <<information>>
+  rectangle "HB-SOR-02 Deposit Account Authority\nHB-APP-020 Deposit Account Processing" as S2 <<information>>
+  rectangle "HB-SOR-08 Payment Instruction and Processing Authority\nBefore acceptance: HB-APP-033 Payment Initiation Service\nExecution status: HB-APP-034 Payment Orchestration" as S8 <<information>>
+  rectangle "HB-SOR-09 Settlement and Correspondent Position Authority\nHB-APP-036 Settlement and Nostro Management\nHB-APP-038 Correspondent Banking Management" as S9 <<information>>
+  rectangle "HB-SOR-04 General Ledger Authority\nHB-APP-059 General Ledger" as S4 <<information>>
+  rectangle "HB-SOR-22 Reconciliation Break Authority\nHB-APP-060 Enterprise Reconciliation" as S22 <<information>>
+  rectangle "HB-SOR-24 Regulatory Return Authority\nHB-APP-062 Regulatory Reporting" as S24 <<information>>
+}
+
+package "Accounting, reconciliation, analytics and reporting" <<information>> {
+  rectangle "Operational facts\nQualified source authorities" as OPS <<business>>
+  rectangle "HB-APP-059 General Ledger\nRecognised accounting consequences" as ACC <<information>>
+  rectangle "HB-APP-060 Enterprise Reconciliation\nIndependent comparison and break state" as REC <<control>>
+  rectangle "HB-APP-081 Enterprise Analytical Data Platform\nDerived governed analytics with lineage" as ANA <<information>>
+  rectangle "HB-APP-082 Regulatory Data Platform\nGoverned reporting datasets" as RDATA <<information>>
+  rectangle "HB-APP-062 Regulatory Reporting\nAuthorised submitted return version" as REG <<information>>
+  rectangle "HB-APP-063 Management Reporting and Performance\nGoverned management views" as MGT <<information>>
+  rectangle "Owned correction and retained lineage\nReconciliation break returns to source authority\nRejected reporting record returns to owned repair\nLate adjustment retains effective and recording time" as REPAIR <<exception>>
+  OPS --> ACC : produces recognised accounting consequences for
+  ACC --> REC : provides independently meaningful population to
+  OPS --> REC : provides independently meaningful population to
+  REC --> ANA : certified comparison evidence supports
+  OPS --> ANA : derives analytical datasets from
+  ACC --> RDATA : derives reporting datasets from
+  OPS --> RDATA : retains source lineage from
+  RDATA --> REG : prepares governed dataset for
+  ANA --> MGT : produces governed views through
+  REC --> REPAIR : raises owned correction
+  REG --> REPAIR : raises owned repair
+  ANA --> REPAIR : retains adjustment lineage
+}
+
+DG2 ..> S8 : groups information; does not contain application
+S1 ..> OPS : qualifies authority for
+S2 ..> OPS : qualifies authority for
+S8 ..> OPS : qualifies authority for
+S9 ..> OPS : qualifies authority for
+S4 ..> ACC : qualifies authority for
+S22 ..> REC : owns break state under
+S24 ..> REG : owns submitted version under
+
+legend bottom
+  Data domains group meaning; they are not applications or databases.
+  Authority is qualified by concept, purpose and lifecycle. Analytics and reconciliation do not overwrite sources.
+endlegend
+@enduml

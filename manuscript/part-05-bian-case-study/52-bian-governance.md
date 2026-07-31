@@ -211,6 +211,12 @@ A runbook should state trigger, authority, safety checks, dependencies, steps, e
 
 `HB-APP-090 Resilience Orchestration and Recovery` coordinates recovery tasks and evidence through `HB-INT-099 Recovery Workflow Handoff`. It does not decide which customer harm or financial exposure is acceptable. Business and resilience owners retain that decision.
 
+![Technology-neutral deployment, security and observability view](../../diagrams/exported/svg/FIG-52-01-deployment-security-observability-view.svg)
+
+*Figure FIG-52-01. Technology-neutral deployment, security and observability view for selected payment responsibilities. Logical applications may map to several deployment units, access is explicit, telemetry is redacted and routed to action, and physical products and recovery objectives remain governed gaps.*
+
+The zones show trust changes and logical placement rather than selected regions, clusters or products. Telemetry is collected and redacted before reaching the observability platform, and backup copies do not become authoritative merely because they exist. Product, data and control ownership remain separate from the application-service owner.
+
 ## Worked recovery trace: payment service after cyber disruption
 
 `HB-SCN-19 Recover Payment Service after Cyber Disruption` begins when a material cyber event threatens or disrupts payment processing. It ends when payment service is restored or restricted with verified identity, data integrity, reconciled transactions, customer communication and retained incident evidence.
@@ -227,6 +233,12 @@ A runbook should state trigger, authority, safety checks, dependencies, steps, e
 10. Customer communication uses governed source status. Failback and post-incident review retain decisions and residual risks.
 
 The scenario does not state a region, clean-room product, RTO or RPO. Those remain gaps until physical design and owner approval provide evidence.
+
+![Resilience and recovery control loop](../../diagrams/exported/svg/FIG-52-02-resilience-recovery-control-loop.svg)
+
+*Figure FIG-52-02. Resilience and recovery control loop for payment service. Detection and containment lead to an explicit business decision, dependency-aware restoration, controlled traffic, reconciliation and learning; service is not declared restored while integrity or payment outcomes remain unknown.*
+
+The loop makes stop, restricted-service and controlled-recovery choices explicit. Identity, keys, authoritative data and connectivity precede application restart, and failed reconciliation blocks normal-service declaration and failback. No numerical recovery objective or automatic replay is implied.
 
 ## Selecting the right operational model
 

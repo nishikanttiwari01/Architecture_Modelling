@@ -1,0 +1,58 @@
+@startuml
+title FIG-52-02. Resilience and Recovery Control Loop
+!include ../../styles/part-v-plantuml-style.puml
+skinparam activity {
+  BackgroundColor #D9E7F5
+  BorderColor #1F4E79
+  DiamondBackgroundColor #FFF0CC
+  DiamondBorderColor #B36B00
+}
+
+start
+:1 Detect\nHB-APP-086 Enterprise Observability Platform -> HB-APP-085 Security Operations Platform:\nHB-INT-096 Security-Relevant Observability Event\nHB-APP-086 Enterprise Observability Platform -> HB-APP-087 Information Technology Service Management:\nHB-INT-098 Operational Alert to Incident; <<control>>
+:2 Triage and contain\nHB-CTRL-38 Security Monitoring and Incident Response; <<control>>
+:3 Assess critical-operation impact\nHB-CRIT-02 Make a Time-Critical Payment\nHB-CRIT-18 Contain and Recover from a Material Cyber Incident\nHB-CRIT-19 Coordinate Enterprise Service Recovery; <<business>>
+:HB-SCN-19 Recover Payment Service after Cyber Disruption; <<business>>
+if (4 Decide operating mode) then (Stop safely)
+  :Stop safely and preserve evidence; <<exception>>
+  -->[Reassess] 3
+elseif (Restricted service)
+  :Restrict service with visible status and bounded backlog; <<control>>
+  -->[Reassess] 3
+else (Controlled recovery)
+  :HB-APP-090 Resilience Orchestration and Recovery ->\nHB-APP-087 Information Technology Service Management:\nHB-INT-099 Recovery Workflow Handoff; <<application>>
+  :5 Restore trusted identities, keys, data and connectivity\nHB-APP-011 Workforce Identity Governance\nHB-APP-089 Secrets and Cryptographic Key Management\nHB-SOR-08 Payment Instruction and Processing Authority\nHB-SOR-09 Settlement and Correspondent Position Authority\nHB-CTRL-40 Backup, Restore and Recovery Test; <<control>>
+  if (Integrity proven and dependencies available?) then (Yes)
+    :6 Activate applications in dependency order\nHB-APP-034 Payment Orchestration ->\nHB-APP-035 Payment Routing and Clearing ->\nHB-APP-036 Settlement and Nostro Management; <<application>>
+    if (Capacity or external network constrained?) then (Yes)
+      :Return to restricted service; <<exception>>
+      --> 3
+    else (No)
+      :7 Release traffic gradually; <<application>>
+      :8 Reconcile unknown outcomes\nHB-REC-012 Payment Instruction to Processing Status\nHB-REC-014 Settlement Account and Payment Ledger; <<information>>
+      if (Reconciliation passes?) then (Yes)
+        :9 Communicate and fail back; <<business>>
+        :10 Review evidence, risks and controls; <<control>>
+        :11 Update dependency map, runbook and exercise\nUpdate detection rules, decision criteria and recovery plans; <<control>>
+        fork
+          :Feedback to stage 1: update detection and alerting; <<control>>
+        fork again
+          :Feedback to stage 4: update operating-mode criteria; <<control>>
+        fork again
+          :Feedback to stage 5: update restore order and validation; <<control>>
+        end fork
+        note right
+          Stage 11 closes the loop to stages 1, 4 and 5.
+          Normal service is not declared while integrity or outcomes are unknown.
+        end note
+      else (No: unknown payment outcome)
+        :Investigate; no automatic replay or failback; <<exception>>
+        --> 2
+      endif
+    endif
+  else (No: integrity not proven or dependency unavailable)
+    :Return to containment or restriction; <<exception>>
+    --> 2
+  endif
+endif
+@enduml

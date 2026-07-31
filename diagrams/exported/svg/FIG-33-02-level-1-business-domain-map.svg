@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="965" viewBox="0 0 1600 965" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-33-02. Level 1 Business-Domain Map</title>
+  <desc id="dsc">FIG-33-02. Level 1 Business-Domain Map</desc>
+  <rect x="0" y="0" width="1600" height="965" fill="#FFFFFF"/>
+  <text x="800.0" y="36.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827">FIG-33-02. Level 1 Business-Domain Map</text>
+  <text x="800.0" y="73.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-style="italic" fill="#111827">Twenty peer Level 1 navigation domains. Group bands are explanatory only; there is no process sequence or hierarchy between peers.</text>
+  <rect x="30.0" y="100.0" width="730.0" height="180.0" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="395.0" y="120.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111827">Direction, customer and proposition</text>
+  <rect x="840.0" y="100.0" width="730.0" height="400.0" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="1205.0" y="120.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111827">Products and transaction services</text>
+  <rect x="30.0" y="320.0" width="730.0" height="300.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="395.0" y="340.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111827">Finance, risk, control and operations</text>
+  <rect x="840.0" y="540.0" width="730.0" height="300.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="2"/>
+  <text x="1205.0" y="560.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111827">Enterprise enablers and assurance</text>
+  <rect x="55.0" y="145.0" width="210.0" height="105.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="160.0" y="175.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-001</text>
+  <text x="160.0" y="193.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Enterprise Direction and</text>
+  <text x="160.0" y="211.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Governance</text>
+  <text x="160.0" y="229.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Level 2 drill-down in catalogue</text>
+  <rect x="285.0" y="145.0" width="210.0" height="105.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="390.0" y="175.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-010</text>
+  <text x="390.0" y="193.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Customer, Party, Sales and</text>
+  <text x="390.0" y="211.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Service</text>
+  <text x="390.0" y="229.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Level 2 drill-down in catalogue</text>
+  <rect x="515.0" y="145.0" width="210.0" height="105.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="620.0" y="175.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-020</text>
+  <text x="620.0" y="193.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Product, Proposition and</text>
+  <text x="620.0" y="211.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Pricing</text>
+  <text x="620.0" y="229.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Level 2 drill-down in catalogue</text>
+  <rect x="860.0" y="145.0" width="210.0" height="80.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="965.0" y="180.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-030</text>
+  <text x="965.0" y="199.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Deposits and Accounts</text>
+  <rect x="1090.0" y="145.0" width="210.0" height="80.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="1195.0" y="180.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-040</text>
+  <text x="1195.0" y="199.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Lending and Credit</text>
+  <rect x="1320.0" y="145.0" width="210.0" height="80.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="1425.0" y="180.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-050</text>
+  <text x="1425.0" y="199.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Payments</text>
+  <rect x="860.0" y="245.0" width="210.0" height="80.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="965.0" y="280.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-060</text>
+  <text x="965.0" y="299.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Cards and Merchant Acquiring</text>
+  <rect x="1090.0" y="245.0" width="210.0" height="105.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="1195.0" y="275.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-070</text>
+  <text x="1195.0" y="293.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Corporate Banking, Cash</text>
+  <text x="1195.0" y="311.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Management and Trade</text>
+  <text x="1195.0" y="329.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Finance</text>
+  <rect x="1320.0" y="245.0" width="210.0" height="80.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="1425.0" y="280.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-080</text>
+  <text x="1425.0" y="299.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Wealth and Investments</text>
+  <rect x="860.0" y="370.0" width="210.0" height="95.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="965.0" y="404.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-090</text>
+  <text x="965.0" y="422.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Securities, Custody and Asset</text>
+  <text x="965.0" y="440.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Servicing</text>
+  <rect x="1090.0" y="370.0" width="440.0" height="95.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="1310.0" y="413.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-100</text>
+  <text x="1310.0" y="431.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Treasury, Markets, Funding, Liquidity, ALM and Capital</text>
+  <rect x="55.0" y="370.0" width="320.0" height="90.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B36B00" stroke-width="1"/>
+  <text x="215.0" y="410.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-110</text>
+  <text x="215.0" y="429.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Finance, Accounting, Tax and Reporting</text>
+  <rect x="405.0" y="370.0" width="320.0" height="90.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B36B00" stroke-width="1"/>
+  <text x="565.0" y="410.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-120</text>
+  <text x="565.0" y="429.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Enterprise Risk</text>
+  <rect x="55.0" y="490.0" width="320.0" height="90.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B36B00" stroke-width="1"/>
+  <text x="215.0" y="530.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-130</text>
+  <text x="215.0" y="549.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Compliance, Financial Crime and Fraud</text>
+  <rect x="405.0" y="490.0" width="320.0" height="90.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B36B00" stroke-width="1"/>
+  <text x="565.0" y="530.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-140</text>
+  <text x="565.0" y="549.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Banking Operations and Service Management</text>
+  <rect x="860.0" y="585.0" width="210.0" height="95.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="965.0" y="619.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-150</text>
+  <text x="965.0" y="637.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Channels, Communications,</text>
+  <text x="965.0" y="655.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Documents and Workflow</text>
+  <rect x="1090.0" y="585.0" width="210.0" height="95.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="1195.0" y="619.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-160</text>
+  <text x="1195.0" y="637.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Data, Analytics and Model</text>
+  <text x="1195.0" y="655.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Management</text>
+  <rect x="1320.0" y="585.0" width="210.0" height="95.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="1425.0" y="619.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-170</text>
+  <text x="1425.0" y="637.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Technology, Cyber Security</text>
+  <text x="1425.0" y="655.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">and Resilience</text>
+  <rect x="970.0" y="710.0" width="210.0" height="90.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="1075.0" y="750.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-180</text>
+  <text x="1075.0" y="769.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">People, Suppliers and Facilities</text>
+  <rect x="1210.0" y="710.0" width="210.0" height="90.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="1315.0" y="741.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">HB-DOM-190</text>
+  <text x="1315.0" y="759.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Legal, Audit and Corporate</text>
+  <text x="1315.0" y="778.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Secretariat</text>
+  <rect x="30.0" y="875.0" width="1540.0" height="70.0" rx="8" ry="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+  <text x="36.0" y="914.2" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#111827">Navigation marker: every domain has Level 2 detail in the governed catalogue. Equal box treatment means peer Level 1 scope, not equal size, risk or maturity.</text>
+</svg>

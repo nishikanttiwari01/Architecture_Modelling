@@ -1,0 +1,41 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-35-02. Deposit-Interest Accounting Lineage
+top to bottom direction
+skinparam linetype polyline
+skinparam nodesep 28
+skinparam ranksep 30
+
+rectangle "1. Governed terms and balance\nHB-SOR-05 Product Definition and Price Authority\nHB-APP-013 Enterprise Product Catalogue\nHB-APP-014 Pricing and Fee Management\nHB-INT-019 Deposit Price Retrieval\nHB-SOR-02 Deposit Account Authority\nHB-APP-020 Deposit Account Processing" as TERMS <<information>>
+rectangle "2. Calculation\nHB-APP-021 Interest and Fee Accrual\nHB-CTRL-09 Deposit Interest and Fee Calculation" as CALC <<application>>
+rectangle "3. Transport and accounting consequence\nHB-INT-028 Deposit Accrual Event\nHB-APP-076 Enterprise Event Streaming Platform\nHB-ACC-01 Deposit Interest Accrued\n(recognised consequence, not transport message)" as EVENT <<application>>
+rectangle "4. Subledger and general ledger\nHB-APP-058 Product Subledger Platform\nHB-INT-082 Subledger Journal Batch\nHB-APP-059 General Ledger\nHB-CTRL-28 Accounting-Event Completeness and Mapping" as LEDGER <<information>>
+rectangle "5. Reconciliation and customer reporting\nHB-APP-060 Enterprise Reconciliation\nHB-REC-004 Deposit Interest Accrual\nHB-REC-030 Subledger to General Ledger\nHB-REC-006 Customer Statement Completeness\nHB-APP-022 Statement and Correspondence Management\nHB-CTRL-43 Customer Statement and Communication Completeness" as REPORT <<information>>
+
+TERMS -down-> CALC : supplies authorised terms through HB-INT-019;\nbalance and agreement interface record pending
+CALC -down-> EVENT : calculates under HB-CTRL-09;\nemits HB-INT-028
+EVENT .down.> LEDGER : event consumer pending in interface catalogue;\nHB-ACC-01 is the recognised consequence
+LEDGER -down-> REPORT : posts balanced journals through HB-INT-082;\ncustomer-communication trigger pending
+
+package "Three owned exception and repair routes" <<exception>> {
+  rectangle "Rejected or missing event or journal\nCalculation or subledger owner repairs;\nreconcile before closure" as REJECT <<exception>>
+  rectangle "Late adjustment\nLedger owner preserves original and corrected\nsource, effective and processing times" as LATE <<exception>>
+  rectangle "Reconciliation break\nApplicable source owner corrects with approval;\nall three reconciliations evidence closure" as BREAK <<exception>>
+  REJECT -[hidden]down-> LATE
+  LATE -[hidden]down-> BREAK
+}
+REPORT -down[#B3261E]-> REJECT : routes rejected or missing record to calculation or subledger owner
+REPORT -down[#B3261E]-> LATE : routes late adjustment to ledger owner; appends correction
+REPORT -down[#B3261E]-> BREAK : assigns reconciliation break to authorised source owner
+
+note right of EVENT
+  Every transformation retains:
+  source version, effective time,
+  processing time, rule version,
+  approval or adjustment.
+end note
+legend bottom
+  Solid = governed flow | dotted = provenance or catalogue gap | red labelled = owned exception or repair
+  Catalogue gaps are named rather than assigned invented HB-INT identifiers.
+endlegend
+@enduml

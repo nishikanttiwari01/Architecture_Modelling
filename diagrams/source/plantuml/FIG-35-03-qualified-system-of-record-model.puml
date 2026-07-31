@@ -1,0 +1,35 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-35-03. Qualified System-of-Record Model
+top to bottom direction
+skinparam linetype polyline
+
+rectangle "Authority scope qualifiers\nInformation concept | Purpose | Lifecycle stage\nLegal entity | Effective time | Conditions" as QUAL <<control>>
+
+rectangle "Payment lifecycle example\nHB-SOR-08 Payment Instruction and Processing Authority\nBefore acceptance: HB-APP-033 Payment Initiation Service\nExecution status: HB-APP-034 Payment Orchestration\nSeparate settlement authority:\nHB-SOR-09 Settlement and Correspondent Position Authority\nHB-APP-036 Settlement and Nostro Management\nHB-APP-038 Correspondent Banking Management\nNon-authority boundary: no whole payment estate master" as PAY <<information>>
+rectangle "Reconciliation-break example\nHB-SOR-22 Reconciliation Break Authority\nHB-APP-060 Enterprise Reconciliation\nOwns comparison result, break, assignment and evidence\nNon-authority boundary: requests authorised source correction" as RECON <<information>>
+rectangle "Regulatory-return example\nHB-APP-082 Regulatory Data Platform prepares governed dataset\nHB-SOR-24 Regulatory Return Authority\nHB-APP-062 Regulatory Reporting owns submitted version\nNon-authority boundary: underlying facts remain with sources" as REPORT <<information>>
+rectangle "Legal-entity ledger example\nHB-LE-02 Horizon Bank Country Bank (illustrative qualifier)\nHB-SOR-04 General Ledger Authority\nHB-APP-059 General Ledger holds authorised journals and balances\nNon-authority boundary: not universal to every entity" as GL <<information>>
+
+QUAL --> PAY : defines the scope of
+QUAL --> RECON : defines the scope of
+QUAL --> REPORT : defines the scope of
+QUAL --> GL : defines the scope of
+PAY -[hidden]down-> RECON
+RECON -[hidden]down-> REPORT
+REPORT -[hidden]down-> GL
+
+rectangle "Overlap: two applications claim the same concept, purpose,\nlegal entity and effective time" as OVER <<exception>>
+rectangle "Gap: no authorised responsibility can establish the fact" as GAP <<exception>>
+rectangle "Governance decision required\nDecision body and resolution time not asserted" as GOV <<control>>
+PAY --> OVER : conflict condition
+RECON --> GAP : missing-authority condition
+OVER --> GOV : resolve through
+GAP --> GOV : resolve through
+OVER -[hidden]down-> GAP
+
+legend bottom
+  Authority is qualified, not a permanent label on one whole application.
+  Source, working copy, consolidated view and analytical publication are not automatically authoritative.
+endlegend
+@enduml

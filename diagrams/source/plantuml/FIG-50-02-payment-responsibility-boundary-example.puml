@@ -1,0 +1,63 @@
+@startuml
+title FIG-50-02. Payment Responsibility Boundary Example
+!include ../../styles/part-v-plantuml-style.puml
+left to right direction
+skinparam componentStyle rectangle
+
+component "HB-APP-010\nCustomer Entitlement and Mandate Service\n[Logical application]" as Entitlement <<control>>
+package "Horizon Bank logical application responsibilities" <<application>> {
+  component "HB-APP-033\nPayment Initiation Service\n[Logical application]\nInstruction authority before acceptance" as Init <<application>>
+  component "HB-APP-034\nPayment Orchestration\n[Logical application]\nExecution state and orchestration journal" as Orch <<application>>
+  component "HB-APP-035\nPayment Routing and Clearing\n[Logical application]\nRoute and exchange-state authority" as Clearing <<application>>
+  component "HB-APP-036\nSettlement and Nostro Management\n[Logical application]\nSettlement obligation and position authority" as Settlement <<application>>
+  component "HB-APP-037\nPayment Investigations and Exceptions\n[Logical application]\nInvestigation and repair" as Investigate <<control>>
+  component "HB-APP-038\nCorrespondent Banking Management\n[Logical application]\nRelationship and exchange" as Correspondent <<application>>
+  component "HB-APP-039\nForeign Exchange Pricing and Booking\n[Logical application]\nQuote and deal authority" as FX <<application>>
+}
+database "HB-SOR-08\nPayment Instruction and Processing Authority" as SOR8 <<information>>
+database "HB-SOR-09\nSettlement and Correspondent Position Authority" as SOR9 <<information>>
+cloud "HB-EXT-004\nCross-Border Financial Messaging Network" as EXT4 <<external>>
+cloud "HB-EXT-005\nCorrespondent Banking Connectivity" as EXT5 <<external>>
+component "HB-APP-056\nFunding and Liquidity Management\n[Logical application]" as Liquidity <<application>>
+rectangle "Entitlement denied\nTerminate before HB-INT-036" as Denied <<exception>>
+rectangle "Screening referral\nHold orchestration state and investigate" as Referral <<exception>>
+rectangle "Duplicate accepted command\nReturn prior result; no second clearing instruction" as Duplicate <<exception>>
+
+Entitlement --> Orch : HB-INT-015 Payment Entitlement Decision\nAPI, producer -> consumer
+Entitlement --> Denied : denied
+Init --> Orch : HB-INT-036 Accepted Payment Command\ncommand, payment reference + idempotency key
+Init --> Duplicate : duplicate idempotency key\nHB-CTRL-15
+Duplicate --> Init : prior acceptance result
+Orch --> Clearing : HB-INT-037 Payment Clearing Instruction\nmessage, producer -> consumer
+Orch --> Referral : HB-CTRL-02 screening referral
+Referral --> Investigate : governed case hand-off
+FX --> Orch : HB-INT-038 Foreign Exchange Quote\nAPI
+Clearing --> EXT4 : HB-INT-105 Cross-Border Financial Message
+EXT4 --> Correspondent : governed external exchange
+Correspondent --> EXT5 : HB-INT-065 Correspondent Settlement Instruction
+EXT5 --> Settlement : governed correspondent exchange
+Settlement ..> Liquidity : HB-INT-066 Intraday Settlement Position Event
+Correspondent ..> EXT5 : HB-INT-067 Correspondent Investigation Exchange
+EXT5 ..> Investigate : workflow / investigation
+Init --> SOR8 : instruction state
+Orch --> SOR8 : processing authority
+Clearing --> SOR8 : exchange state
+Settlement --> SOR9 : settlement position
+Correspondent --> SOR9 : correspondent position
+
+note top of Orch
+  Entitlement denial ends before HB-INT-036.
+  Screening referral holds orchestration state.
+  Duplicate command returns the prior result under HB-CTRL-15.
+end note
+note bottom of Investigate
+  Timeout, return or enquiry routes here.
+  Settlement uncertainty requires HB-REC-014 and HB-REC-015
+  before replay or closure.
+end note
+note bottom
+  Not a microservice or deployment diagram.
+  HB-BIAN-02 is a candidate, Pending / Unverified.
+  Solid = API, command or message; dotted = event or workflow/later handling.
+end note
+@enduml

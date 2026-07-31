@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1145" height="1186" viewBox="0 0 1145 1186" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-42-01-card-issuing-processing-acquiring-model</title>
+  <desc id="dsc">FIG-42-01-card-issuing-processing-acquiring-model</desc>
+  <rect x="0" y="0" width="1145" height="1186" fill="#FFFFFF"/>
+  <text x="576.0" y="58.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#111827">FIG-42-01. Card issuing, processing and acquiring model</text>
+  <rect x="35.0" y="183.0" width="190.0" height="183.6" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="1"/>
+  <text x="130.0" y="211.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">ISSUER</text>
+  <text x="130.0" y="239.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-040 /</text>
+  <text x="130.0" y="268.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">041</text>
+  <text x="130.0" y="296.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">credential and</text>
+  <text x="130.0" y="325.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">authorisation</text>
+  <text x="130.0" y="354.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">authority</text>
+  <rect x="260.0" y="183.0" width="200.0" height="126.4" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="360.0" y="211.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">PROCESSOR</text>
+  <text x="360.0" y="239.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-042 / 043</text>
+  <text x="360.0" y="268.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">switching, clearing</text>
+  <text x="360.0" y="296.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">and fraud decision</text>
+  <rect x="495.0" y="183.0" width="190.0" height="126.4" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="590.0" y="211.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">SCHEME</text>
+  <text x="590.0" y="239.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-EXT-006</text>
+  <text x="590.0" y="268.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">logical, unverified</text>
+  <text x="590.0" y="296.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">boundary</text>
+  <rect x="720.0" y="183.0" width="200.0" height="155.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="820.0" y="211.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">ACQUIRER</text>
+  <text x="820.0" y="239.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-045</text>
+  <text x="820.0" y="268.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">merchant</text>
+  <text x="820.0" y="296.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">agreement and</text>
+  <text x="820.0" y="325.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">funding authority</text>
+  <rect x="955.0" y="183.0" width="170.0" height="155.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1"/>
+  <text x="1040.0" y="211.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">MERCHANT</text>
+  <text x="1040.0" y="239.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-046</text>
+  <text x="1040.0" y="268.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">gateway</text>
+  <text x="1040.0" y="296.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">acceptance-message</text>
+  <text x="1040.0" y="325.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">processor</text>
+  <rect x="55.0" y="416.0" width="1040.0" height="97.8" rx="8" ry="8" fill="#F7F9FB" stroke="#1F4E79" stroke-width="1"/>
+  <text x="575.0" y="444.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">SETUP</text>
+  <text x="575.0" y="472.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">product and credential • processor configuration • scheme membership gap • merchant agreement and</text>
+  <text x="575.0" y="501.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">acceptance setup</text>
+  <rect x="55.0" y="614.0" width="1040.0" height="97.8" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="1"/>
+  <text x="575.0" y="642.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">TRANSACTION PROCESSING</text>
+  <text x="575.0" y="670.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-INT-104 merchant acceptance • HB-INT-070 acquiring and clearing • HB-INT-042 issuer authorisation •</text>
+  <text x="575.0" y="699.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-INT-044 fraud decision</text>
+  <rect x="55.0" y="827.0" width="1040.0" height="97.8" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="1"/>
+  <text x="575.0" y="855.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">DISPUTE AND SETTLEMENT</text>
+  <text x="575.0" y="883.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-INT-045 fraud case hand-over • HB-INT-071 dispute network file • merchant funding only after</text>
+  <text x="575.0" y="912.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">governed settlement evidence</text>
+  <rect x="55.0" y="1040.0" width="1040.0" height="126.4" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="3"/>
+  <text x="575.0" y="1068.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">OWNED EXCEPTION PATHS</text>
+  <text x="575.0" y="1096.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">declined authorisation → issuer • fraud referral → fraud owner • reversal or duplicate presentment →</text>
+  <text x="575.0" y="1125.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">processor • scheme or settlement break → operations • chargeback → dispute owner • merchant-funding</text>
+  <text x="575.0" y="1153.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">hold → acquirer</text>
+  <path d="M225.0 263.0 L260.0 258.6" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="260.0,258.6 251.6,264.1 250.5,255.4" fill="#333333"/>
+  <rect x="111.9" y="120.9" width="234.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="228.9" y="144.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">HB-INT-042</text>
+  <text x="228.9" y="173.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">authorisation exchange</text>
+  <path d="M460.0 246.2 L495.0 246.2" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="495.0,246.2 486.0,250.5 486.0,241.9" fill="#333333"/>
+  <rect x="384.5" y="145.1" width="186.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="477.5" y="169.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">scheme exchange</text>
+  <path d="M685.0 252.1 L720.0 254.3" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="720.0,254.3 710.7,258.1 711.3,249.4" fill="#333333"/>
+  <rect x="605.3" y="112.6" width="208.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="709.3" y="136.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">HB-INT-070 clearing</text>
+  <text x="709.3" y="165.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">exchange</text>
+  <path d="M920.0 260.5 L955.0 260.5" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="955.0,260.5 946.0,264.8 946.0,256.2" fill="#333333"/>
+  <rect x="816.0" y="119.7" width="243.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="937.5" y="143.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">HB-INT-104 acceptance</text>
+  <text x="937.5" y="172.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">exchange</text>
+  <path d="M460.5 416.0 L225.0 315.4" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="225.0,315.4 235.0,314.9 231.6,322.9" fill="#333333"/>
+  <rect x="243.6" y="306.3" width="146.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="316.6" y="330.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">governs setup</text>
+  <path d="M549.8 614.0 L392.6 309.4" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="392.6,309.4 400.6,315.4 392.9,319.4" fill="#333333"/>
+  <rect x="307.4" y="333.6" width="227.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="420.9" y="357.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">executes authorisation</text>
+  <text x="420.9" y="386.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">and clearing</text>
+  <path d="M594.5 827.0 L789.1 338.0" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="789.1,338.0 789.8,348.0 781.8,344.8" fill="#333333"/>
+  <rect x="565.8" y="551.9" width="252.0" height="61.2" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="691.8" y="575.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">routes governed case</text>
+  <text x="691.8" y="604.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">and settlement outcomes</text>
+  <path d="M575.0 711.8 L575.0 1040.0" fill="none" stroke="#B3261E" stroke-width="1.5"/>
+  <polygon points="575.0,1040.0 570.7,1031.0 579.3,1031.0" fill="#B3261E"/>
+  <rect x="467.0" y="780.8" width="216.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="575.0" y="804.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">routes owned failures</text>
+</svg>

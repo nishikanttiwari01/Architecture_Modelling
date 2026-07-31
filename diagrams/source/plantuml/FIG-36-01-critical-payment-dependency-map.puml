@@ -1,0 +1,75 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-36-01. Critical-Payment Dependency Map
+top to bottom direction
+skinparam packageStyle rectangle
+skinparam linetype polyline
+skinparam nodesep 24
+skinparam ranksep 32
+
+package "LEFT PAGE · Outcome and principal flow" as LEFT <<business>> {
+  actor "Customer or authorised\ncorporate user" as Actor <<business>>
+  rectangle "HB-CRIT-02\nMake a Time-Critical Payment" as Outcome <<business>>
+  rectangle "HB-APP-006\nCorporate Digital Banking" as A006 <<application>>
+  rectangle "HB-APP-033\nPayment Initiation Service" as A033 <<application>>
+  rectangle "HB-APP-010\nCustomer Entitlement and Mandate Service" as A010 <<application>>
+  rectangle "HB-APP-018\nName and Sanctions Screening" as A018 <<control>>
+  rectangle "HB-APP-020\nDeposit Account Processing" as A020 <<application>>
+  rectangle "HB-APP-034\nPayment Orchestration" as A034 <<application>>
+  rectangle "HB-APP-035\nPayment Routing and Clearing" as A035 <<application>>
+  rectangle "HB-APP-036\nSettlement and Nostro Management" as A036 <<application>>
+  rectangle "DEPENDENCY ANCHOR\nPeople | authority and control | technology | external route" as ANCHOR <<control>>
+
+  Actor -down-> Outcome : initiates
+  Outcome -down-> A006 : enters through
+  A033 -down-> A006 : HB-INT-025 Corporate Payment Initiation
+  A033 -down-> A034 : HB-INT-036 Accepted Payment Command
+  A010 -down-> A034 : HB-INT-015 Payment Entitlement Decision
+  A018 -down-> A034 : HB-INT-026 Transaction Sanctions Screening
+  A020 -down-> A034 : HB-INT-027 Funds and Account Control
+  A034 -down-> A035 : HB-INT-037 Payment Clearing Instruction
+  A035 -down-> A036 : governed interface pending
+  A034 -down-> ANCHOR : principal-flow dependency anchor
+}
+
+package "0.5-inch centre gutter\nNo critical content" as GUTTER <<external>> {
+  rectangle " " as SPACE <<external>>
+}
+
+package "RIGHT PAGE · Grouped dependencies" as RIGHT <<information>> {
+  rectangle "PEOPLE AND DECISIONS\nHB-ORG-28 Payment and Card Operations\nowns payment execution and repair decisions\nHB-ORG-14 Compliance, Financial Crime and Conduct\nowns referred screening decisions\nHB-ORG-05 Finance and Treasury\nowns liquidity and settlement-position decisions\nHB-ORG-06 Technology, Data and Cyber Security\nowns technology and cyber restoration responsibilities" as PEOPLE <<control>>
+  rectangle "INFORMATION, AUTHORITY, CONTROLS AND RECONCILIATION\nHB-DATA-08 Payments, Clearing and Settlement\nHB-SOR-08 Payment Instruction and Processing Authority\nqualifies authority before settlement\nHB-SOR-09 Settlement and Correspondent Position Authority\nqualifies settlement and correspondent-position authority\nHB-CTRL-14 Payment Instruction, Entitlement and Funds Validation\nHB-CTRL-15 Payment Duplicate and Idempotency Control\nHB-CTRL-16 Payment Clearing, Settlement and Nostro Break Control\nGovern validation, duplicate protection and settlement-break handling\nHB-REC-012 Payment Instruction to Processing Status\nHB-REC-014 Settlement Account and Payment Ledger\nProvide completion and safe-restart evidence" as INFO <<information>>
+  rectangle "TECHNOLOGY AND OPERATION\nHB-TECH-009 Payments Processing Classification\nHB-TECH-027 Cybersecurity and Secrets Control-Plane Classification\nHB-TECH-028 Observability and Service Operations Classification\nHB-TECH-030 Backup, Recovery and Continuity Services Classification\nClassify consequence and recovery concern for the principal flow\nHB-APP-086 Enterprise Observability Platform\nprovides actionable service evidence to operations\nHB-APP-090 Resilience Orchestration and Recovery\ncoordinates dependency-aware recovery" as TECH <<external>>
+  rectangle "THIRD-PARTY AND EXTERNAL-NETWORK DEPENDENCY\nHB-EXT-001 High-Value Payment Network\nHB-APP-035 exchanges a released instruction with this illustrative route;\nthe applicable network depends on payment type and route" as EXT <<external>>
+  PEOPLE -[hidden]down-> INFO
+  INFO -[hidden]down-> TECH
+  TECH -[hidden]down-> EXT
+}
+
+LEFT -[hidden]right-> GUTTER
+GUTTER -[hidden]right-> RIGHT
+ANCHOR ..> PEOPLE : people and decision dependency
+ANCHOR ..> INFO : authority, control and evidence dependency
+ANCHOR ..> TECH : technology and recovery dependency
+ANCHOR ..> EXT : illustrative external-route dependency
+
+package "FIVE GOVERNED DEGRADED MODES · condition | owner | safe response | closure evidence" <<exception>> {
+  rectangle "Channel unavailable\nPayment operations | authorised alternative or restrict new instructions\nAuthentication and entitlement evidence" as E1 <<exception>>
+  rectangle "Screening referral\nFinancial-crime operations | hold for disposition; never bypass screening\nRetained decision evidence" as E2 <<exception>>
+  rectangle "Clearing network outage\nPayment and settlement operations | stop or use authorised route\nClearing acknowledgement and reconciliation" as E3 <<exception>>
+  rectangle "Posting or settlement delayed\nSettlement and finance owners | withhold final status and repair\nHB-REC-014 evidence" as E4 <<exception>>
+  rectangle "Manual investigation and repair\nPayment operations | preserve identifier and duplicate control\nHB-REC-012 and HB-REC-014 before closure" as E5 <<exception>>
+  E1 -[hidden]down-> E2
+  E2 -[hidden]down-> E3
+  E3 -[hidden]down-> E4
+  E4 -[hidden]down-> E5
+}
+RIGHT -[hidden]down-> E1
+LEFT -[hidden]down-> E1
+
+note bottom of RIGHT
+  Omitted channel variants, foreign-exchange, liquidity, communication, detailed controls,
+  reconciliations, technology classes and alternative external routes remain governed in
+  Chapter 36 and the Horizon Bank catalogues. No quantitative recovery target is asserted.
+end note
+@enduml

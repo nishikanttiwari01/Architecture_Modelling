@@ -3,7 +3,7 @@
   <desc id="dsc">FIG-13-04. Horizon Bank Platform Evolution Roadmap</desc>
   <rect x="0" y="0" width="1160" height="740" fill="#FFFFFF"/>
   <text x="580.0" y="32.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#111827">FIG-13-04. Horizon Bank Platform Evolution Roadmap</text>
-  <text x="580.0" y="58.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-style="italic" fill="#111827">Architecture states, not a project-task list. The target is a direction under stated assumptions.</text>
+  <text x="580.0" y="62.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-style="italic" fill="#111827">Architecture states, not a project-task list. The target is a direction under stated assumptions.</text>
   <rect x="20.0" y="90.0" width="270.0" height="40.0" rx="8" ry="8" fill="#1D2939" stroke="#1D2939" stroke-width="1"/>
   <text x="155.0" y="114.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">Current</text>
   <rect x="20.0" y="140.0" width="270.0" height="96.0" rx="8" ry="8" fill="#EAF2FB" stroke="#175CD3" stroke-width="1"/>
@@ -91,14 +91,14 @@
   <text x="26.0" y="691.3" text-anchor="start" font-family="Arial, sans-serif" font-size="11" fill="#111827">decisions. Deliberate legacy coexistence is explicit. The target is a direction under the stated assumptions, not a guaranteed final implementation.</text>
   <path d="M290.0 110.0 L300.0 110.0" fill="none" stroke="#475467" stroke-width="1.2"/>
   <polygon points="300.0,110.0 291.0,114.3 291.0,105.7" fill="#475467"/>
-  <rect x="258.5" y="101.5" width="73.0" height="17.0" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
-  <text x="295.0" y="112.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1D2939">progresses to</text>
+  <rect x="258.5" y="76.0" width="73.0" height="17.0" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="295.0" y="88.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1D2939">progresses to</text>
   <path d="M570.0 110.0 L580.0 110.0" fill="none" stroke="#475467" stroke-width="1.2"/>
   <polygon points="580.0,110.0 571.0,114.3 571.0,105.7" fill="#475467"/>
-  <rect x="538.5" y="101.5" width="73.0" height="17.0" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
-  <text x="575.0" y="112.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1D2939">progresses to</text>
+  <rect x="538.5" y="76.0" width="73.0" height="17.0" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="575.0" y="88.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1D2939">progresses to</text>
   <path d="M850.0 110.0 L860.0 110.0" fill="none" stroke="#475467" stroke-width="1.2"/>
   <polygon points="860.0,110.0 851.0,114.3 851.0,105.7" fill="#475467"/>
-  <rect x="818.5" y="101.5" width="73.0" height="17.0" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
-  <text x="855.0" y="112.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1D2939">progresses to</text>
+  <rect x="818.5" y="76.0" width="73.0" height="17.0" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="855.0" y="88.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#1D2939">progresses to</text>
 </svg>

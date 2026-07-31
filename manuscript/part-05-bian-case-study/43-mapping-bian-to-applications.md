@@ -96,6 +96,12 @@ Common service patterns include:
 - **virtual accounts**, which allocate receipts or reporting identifiers while preserving the authority of the underlying account; and
 - **bulk instruction processing**, which validates files, totals, duplicates, mandates and approvals before release.
 
+![Corporate banking and cash-management landscape connecting structure, mandate, channels, qualified balances and payment execution](../../diagrams/exported/svg/FIG-43-01-corporate-banking-cash-management-landscape.svg)
+
+Figure FIG-43-01. Corporate banking and cash-management landscape. It connects corporate structure, mandate, accounts, cash services and payment execution while preserving the separate authorities for each.
+
+The reading order begins with legal and mandate context, then moves through service setup and qualified balance information to an authorised payment command. Host-to-host transport, cross-entity pooling and legal or tax variants remain catalogue or jurisdiction gaps.
+
 Collections and receivables services help identify incoming cash and allocate it to invoices or customer references. Virtual accounts may support that allocation, but the underlying booked account and payment remain authoritative. Payroll is a specialised bulk-payment use case whose confidentiality, approval and cut-off requirements should be stated rather than hidden in a generic file label.
 
 Bank account management (BAM) governs the lifecycle of accounts included in the corporate service: request, approval, opening dependency, mandate, structure membership, restriction and closure. It is not the same as processing the account balance. Client implementation coordinates connectivity, users, accounts, file formats, testing and operational readiness before service activation.
@@ -128,6 +134,12 @@ The Level 1 process is `HB-PROC-06 Originate and Service Trade Finance`. Two Lev
 
 - `HB-PROC-130 Originate, Issue and Amend Trade Instruments` covers request, eligibility, limit, approval and changes.
 - `HB-PROC-131 Examine Trade Documents and Resolve Exposure` covers presentations, discrepancies, claims, financing, settlement and closure.
+
+![BPMN trade-finance lifecycle from authorised request through issuance, document decision, exposure, payment consequence and closure](../../diagrams/exported/svg/FIG-43-02-trade-finance-instrument-lifecycle.svg)
+
+Figure FIG-43-02. Trade-finance instrument lifecycle. It shows authorised request, issuance, external exchange, document decision, contingent exposure, payment consequence and controlled closure without prescribing instrument-specific law or deadlines.
+
+The process keeps customer, bank and external-participant responsibilities distinct. It is a representative control flow, not an assertion about a particular network, instrument rulebook, jurisdiction or deadline.
 
 The capability model is equally explicit. `HB-CAP-075` covers origination, `HB-CAP-076` issuance and amendment, `HB-CAP-077` document and discrepancy management, `HB-CAP-078` contingent exposure and claims, and `HB-CAP-079` financing, settlement and closure.
 

@@ -144,6 +144,12 @@ Use a boundary decision record for each material split or merge.
 
 The method often produces a logical separation before a physical one. A modular boundary inside one deployable application can be the correct first step when data coupling or operational maturity makes distributed deployment unsafe.
 
+![Evidence-led service-boundary decision model](../../diagrams/exported/svg/FIG-50-01-service-boundary-decision-model.svg)
+
+*Figure FIG-50-01. Evidence-led service-boundary decision model. Business lifecycle, authority, consistency, security, change, workload, recovery and transition determine whether responsibilities stay together or separate; a BIAN candidate does not select an application, deployment unit or team.*
+
+The tree deliberately offers modular and shared-platform outcomes as well as separate deployment. Missing evidence sends the decision back to discovery, while inability to recover independently blocks a separate deployment outcome. It contains no invented workload or recovery threshold.
+
 ## Common mapping patterns
 
 ### One Service Domain candidate to several applications
@@ -204,6 +210,12 @@ The split must be tested through `HB-SCN-02 Execute Cross-Border Payment` and `H
 The external-network boundary matters. `HB-EXT-001` to `HB-EXT-005` represent distinct clearing, messaging and correspondent connectivity. Adapters can isolate message profiles and credentials, but they should not invent business status that belongs to `HB-APP-034`, `HB-APP-035` or `HB-APP-036`.
 
 The ownership design also remains plural. The payments product owner sets service outcomes. Payments and settlement operations manage transaction flows and exceptions. Application-service owners manage software health. Finance owns accounting and reconciliation controls. Cyber security owns key controls. A single delivery team may coordinate several of these people, but it does not inherit every accountability.
+
+![Logical payment-responsibility boundaries](../../diagrams/exported/svg/FIG-50-02-payment-responsibility-boundary-example.svg)
+
+*Figure FIG-50-02. Logical payment-responsibility boundaries at Horizon Bank. Exact API, command, message, event and workflow directions connect distinct authorities; the boxes are logical applications, not seven microservices or one-to-one BIAN implementations.*
+
+The figure preserves `HB-INT-015` from `HB-APP-010` to `HB-APP-034`, `HB-INT-036` from `HB-APP-033` to `HB-APP-034`, and `HB-INT-037` from `HB-APP-034` to `HB-APP-035`. It omits deployment units, database design and team structure so the logical boundaries cannot be mistaken for physical decomposition.
 
 ## Avoiding a distributed monolith
 

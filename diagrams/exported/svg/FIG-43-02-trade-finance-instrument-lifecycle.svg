@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5320" height="1240" viewBox="0 0 5320 1240" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-43-02. Trade-finance instrument lifecycle</title>
+  <desc id="desc">FIG-43-02. Trade-finance instrument lifecycle</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="2660" y="26" text-anchor="middle" class="title">FIG-43-02. Trade-finance instrument lifecycle</text>
+<rect x="80" y="50" width="5200" height="70" rx="4" class="pool"/>
+<rect x="80" y="150" width="5200" height="850" rx="4" class="pool"/>
+<rect x="80" y="1030" width="5200" height="70" rx="4" class="pool"/>
+<rect x="80" y="1130" width="5200" height="70" rx="4" class="pool"/>
+<rect x="80" y="150" width="5200" height="150" class="lane"/>
+<text x="102" y="210" text-anchor="start" class="poolText">Channel and</text>
+<text x="102" y="226" text-anchor="start" class="poolText">mandate</text>
+<rect x="80" y="300" width="5200" height="190" class="lane"/>
+<text x="102" y="371" text-anchor="start" class="poolText">Trade-</text>
+<text x="102" y="388" text-anchor="start" class="poolText">finance</text>
+<text x="102" y="405" text-anchor="start" class="poolText">origination</text>
+<rect x="80" y="490" width="5200" height="170" class="lane"/>
+<text x="102" y="551" text-anchor="start" class="poolText">Document</text>
+<text x="102" y="568" text-anchor="start" class="poolText">examination</text>
+<text x="102" y="585" text-anchor="start" class="poolText">and decision</text>
+<rect x="80" y="660" width="5200" height="130" class="lane"/>
+<text x="102" y="710" text-anchor="start" class="poolText">Credit and</text>
+<text x="102" y="726" text-anchor="start" class="poolText">exposure</text>
+<rect x="80" y="790" width="5200" height="210" class="lane"/>
+<text x="102" y="871" text-anchor="start" class="poolText">Payment,</text>
+<text x="102" y="888" text-anchor="start" class="poolText">finance and</text>
+<text x="102" y="905" text-anchor="start" class="poolText">closure</text>
+<circle cx="221" cy="216" r="21" class="event"/>
+<rect x="211" y="209" width="20" height="14" class="messageIcon"/>
+<path d="M211 209 L221 217 L231 209" class="iconLine"/>
+<rect x="290" y="180" width="190" height="70" rx="10" class="userTask"/>
+<text x="385" y="212" text-anchor="middle" class="label">Verify customer and mandate</text>
+<text x="385" y="228" text-anchor="middle" class="label">(HB-APP-010)</text>
+<rect x="530" y="180" width="230" height="70" rx="10" class="task"/>
+<text x="645" y="204" text-anchor="middle" class="label">Capture supported instrument</text>
+<text x="645" y="220" text-anchor="middle" class="label">request (HB-APP-006 / HB-</text>
+<text x="645" y="236" text-anchor="middle" class="label">APP-048)</text>
+<polygon points="841,335 872,366 841,397 810,366" class="gateway"/>
+<text x="841" y="371" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="920" y="330" width="180" height="70" rx="10" class="task"/>
+<text x="1010" y="370" text-anchor="middle" class="label">Check product and limit</text>
+<polygon points="1181,335 1212,366 1181,397 1150,366" class="gateway"/>
+<text x="1181" y="371" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1260" y="330" width="230" height="70" rx="10" class="userTask"/>
+<text x="1375" y="362" text-anchor="middle" class="label">Obtain decision from accountable</text>
+<text x="1375" y="378" text-anchor="middle" class="label">trade-finance role</text>
+<polygon points="1571,335 1602,366 1571,397 1540,366" class="gateway"/>
+<text x="1571" y="371" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1650" y="330" width="210" height="70" rx="10" class="task"/>
+<text x="1755" y="362" text-anchor="middle" class="label">Issue instrument; HB-APP-048</text>
+<text x="1755" y="378" text-anchor="middle" class="label">remains authority</text>
+<rect x="1910" y="330" width="220" height="70" rx="10" class="sendTask"/>
+<text x="2020" y="362" text-anchor="middle" class="label">Exchange trade-finance network</text>
+<text x="2020" y="378" text-anchor="middle" class="label">message</text>
+<circle cx="2090" cy="405" r="20" class="event"/>
+<circle cx="2090" cy="405" r="15" class="innerEvent"/>
+<path d="M2083 415 L2089 395 L2093 403 L2099 395 L2094 415 L2090 407 Z" class="errorIcon"/>
+<polygon points="2211,335 2242,366 2211,397 2180,366" class="gateway"/>
+<polygon points="2211,350 2226,361 2220,379 2202,379 2196,361" class="eventMarker"/>
+<circle cx="2211" cy="366" r="9" class="eventMarkerCircle"/>
+<circle cx="2310" cy="330" r="20" class="event"/>
+<circle cx="2310" cy="330" r="15" class="innerEvent"/>
+<rect x="2300" y="323" width="20" height="14" class="messageIcon"/>
+<path d="M2300 323 L2310 331 L2320 323" class="iconLine"/>
+<circle cx="2310" cy="380" r="20" class="event"/>
+<circle cx="2310" cy="380" r="15" class="innerEvent"/>
+<rect x="2300" y="373" width="20" height="14" class="messageIcon"/>
+<path d="M2300 373 L2310 381 L2320 373" class="iconLine"/>
+<circle cx="2310" cy="430" r="20" class="event"/>
+<circle cx="2310" cy="430" r="15" class="innerEvent"/>
+<circle cx="2310" cy="430" r="13" class="timerIcon"/>
+<path d="M2310 430 L2310 421 M2310 430 L2318 434" class="timerHand"/>
+<rect x="2390" y="685" width="250" height="70" rx="10" class="task"/>
+<text x="2515" y="717" text-anchor="middle" class="label">Record contingent exposure and</text>
+<text x="2515" y="733" text-anchor="middle" class="label">publish HB-INT-048 to HB-APP-030</text>
+<polygon points="2721,335 2752,366 2721,397 2690,366" class="gateway"/>
+<polygon points="2721,350 2736,361 2730,379 2712,379 2706,361" class="eventMarker"/>
+<circle cx="2721" cy="366" r="9" class="eventMarkerCircle"/>
+<circle cx="2820" cy="330" r="20" class="event"/>
+<circle cx="2820" cy="330" r="15" class="innerEvent"/>
+<rect x="2810" y="323" width="20" height="14" class="messageIcon"/>
+<path d="M2810 323 L2820 331 L2830 323" class="iconLine"/>
+<circle cx="2820" cy="380" r="20" class="event"/>
+<circle cx="2820" cy="380" r="15" class="innerEvent"/>
+<rect x="2810" y="373" width="20" height="14" class="messageIcon"/>
+<path d="M2810 373 L2820 381 L2830 373" class="iconLine"/>
+<circle cx="2820" cy="430" r="20" class="event"/>
+<circle cx="2820" cy="430" r="15" class="innerEvent"/>
+<circle cx="2820" cy="430" r="13" class="timerIcon"/>
+<path d="M2820 430 L2820 421 M2820 430 L2828 434" class="timerHand"/>
+<rect x="2900" y="525" width="240" height="75" rx="10" class="userTask"/>
+<text x="3020" y="560" text-anchor="middle" class="label">Examine presentation or claim</text>
+<text x="3020" y="576" text-anchor="middle" class="label">documents (HB-APP-070)</text>
+<polygon points="3221,532 3252,563 3221,594 3190,563" class="gateway"/>
+<text x="3221" y="568" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="3300" y="525" width="190" height="75" rx="10" class="task"/>
+<text x="3395" y="560" text-anchor="middle" class="label">Record discrepancies (HB-</text>
+<text x="3395" y="576" text-anchor="middle" class="label">CTRL-04)</text>
+<rect x="3540" y="525" width="210" height="75" rx="10" class="userTask"/>
+<text x="3645" y="568" text-anchor="middle" class="label">Obtain authorised disposition</text>
+<polygon points="3831,532 3862,563 3831,594 3800,563" class="gateway"/>
+<text x="3831" y="568" text-anchor="middle" class="gatewayMarker">X</text>
+<polygon points="3981,835 4012,866 3981,897 3950,866" class="gateway"/>
+<text x="3981" y="871" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="4060" y="825" width="210" height="85" rx="8" class="subProcess"/>
+<text x="4165" y="845" text-anchor="middle" class="label">Execute related payment</text>
+<rect x="4157" y="892" width="16" height="16" class="markerBadge"/>
+<path d="M4160 900 L4170 900 M4165 895 L4165 905" class="iconLine"/>
+<circle cx="4230" cy="910" r="20" class="event"/>
+<circle cx="4230" cy="910" r="15" class="innerEvent"/>
+<path d="M4223 920 L4229 900 L4233 908 L4239 900 L4234 920 L4230 912 Z" class="errorIcon"/>
+<rect x="4320" y="825" width="250" height="85" rx="10" class="task"/>
+<text x="4445" y="856" text-anchor="middle" class="label">Record fee or settlement</text>
+<text x="4445" y="872" text-anchor="middle" class="label">consequence (HB-ACC-04 / HB-ACC-20</text>
+<text x="4445" y="888" text-anchor="middle" class="label">/ HB-ACC-21)</text>
+<rect x="4620" y="825" width="210" height="85" rx="10" class="task"/>
+<text x="4725" y="864" text-anchor="middle" class="label">Reconcile HB-REC-021 and HB-</text>
+<text x="4725" y="880" text-anchor="middle" class="label">REC-022</text>
+<polygon points="4911,835 4942,866 4911,897 4880,866" class="gateway"/>
+<text x="4911" y="871" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="5000" y="825" width="180" height="85" rx="10" class="task"/>
+<text x="5090" y="856" text-anchor="middle" class="label">Close instrument and</text>
+<text x="5090" y="872" text-anchor="middle" class="label">evidence; update exposure</text>
+<text x="5090" y="888" text-anchor="middle" class="label">at closure</text>
+<circle cx="5231" cy="866" r="21" class="end"/>
+<circle cx="1671" cy="941" r="21" class="end"/>
+<circle cx="4901" cy="946" r="21" class="end"/>
+<path d="M190 850 L180 850 L180 940 L190 940" class="iconLine"/>
+<text x="194" y="887" text-anchor="start" class="small">HB-CTRL-21 Trade Instrument Authority and Limit Control. A network message does not prove acceptance, settlement or legal effect. No UCP incorporation, timer duration,</text>
+<text x="194" y="903" text-anchor="start" class="small">deadline or country law is specified.</text>
+<text x="102" y="78" text-anchor="start" class="poolText">Corporate customer</text>
+<rect x="90" y="126" width="116" height="22" rx="3" class="poolBadge"/>
+<text x="100" y="142" text-anchor="start" class="poolText">Horizon Bank</text>
+<text x="102" y="1041" text-anchor="start" class="poolText">HB-EXT-016 Trade</text>
+<text x="102" y="1058" text-anchor="start" class="poolText">Finance Messaging</text>
+<text x="102" y="1075" text-anchor="start" class="poolText">Network</text>
+<text x="102" y="1141" text-anchor="start" class="poolText">External bank</text>
+<text x="102" y="1158" text-anchor="start" class="poolText">(ungoverned</text>
+<text x="102" y="1175" text-anchor="start" class="poolText">participant)</text>
+<path d="M242 216 L290 215" class="flow"/>
+<path d="M480 215 L530 215" class="flow"/>
+<path d="M760 215 L780 215 L780 366 L810 366" class="flow"/>
+<path d="M872 366 L920 365" class="flow"/>
+<path d="M1100 365 L1150 366" class="flow"/>
+<path d="M1212 350 L1260 365" class="flow"/>
+<path d="M1212 382 L1260 365" class="flow"/>
+<path d="M1490 365 L1540 366" class="flow"/>
+<path d="M1602 366 L1650 365" class="flow"/>
+<path d="M1860 365 L1910 365" class="flow"/>
+<path d="M2130 365 L2180 366" class="flow"/>
+<path d="M2242 350 L2290 330" class="flow"/>
+<path d="M2330 330 L2350 330 L2350 720 L2390 720" class="flow"/>
+<path d="M2640 720 L2660 720 L2660 366 L2690 366" class="flow"/>
+<path d="M2752 366 L2800 380" class="flow"/>
+<path d="M2840 380 L2870 380 L2870 562 L2900 562" class="flow"/>
+<path d="M3140 562 L3190 563" class="flow"/>
+<path d="M3252 563 L3300 562" class="flow"/>
+<path d="M3490 562 L3540 562" class="flow"/>
+<path d="M3750 562 L3800 563" class="flow"/>
+<path d="M3862 563 L3920 563 L3920 866 L3950 866" class="flow"/>
+<path d="M4012 866 L4060 867" class="flow"/>
+<path d="M4270 867 L4320 867" class="flow"/>
+<path d="M4570 867 L4620 867" class="flow"/>
+<path d="M4830 867 L4880 866" class="flow"/>
+<path d="M4942 866 L5000 867" class="flow"/>
+<path d="M5180 867 L5210 866" class="flow"/>
+<path d="M221 120 L221 195" class="message"/>
+<path d="M2020 400 L2020 1030" class="message"/>
+<path d="M2020 1100 L2020 1130" class="message"/>
+</svg>

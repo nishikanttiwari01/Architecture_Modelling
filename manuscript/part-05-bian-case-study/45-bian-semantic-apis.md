@@ -128,6 +128,12 @@ A credible landscape separates applications when responsibility, authority or op
 | `HB-APP-058 Product Subledger Platform` | Product-level accounting entries and balances | Target subledger authority, not trade execution |
 | `HB-APP-059 General Ledger` | Approved legal-entity journals, periods and balances | `HB-SOR-04 General Ledger Authority` |
 
+![Treasury model separating dealing, independent risk, settlement and finance, and balance-sheet analysis](../../diagrams/exported/svg/FIG-45-01-treasury-markets-liquidity-capital-model.svg)
+
+Figure FIG-45-01. Treasury, markets, liquidity and capital model. It separates dealing, independent risk, funding and liquidity, balance-sheet analysis, settlement and financial books while showing their governed information exchanges.
+
+The diagram distinguishes trading authority from independent measurement and accounting authority. It does not imply a regulatory ratio, model threshold or complete external market interface.
+
 The core information domain is `HB-DATA-12 Treasury, Markets, Funding, Liquidity and Capital`. Treasury also consumes `HB-DATA-03 Account and Transaction`, `HB-DATA-05 Finance and Accounting` and `HB-DATA-15 Reference and Market Data`. `HB-SOR-18 Treasury Trade and Position Authority` identifies the authoritative source boundary. Analytical copies may be useful, but they must retain lineage to that authority.
 
 A position is a calculated view at a defined point or interval. A balance is an amount associated with an account or ledger dimension. A cash-flow forecast is a time-distributed expectation. Treating these as synonyms leads to false reconciliation and poor decisions.
@@ -190,6 +196,12 @@ Assume `HB-APP-056` identifies a same-day shortfall in one currency and a near-t
 6. `HB-INT-081` carries treasury accounting events from `HB-APP-054` to `HB-APP-058`. Relevant governed events can include `HB-ACC-16 Foreign-Exchange Deal Recognised`, `HB-ACC-24 Treasury Trade Settled` and `HB-ACC-26 Funding Interest Accrued`.
 7. `HB-REC-027`, `HB-REC-028` and `HB-REC-029` test confirmation, position, cash, liquidity and ledger consistency. Settlement failure, a stale position or an unapproved limit breach keeps the scenario open.
 8. Management receives a lineage-controlled view through `HB-INT-089`, while authoritative trades remain under `HB-SOR-18 Treasury Trade and Position Authority` and approved ledger balances remain under `HB-SOR-04 General Ledger Authority`.
+
+![Sequence tracing an authorised treasury transaction through risk, positions, liquidity, settlement, accounting and reconciliation](../../diagrams/exported/svg/FIG-45-02-trade-position-ledger-sequence.svg)
+
+Figure FIG-45-02. Trade-to-position-to-ledger sequence. It traces an authorised treasury transaction through independent control, position and liquidity effects, settlement, accounting and reconciliation and exposes missing market and collateral interfaces rather than inventing them.
+
+The sequence preserves separate versions for execution, risk measurement, liquidity position, settlement and ledger evidence. Dashed or labelled catalogue gaps must be resolved before implementation and are not implied integrations.
 
 The trace separates the liquidity decision, market execution, trade authority, settlement, accounting and management view. It also exposes a real catalogue gap instead of drawing an invented integration.
 

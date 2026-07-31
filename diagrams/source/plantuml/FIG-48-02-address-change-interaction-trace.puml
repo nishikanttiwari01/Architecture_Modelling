@@ -1,0 +1,56 @@
+@startuml
+title FIG-48-02. Address-Change Interaction Trace
+!include ../../styles/part-v-plantuml-style.puml
+autonumber 1
+hide footbox
+actor Customer <<business>>
+participant "HB-APP-002\nRetail Mobile Banking" as Mobile <<application>>
+participant "HB-APP-008\nCustomer Identity and\nAccess Management" as IAM <<control>>
+participant "HB-APP-071\nEnterprise Workflow Platform" as Flow <<application>>
+participant "HB-APP-015\nParty Master and\nCustomer Information" as Party <<application>>
+database "HB-SOR-01\nParty Identity Authority" as SOR <<information>>
+participant "HB-APP-076\nEnterprise Event\nStreaming Platform" as Events <<application>>
+participant "Representative product\napplications\n(context only)" as Products <<external>>
+participant "HB-APP-022\nStatement and Correspondence\nManagement" as Correspondence <<application>>
+participant "HB-APP-073\nNotification and\nCommunications Hub" as Notify <<application>>
+participant "HB-APP-004\nContact Centre Workbench" as Contact <<application>>
+
+Customer -> Mobile : Request address change
+IAM -> Mobile : HB-INT-002 Mobile Customer Authentication
+note over IAM,Mobile
+  Governed catalogue direction is provider to consumer.
+  The channel initiates the visible API request; IAM provides the decision.
+end note
+alt Authentication or authorisation fails
+  Mobile --> Customer : Customer-safe rejection; no party-change event
+else Authenticated and authorised
+  Mobile -> Flow : GAP: authorised address-change work request\n(no HB-INT ID)
+  alt Validation fails
+    Flow --> Mobile : Validation outcome
+    Mobile --> Customer : Customer-safe validation status; no party-change event
+  else Validation succeeds
+    Flow -> Party : GAP: validated party-change command\n(no HB-INT ID)
+    Party -> SOR : Apply governed address and provenance
+    par Notify representative product responsibilities
+      Party -> Events : HB-INT-021 Party Master Change Event
+      Events --> Products : GAP: authorised subscriptions and replay policy
+    else Request customer correspondence
+      Party -> Correspondence : GAP: responsible producer unresolved;\nauthorised correspondence request (no HB-INT ID)
+      Correspondence -> Notify : HB-INT-052 Customer Communication Request
+      Notify --> Contact : HB-INT-094 Communication Delivery Event
+      alt Communication delivery fails
+        Contact --> Customer : Assisted follow-up if delivery fails
+      else Communication delivered
+        Notify --> Customer : Approved address-change communication
+      end
+    end
+  end
+end
+
+legend bottom
+  Solid arrow = directed call or exchange
+  Dashed arrow = asynchronous fact or later status
+  GAP = uncatalogued contract; no interface ID has been invented
+  Product notification and correspondence do not transfer party authority.
+endlegend
+@enduml

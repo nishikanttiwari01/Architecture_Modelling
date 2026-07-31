@@ -153,6 +153,12 @@ Use a shared platform when the need is genuinely common and the platform can pre
 
 Reuse is valuable when it reduces repeated plumbing. It becomes harmful when domain behaviour moves into central scripts that no owner can explain. `Shared` means governed common capability, not `everyone can change it`.
 
+![Horizon Bank omnichannel and shared-services landscape](../../diagrams/exported/svg/FIG-48-01-omnichannel-shared-services-landscape.svg)
+
+*Figure FIG-48-01. Horizon Bank omnichannel and shared-services landscape. Channels reuse identity, communications, documents, workflow, rules and case capabilities, while product and specialist applications retain their own decision and record authority.*
+
+The landscape separates reusable interaction and work capabilities from specialist and product authority. Its arrows show selected catalogue-backed relationships and known gaps, not a complete journey or deployment topology. The five product labels are reference points, not an invented aggregate application.
+
 ## Information and integration
 
 The main data domains are `HB-DATA-20 Customer Interaction and Communication`, `HB-DATA-06 Case, Document and Evidence`, `HB-DATA-19 Security, Identity and Access` and `HB-DATA-01 Party and Customer`. Each retains a different meaning.
@@ -195,6 +201,12 @@ A mobile address change exposes a different governed boundary.
 5. If customer correspondence is required, the current catalogue also needs a typed party-or-service-to-correspondence request. `HB-INT-052` cannot be reused unless `HB-APP-022` is genuinely the producer of the approved correspondence request.
 
 The valid trace distinguishes authentication, request capture, party authority and downstream event publication. It also shows two precise catalogue gaps without reversing a registered interface.
+
+![Address-change interaction trace](../../diagrams/exported/svg/FIG-48-02-address-change-interaction-trace.svg)
+
+*Figure FIG-48-02. Address-change interaction trace across mobile identity, workflow, party authority, product notification and communications. The trace preserves registered interface directions and labels three missing contracts plus unresolved event subscriptions as catalogue gaps rather than inventing them.*
+
+The sequence distinguishes the visible authentication request from the registered provider-to-consumer direction of `HB-INT-002`. Product notification and correspondence begin only after the authoritative party update. Neither branch approves the original change, and failure before that update cannot publish `HB-INT-021`.
 
 ## Accounting and settlement boundary
 

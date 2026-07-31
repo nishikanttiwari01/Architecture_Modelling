@@ -34,7 +34,7 @@ By the end of this chapter, you should be able to:
 
 This chapter uses `data-domains.md`, `systems-of-record.md`, `applications.md`, `interfaces.md`, `accounting-events.md`, `reconciliations.md`, `controls.md` and the master coverage matrix.
 
-`FIG-35-01 Horizon Bank data-domain and authority map` is registered and specified. Diagram source is deferred because the specification has not been approved by the author.
+`FIG-35-01 Horizon Bank data-domain and authority map` now implements its author-approved specification as editable source and an SVG export.
 
 ## Worked examples
 
@@ -99,6 +99,14 @@ Several terms that appear similar have different lifecycles:
 
 These distinctions give later chapters a stable language. They also prevent one enormous canonical schema from absorbing incompatible meanings.
 
+Figure FIG-35-01 answers what information the bank governs and how selected operational facts progress through qualified authority, accounting, reconciliation, analytics and reporting. The correction loops return to the responsible source instead of granting overwrite authority to a downstream view.
+
+![Horizon Bank data-domain and authority map](../../diagrams/exported/svg/FIG-35-01-horizon-bank-data-domain-and-authority-map.svg)
+
+*Figure FIG-35-01. Horizon Bank data-domain and authority map. It presents all 20 governed data domains and a representative path from lifecycle-qualified operational authority through accounting, reconciliation, analytics and reporting, including controlled correction loops.*
+
+The authority strip is representative rather than a complete mapping of all authority records. The figure excludes schemas, attributes, storage products and unverified lineage interfaces, and a data domain is not a database or application boundary.
+
 ## Information categories can overlap
 
 Master data identifies relatively persistent subjects such as parties and products. Reference data supplies governed classifications such as currencies, calendars and instrument codes. Transactional data records business activity and state changes. Event data communicates facts. Analytical data is organised for measurement and decision support. Documents preserve content and evidence.
@@ -134,6 +142,14 @@ No conflict exists if the boundaries are explicit. A conflict arises when two ap
 A **source record** is where an item first enters or is generated for a particular occurrence. An **authoritative record** is the record accepted for a defined purpose and lifecycle. A **consolidated view** combines qualified values from several sources. An **analytical publication** applies governed transformation for a stated decision or report.
 
 `HB-APP-080 Operational Data Store` and `HB-APP-081 Enterprise Analytical Data Platform` hold derived copies. They do not replace operational authorities. `HB-APP-082 Regulatory Data Platform` can be authoritative for a governed dataset prepared for a return, while `HB-SOR-24` makes `HB-APP-062 Regulatory Reporting` authoritative for the approved submitted return version. The underlying customer, transaction and ledger records retain their own authority.
+
+Figure FIG-35-03 answers why a system-of-record statement needs concept, purpose, lifecycle, legal-entity, effective-time and condition qualifiers. Four examples show the authority scope and the point at which overlap or a gap requires governance.
+
+![Qualified system-of-record model](../../diagrams/exported/svg/FIG-35-03-qualified-system-of-record-model.svg)
+
+*Figure FIG-35-03. Qualified system-of-record model. It shows how payment, reconciliation, reporting and ledger authority varies by concept, purpose, lifecycle, legal entity and effective time, and how overlap or missing authority becomes a governance issue.*
+
+The examples do not assign authority at attribute or physical-database level, and `HB-LE-02` is illustrative rather than universal. Reconciliation and reporting retain their own evidence without becoming authoritative for underlying operational facts.
 
 ## Identifiers, time and provenance
 
@@ -205,6 +221,14 @@ The business consequence is `HB-ACC-01 Deposit Interest Accrued`. `HB-REC-004 De
 Customer communication uses `HB-APP-022 Statement and Correspondence Management`, with completeness checked by `HB-REC-006 Customer Statement Completeness` and `HB-CTRL-43 Customer Statement and Communication Completeness`.
 
 The current interface catalogue does not yet contain every event consumer between `HB-APP-076` and product accounting. The architecture records that gap rather than inventing a connection. Chapter 38 expands deposit behaviour and Chapter 46 expands accounting and close.
+
+Figure FIG-35-02 answers how one operational calculation becomes an accounting and reporting fact while retaining provenance. It distinguishes terms, balance, calculation, transport, accounting consequence, ledgers, reconciliation and communication as separate responsibilities.
+
+![Deposit-interest accounting lineage](../../diagrams/exported/svg/FIG-35-02-deposit-interest-accounting-lineage.svg)
+
+*Figure FIG-35-02. Deposit-interest accounting lineage. It traces governed terms and balances into an accrual result, accounting consequence, subledger, general ledger, reconciliation and customer communication while preserving provenance and visible catalogue gaps.*
+
+The lineage does not state a formula, amount, chart-of-accounts mapping or accounting-policy conclusion. Its repair and late-adjustment paths preserve the original record and name the missing interface records rather than fabricating them.
 
 ## Worked lineage: cross-border payment
 
@@ -318,5 +342,5 @@ Trace `HB-SCN-10 Authorise, Clear and Dispute a Card Purchase`. Identify the rel
 
 ## Drafting notes
 
-- `FIG-35-01` remains `Planned`; no diagram source has been created.
+- `FIG-35-01` has editable source and an SVG export; final diagram approval remains with the author.
 - Attribute-level authority, jurisdiction variants and several explicit event consumers remain governed gaps.

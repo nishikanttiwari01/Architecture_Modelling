@@ -33,7 +33,7 @@ By the end of this chapter, you should be able to:
 
 This chapter uses `applications.md`, `interfaces.md`, `external-networks.md`, `systems-of-record.md`, `technology-resilience.md` and the master coverage matrix. At this checkpoint they contain 90 logical applications, 106 typed interfaces and 17 logical external-network classes.
 
-`FIG-34-01 Horizon Bank application and integration landscape` is registered and specified. Diagram source remains deferred because the specification has not been approved by the author.
+`FIG-34-01 Horizon Bank application and integration landscape` now implements its author-approved specification as editable source and an SVG export.
 
 ## Worked examples
 
@@ -92,6 +92,14 @@ The catalogue deliberately represents more than customer-facing channels and pro
 
 This is a navigable portfolio, not a claim that ninety packages must be bought or ninety teams created. It is detailed enough to expose authority and lifecycle differences. It also records honest gaps. Teller cash, telephony, workforce, procurement, payroll and some physical platform responsibilities need further governed application records before the estate can claim those areas are fully decomposed.
 
+Figure FIG-34-01 answers which logical application families and external ecosystems support the full bank. The lifecycle tags expose current and target coexistence, while the repair path and transverse platform responsibilities remain explicit.
+
+![Horizon Bank application and integration landscape](../../diagrams/exported/svg/FIG-34-01-horizon-bank-application-and-integration-landscape.svg)
+
+*Figure FIG-34-01. Horizon Bank application and integration landscape. It organises selected governed logical applications into whole-bank responsibility families, shows shared integration and operating concerns, and keeps all external-network classes inside the architecture boundary.*
+
+The landscape shows governed anchors rather than all 90 application records. It is not a deployment, procurement or team design, and no integration platform, external class or BIAN concept is made authoritative for domain meaning.
+
 ## Classify application roles precisely
 
 An application can perform more than one role, but the role must be qualified by information and lifecycle.
@@ -123,6 +131,14 @@ The interface catalogue contains 106 logical exchanges. An interface record iden
 | File | 4 | A governed file exchange with completeness and receipt controls | `HB-INT-071 Card Dispute Network File`; `HB-INT-088 Regulatory Return Submission` |
 
 These labels are not a maturity ranking. A synchronous API can be the wrong choice for long-running work. A file can be the correct contractual form for an external authority. The design follows the outcome, cut-off, failure and evidence requirements.
+
+Figure FIG-34-03 answers where each of the seven governed interaction styles belongs. Every row uses the same contract-review questions and names a failure condition, so the comparison is semantic rather than technological.
+
+![Integration-style portfolio](../../diagrams/exported/svg/FIG-34-03-integration-style-portfolio.svg)
+
+*Figure FIG-34-03. Integration-style portfolio. It compares Horizon Bank APIs, commands, events, messages, workflows, batches and files by their business semantics, controlled examples and failure questions, not by a maturity ranking.*
+
+The figure does not select a protocol, platform, retry count or service level. Its examples remain logical catalogue contracts, and asynchronous message, command and event meanings stay distinct.
 
 ### Complete interface portfolio index
 
@@ -184,6 +200,14 @@ After acceptance, `HB-APP-033` sends `HB-INT-036 Accepted Payment Command` to `H
 Execution then uses `HB-INT-037 Payment Clearing Instruction` from `HB-APP-034` to `HB-APP-035 Payment Routing and Clearing`. A cross-border route can use `HB-INT-105 Cross-Border Financial Message` with `HB-EXT-004`, followed by correspondent and settlement responsibilities in `HB-APP-038 Correspondent Banking Management` and `HB-APP-036 Settlement and Nostro Management`. `HB-INT-066 Intraday Settlement Position Event` informs `HB-APP-056 Funding and Liquidity Management`. Exceptions belong in `HB-APP-037 Payment Investigations and Exceptions`, not in an unowned integration queue.
 
 The interface path alone is still incomplete. The solution also needs payment and settlement authority, posting, accounting, reconciliation, customer status and operational recovery. Chapters 35, 36, 41, 46 and 51 supply those views.
+
+Figure FIG-34-02 answers which applications and interfaces participate in the representative cross-border payment. It follows provider-to-consumer catalogue direction and routes screening, network, settlement and reconciliation exceptions to owned repair.
+
+![Cross-border payment application trace](../../diagrams/exported/svg/FIG-34-02-cross-border-payment-application-trace.svg)
+
+*Figure FIG-34-02. Cross-border payment application trace. It follows a corporate payment through governed application and interface responsibilities, marks unmodelled hand-offs as gaps, and routes screening, clearing, settlement and reconciliation exceptions to owned repair.*
+
+The trace is logical and qualitative. It does not assert rail membership, settlement finality, message schemas, retry values, deployment topology or invented interfaces for the catalogue gaps.
 
 ## Current, target and transition views
 
@@ -284,5 +308,5 @@ Trace a card purchase from `HB-APP-002 Retail Mobile Banking` and `HB-APP-040 Ca
 
 ## Drafting notes
 
-- `FIG-34-01` remains `Planned`; no diagram source has been created.
+- `FIG-34-01` has editable source and an SVG export; final diagram approval remains with the author.
 - Enterprise-support logical applications and physical deployment relationships remain governed gaps, not implied coverage.

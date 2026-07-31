@@ -134,6 +134,14 @@ This pattern helps beginners understand separation of duties, but it is not a un
 
 Horizon Bank makes the actual owners explicit. `HB-ORG-02 Product and Business Management` owns propositions and outcomes. `HB-ORG-03 Banking Operations and Corporate Services` performs controlled fulfilment and repair. `HB-ORG-04 Risk, Compliance and Assurance` provides independent oversight. `HB-ORG-05 Finance and Treasury` manages financial control and position. `HB-ORG-06 Technology, Data and Cyber Security` provides enabling and operational responsibilities.
 
+Figure FIG-32-01 answers how customer-facing, control, finance, operational and external responsibilities fit together across the group. It uses front, middle and back office as explanatory patterns while preserving legal-entity accountability and shared-service performance as separate concerns.
+
+![Full-service bank operating model](../../diagrams/exported/svg/FIG-32-01-full-service-bank-operating-model.svg)
+
+*Figure FIG-32-01. Full-service bank operating model. It connects Horizon Bank's customer segments and business lines to front-, middle- and back-office responsibility patterns, legal-entity accountability, independent control, finance, shared services and selected external infrastructures.*
+
+This conceptual view is not an organisation chart, application landscape or detailed process. It shows selected product families and external classes only, and it makes no jurisdiction-specific or quantitative operating claim.
+
 ## Connected lifecycles explain the bank
 
 Several lifecycles run at once. An architecture that models only the customer journey will miss financial and operational consequences.
@@ -148,6 +156,14 @@ Several lifecycles run at once. An architecture that models only the customer jo
 | Case or exception | An alert, complaint or failure occurs | Triage, investigate, decide, repair, redress or escalate | Closed with evidence and follow-up |
 | Accounting | A recognised business event occurs | Derive balanced entries, post, adjust, reconcile and close | Approved books and retained lineage |
 | Reporting | A decision need or reporting obligation exists | Source, transform, validate, attest and submit | Governed report retained and corrected if required |
+
+Figure FIG-32-02 answers how the eight lifecycle viewpoints affect one another without assuming a shared start, state model or owner. The value streams are traceability anchors, while the case and late-adjustment loops expose governed repair.
+
+![Connected banking lifecycles](../../diagrams/exported/svg/FIG-32-02-connected-banking-lifecycles.svg)
+
+*Figure FIG-32-02. Connected banking lifecycles. It shows how customer, product, agreement, transaction, position, exception, accounting and reporting lifecycles intersect without implying that they share one start, state model or owner.*
+
+The figure remains conceptual. It does not define detailed states, application interactions, journal entries or jurisdiction-specific accounting rules, and it keeps deposit, credit, asset-service and trade-finance agreements distinct.
 
 The intersections matter. Customer onboarding establishes a party and customer relationship but does not itself create every product agreement. A payment uses an account and entitlement, creates a transaction, may open a screening case, changes cash and accounting positions, and contributes to customer and regulatory reporting.
 
@@ -182,6 +198,14 @@ Consider interest accrued on a transaction or savings account. The customer sees
 | Control | `HB-CTRL-09 Deposit Interest and Fee Calculation`; `HB-CTRL-28 Accounting-Event Completeness and Mapping` | Checks rule use, completeness and mapping |
 
 The customer account posting, expense recognition and customer communication are related but distinct. A rejected accounting message must not silently disappear after the customer balance changes. Repair ownership, replay rules and reconciliation are part of the design.
+
+Figure FIG-32-03 answers which governed responsibilities participate in one interest amount from business-day trigger to customer communication. It distinguishes the technical accrual event from the accounting consequence and labels catalogue gaps rather than inventing interfaces.
+
+![Deposit interest posting](../../diagrams/exported/svg/FIG-32-03-deposit-interest-posting.svg)
+
+*Figure FIG-32-03. Deposit interest posting. It separates governed product terms, deposit balance, scheduled calculation, event transport, accounting, reconciliation and customer communication, and it marks catalogue gaps instead of inventing interfaces.*
+
+The sequence is qualitative. It does not state an interest formula, rate, cut-off, journal amount or accounting-policy conclusion, and a repair cannot close until the relevant reconciliations provide evidence.
 
 ## Why a full bank needs many application responsibilities
 
@@ -274,7 +298,7 @@ A full-service bank connects customer needs to contracts, positions, transaction
 - [x] Application families have distinct responsibilities.
 - [x] Both worked examples use governed IDs and include controls and reconciliation.
 - [x] Critical operations include people, information, technology and third parties.
-- [ ] `FIG-32-01` source remains deferred until its specification is author-approved.
+- [x] `FIG-32-01` source and SVG export implement the author-approved specification.
 
 ## Key takeaways
 
@@ -308,4 +332,4 @@ Mark the authorisation, presentment, clearing, settlement and account-posting st
 ## Drafting notes
 
 - The chapter uses a qualitative full-bank model. Jurisdiction-specific capital, liquidity, accounting, recovery and service thresholds remain intentionally outside the fictional baseline.
-- `FIG-32-01` is registered and specified. No source may be produced before author approval.
+- `FIG-32-01` now has editable source and an SVG export; final diagram approval remains with the author.

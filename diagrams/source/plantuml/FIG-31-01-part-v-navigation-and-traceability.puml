@@ -1,0 +1,68 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-31-01. Part V Navigation and Traceability
+top to bottom direction
+skinparam packageStyle rectangle
+skinparam linetype ortho
+
+package "Horizon Bank-owned model" <<business>> {
+  rectangle "Stakeholder outcome\nAccess and move funds safely" as OUT <<business>>
+  rectangle "HB-PRD-07\nPayment and Cash Management" as PRD <<business>>
+  rectangle "HB-VS-04\nExecute and Settle Transaction" as VS <<business>>
+  rectangle "HB-DOM-051\nPayment Initiation and Execution" as DOM <<business>>
+  rectangle "HB-CAP-051\nPayment Initiation" as CAP <<business>>
+  rectangle "HB-PROC-120\nInitiate, Validate and Route a Payment" as PROC <<business>>
+  rectangle "HB-APP-002\nRetail Mobile Banking" as A2 <<application>>
+  rectangle "HB-APP-018\nName and Sanctions Screening" as A18 <<application>>
+  rectangle "HB-APP-020\nDeposit Account Processing" as A20 <<application>>
+  rectangle "HB-APP-033\nPayment Initiation Service" as A33 <<application>>
+  rectangle "HB-APP-034\nPayment Orchestration" as A34 <<application>>
+  database "HB-DATA-08\nPayments, Clearing and Settlement" as DATA <<information>>
+  rectangle "HB-SOR-08\nPayment Instruction and Processing Authority" as SOR <<information>>
+  rectangle "HB-CTRL-14\nPayment Instruction, Entitlement and Funds Validation" as C14 <<control>>
+  rectangle "HB-CTRL-15\nPayment Duplicate and Idempotency Control" as C15 <<control>>
+  rectangle "HB-CRIT-02\nMake a Time-Critical Payment" as CRIT <<business>>
+
+  OUT --> PRD : offered through
+  PRD --> VS : progressed through
+  VS --> DOM : organised locally through
+  VS --> CAP : supported by
+  VS --> PROC : performed through
+  PROC --> A2 : supported by
+  PROC --> A33 : supported by
+  PROC --> A34 : supported by
+  A2 --> A33 : submits through\nHB-INT-023 Retail Payment Initiation
+  A33 --> A34 : sends\nHB-INT-036 Accepted Payment Command
+  A18 --> A34 : supplies\nHB-INT-026 Transaction Sanctions Screening
+  A20 --> A34 : supplies\nHB-INT-027 Funds and Account Control
+  A34 --> DATA : uses governed information in
+  DATA --> SOR : authority qualified by
+  A34 --> C14 : controlled by
+  A34 --> C15 : controlled by
+  A34 --> CRIT : contributes to
+}
+
+package "BIAN reference assessment" <<external>> {
+  rectangle "HB-BIAN-02\nPayment Responsibility Candidate\nUnverified candidate" as BIAN <<external>>
+  note right of BIAN
+    Candidate reference only.
+    One candidate responsibility may relate to several
+    bank responsibilities and applications, and one
+    application may support several candidates.
+  end note
+}
+
+package "Physical design decision" <<control>> {
+  rectangle "Software-service and deployment decisions: pending" as PHYS <<control>>
+}
+
+DOM ..> BIAN : assessed against\n(candidate reference)
+A33 --> PHYS : may be realised by
+A34 --> PHYS : may be realised by
+
+legend bottom
+  Solid arrows = Horizon Bank traceability or directed exchange
+  Dotted arrow = unverified candidate-reference assessment
+  BIAN reference and physical design are not Horizon Bank model equivalences
+endlegend
+@enduml

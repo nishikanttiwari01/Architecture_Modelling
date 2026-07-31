@@ -101,6 +101,12 @@ A decision does not create a loan by itself. Acceptance, documentation, conditio
 | SME | Owner and business relationships, financial evidence, guarantees, cash flow and mixed automation | That every SME is a small consumer |
 | Corporate | Group structures, facilities, covenants, limits, delegated approvals, legal documents and multiple drawdowns | That one application equals one loan |
 
+![Lending lifecycle stages with four product-family variations, authorities, controls and owned exceptions](../../diagrams/exported/svg/FIG-39-01-lending-lifecycle-product-family.svg)
+
+Figure FIG-39-01. Lending lifecycle by product family. It keeps one governed credit lifecycle while showing where consumer, mortgage, SME and corporate products require different evidence, controls and fulfilment responsibilities.
+
+Read the lifecycle from application to exposure, then compare the four product rows. The figure is a responsibility view, not a universal product rulebook or a claim that every stage is implemented by one application.
+
 The common architecture provides shared party, product, decision, document, accounting and exposure concepts. Product-specific workflows and rules remain explicit rather than becoming hidden branches in one enormous application.
 
 ## Customer journey and origination process
@@ -119,6 +125,12 @@ For the retail instalment-loan example, the stages are:
 10. release funds only when fulfilment conditions are satisfied;
 11. establish schedule, servicing, accounting and monitoring state;
 12. communicate the outcome and retain evidence.
+
+![BPMN credit-origination flow from information capture through decision, offer, booking and disbursement](../../diagrams/exported/svg/FIG-39-02-credit-origination-decision-interaction-flow.svg)
+
+Figure FIG-39-02. Credit-origination decision and interaction flow. It separates information gathering, authorised decision, offer, documentation, booking and disbursement and keeps referral, expiry and failure paths visible.
+
+The collaboration should be read by authority and hand-off, not merely left to right. Product, policy, timing and jurisdictional details remain governed outside this representative process.
 
 A Business Process Model and Notation (BPMN) model should show requests for information, referral, timeout, withdrawal, conditional approval, decline, expired offer, failed documentation, failed booking and failed disbursement. A straight line from `Apply` to `Paid` conceals most control and operational risk.
 

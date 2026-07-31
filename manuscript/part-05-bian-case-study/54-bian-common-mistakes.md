@@ -103,6 +103,12 @@ Business domains and product owners decide definitions, lifecycle outcomes and p
 
 `HB-ORG-04 Risk, Compliance and Assurance`, the relevant control owners and `HB-ORG-22 Internal Audit` provide challenge or assurance according to their mandates. Independent assurance does not become the owner of the design it reviews.
 
+![Federated architecture governance model](../../diagrams/exported/svg/FIG-54-01-federated-architecture-governance-model.svg)
+
+*Figure FIG-54-01. Federated architecture governance at Horizon Bank. Business, data, service and control ownership remain distinct around a governed repository, while enterprise architecture coordinates, Legal advises and Internal Audit provides independent assurance.*
+
+The hub-and-spoke view expresses decision rights, not a universal committee structure. A steward maintains records but is not the accountable data owner; Legal advises and Internal Audit assures without owning the design. The payment example keeps `HB-BIAN-02` `Pending / Unverified` while its cross-catalogue impact is assessed.
+
 ## Make the repository a governed model
 
 The repository is more than diagrams. At Horizon Bank it joins controlled records across business, application, information, integration, accounting, control, resilience and scenario dimensions.
@@ -153,6 +159,12 @@ The delivery change must reference the governed decision. Verification compares 
 ### 6. Publish and monitor
 
 Merge the approved record change, update derived views, run validation and monitor whether later evidence contradicts an assumption. A version-control merge records a change, not an authorisation unless the governance process deliberately makes it one.
+
+![BPMN governed repository change workflow](../../diagrams/exported/svg/FIG-54-02-governed-repository-change-workflow.svg)
+
+*Figure FIG-54-02. BPMN workflow for governed architecture-repository change. Automation validates structure and publication, while accountable people review meaning and decide; a version-control merge records the accepted change but is not itself approval.*
+
+The workflow routes review by affected concern and blocks publication until implementation conforms to the authorised decision. Scheduled or event-driven evidence can reopen the record. A BIAN candidate cannot be promoted through this general workflow without its separate versioned mapping evidence.
 
 ## Define conformance without pretending all differences are equal
 

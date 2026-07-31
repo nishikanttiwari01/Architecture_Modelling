@@ -66,6 +66,12 @@ The governed Level 1 domain is `HB-DOM-050 Payments`. It is decomposed into four
 | `HB-DOM-053 Payment Liquidity and Foreign Exchange` | How are funding, cut-offs and currency conversion coordinated? |
 | `HB-DOM-054 Payment Investigations and Reporting` | How are failures, returns, enquiries and evidence resolved? |
 
+![Payments landscape separating instruction, controls, clearing, correspondent, settlement and investigation responsibilities](../../diagrams/exported/svg/FIG-41-01-payments-clearing-settlement-landscape.svg)
+
+Figure FIG-41-01. Payments, clearing and settlement landscape. It separates payment instruction, control, clearing, correspondent, foreign-exchange, settlement and investigation responsibilities and keeps external-network membership and finality as explicit gaps.
+
+Follow the directed internal relationships first, then read the logical external boundaries and evidence panels. The model does not assert network membership, corridor rules or settlement finality for Horizon Bank.
+
 These domains support `HB-PRD-07 Payment and Cash Management` and `HB-VS-04 Execute and Settle Transaction`. The Level 1 process `HB-PROC-04 Execute and Settle Payments` supplies the behavioural backbone. This is a capability and process decomposition, not a deployment design.
 
 ### Payment roles and artefacts
@@ -203,6 +209,12 @@ No new diagram source is created in this chapter pass. Any later figure must fir
 `HB-SCN-02 Execute Cross-Border Payment` begins when an authorised customer submits a supported instruction. The instruction enters `HB-APP-033`, passes authentication, entitlement, duplicate, sanctions and applicable fraud controls, and reaches `HB-APP-034`. If conversion is needed, `HB-INT-038` obtains an expiring quote from `HB-APP-039`. Clearing and correspondent routing use `HB-APP-035`, `HB-APP-038`, `HB-INT-105` and the logical external networks.
 
 Settlement evidence reaches `HB-APP-036`; customer and finance postings follow the governed final status. `HB-REC-012`, `HB-REC-014`, `HB-REC-015` and `HB-REC-016 Foreign-Exchange Trade and Settlement` test different populations. A repairable reject, return, recall, cancellation request or missing correspondent response becomes a case in `HB-APP-037`. Customer notification distinguishes accepted, pending, rejected, returned and investigation states without claiming that delivery of a notice proves settlement.
+
+![Sequence for an authorised cross-border payment with screening, optional foreign exchange, routing, settlement and reconciliation](../../diagrams/exported/svg/FIG-41-02-cross-border-payment-fx-sequence.svg)
+
+Figure FIG-41-02. Cross-border payment and foreign-exchange sequence. It traces instruction acceptance, control, optional FX, routing, correspondent exchange, settlement and reconciliation while leaving corridor and finality choices unverified.
+
+The sequence distinguishes an accepted instruction, a message acknowledgement, settlement evidence and a customer-facing status. The external participants are logical boundaries, so the figure must not be read as proof of a particular correspondent arrangement.
 
 The example is intentionally incomplete. Corridor rules, fee bearer, available currencies, cut-offs, legal finality, PvP coverage and correspondent agreements are pending. Those gaps are part of the model, not editorial omissions.
 

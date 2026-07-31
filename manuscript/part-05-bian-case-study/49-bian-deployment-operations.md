@@ -149,6 +149,12 @@ The mapping becomes useful when it connects to the architecture decisions that i
 
 The master coverage row is an index into this trace, not proof that every relationship is complete. Detailed catalogues and scenario records retain the many-to-many relationships.
 
+![Full-stack BIAN traceability model](../../diagrams/exported/svg/FIG-49-01-full-stack-bian-traceability-model.svg)
+
+*Figure FIG-49-01. Full-stack trace for Horizon Bank's payment responsibility candidate. The BIAN relationship remains Pending and Unverified while the bank-owned business, application, information, financial, control and operational records remain explicit and many-to-many.*
+
+The vertical bands are traceability dimensions, not an implementation stack. The dotted BIAN relationship records a candidate reference only. `HB-COV-009` indexes the evidence but does not prove completeness, and the unresolved exact BIAN object remains visible.
+
 ### 7. Test the mapping in scenarios
 
 A mapping that looks convincing in a catalogue may fail when behaviour is examined. Walk at least one normal path, one refusal or exception and one recovery path. Confirm who requests an action, who controls state, what information crosses the boundary and how completion is observed.
@@ -158,6 +164,12 @@ A BIAN Business Scenario helps examine Service Domain interaction. Business Proc
 ### 8. Review and maintain the evidence
 
 The mapping owner reviews source version, scope, exclusions, confidence, verification and downstream use. Recheck a mapping when BIAN changes, the bank responsibility changes, an authoritative application moves, or a material interface is redesigned. Never silently update the label while retaining old evidence.
+
+![BPMN mapping assessment workflow](../../diagrams/exported/svg/FIG-49-02-bian-mapping-assessment-workflow.svg)
+
+*Figure FIG-49-02. BPMN workflow for assessing and governing a BIAN candidate mapping. A candidate remains Pending and Unverified until versioned evidence, semantic comparison, independent review and an authorised decision support a qualified conclusion.*
+
+The external BIAN pool supplies evidence but performs no Horizon Bank decision. An unavailable source ends with the candidate still `Pending / Unverified`; a repository update or merged file cannot promote confidence or verification without the separate evidence and review path.
 
 ## Worked trace: cross-border payment
 

@@ -1,0 +1,57 @@
+@startuml
+title FIG-49-01. Full-Stack BIAN Traceability Model
+!include ../../styles/part-v-plantuml-style.puml
+left to right direction
+skinparam packageStyle rectangle
+
+package "BIAN reference, separate from Horizon Bank" <<external>> {
+  rectangle "BIAN Service Landscape 14.0\nExact BIAN object: unresolved" as BIAN <<external>>
+}
+
+package "Horizon Bank full-stack evidence" {
+  package "Horizon candidate mapping, bank-owned" <<control>> {
+    rectangle "HB-BIAN-02 Payment Responsibility Candidate\nSource Type: Author model\nConfidence: Pending\nVerification Status: Unverified\nGap: Exact BIAN 14.0 objects and many-to-many rationale pending" as Candidate <<control>>
+    rectangle "Mapping conclusion\nStrong fit | Partial overlap\nComposite requirement | No useful match\nNo conclusion selected" as Conclusion <<control>>
+    Candidate ..> Conclusion : assessment options
+  }
+  package "1 Business and commercial" <<business>> {
+    rectangle "HB-DOM-050 Payments\nHB-CAP-050 Payment Management\nHB-VS-04 Execute and Settle Transaction\nHB-PROC-04 Execute and Settle Payments\nHB-PRD-07 Payment and Cash Management\nHB-ORG-28 Payment and Card Operations" as Business <<business>>
+  }
+  package "2 Logical applications" <<application>> {
+    rectangle "HB-APP-033 Payment Initiation Service\nHB-APP-034 Payment Orchestration\nHB-APP-035 Payment Routing and Clearing\nHB-APP-036 Settlement and Nostro Management" as AppsA <<application>>
+    rectangle "HB-APP-037 Payment Investigations and Exceptions\nHB-APP-038 Correspondent Banking Management\nHB-APP-039 Foreign Exchange Pricing and Booking" as AppsB <<application>>
+  }
+  package "3 Information and interaction" <<information>> {
+    rectangle "HB-DATA-08 Payments, Clearing and Settlement\nHB-SOR-08 Payment Instruction and Processing Authority\nHB-SOR-09 Settlement and Correspondent Position Authority" as Info <<information>>
+    rectangle "HB-INT-015 Payment Entitlement Decision\nHB-APP-010 -> HB-APP-034\nHB-INT-036 Accepted Payment Command\nHB-APP-033 -> HB-APP-034\nHB-INT-037 Payment Clearing Instruction\nHB-APP-034 -> HB-APP-035\nHB-INT-105 Cross-Border Financial Message\nHB-EXT-004 Cross-Border Financial Messaging Network\nHB-EXT-005 Correspondent Banking Connectivity" as Interaction <<application>>
+  }
+  package "4 Finance and control" <<control>> {
+    rectangle "HB-ACC-14 Payment Settlement Recognised\nHB-REC-012 Payment Instruction to Processing Status\nHB-REC-014 Settlement Account and Payment Ledger\nHB-REC-015 Correspondent Cash and Nostro" as Finance <<information>>
+    rectangle "HB-CTRL-02 Transaction Screening and Referral\nHB-CTRL-14 Payment Instruction, Entitlement and Funds Validation\nHB-CTRL-15 Payment Duplicate and Idempotency Control\nHB-CTRL-16 Payment Clearing, Settlement and Nostro Break Control" as Controls <<control>>
+  }
+  package "5 Operations and scenario" <<business>> {
+    rectangle "HB-CRIT-02 Make a Time-Critical Payment\nHB-CRIT-05 Clear and Settle Payment Obligations\nHB-TECH-009 Payments Processing Classification\nHB-SCN-02 Execute Cross-Border Payment" as Scenario <<business>>
+    rectangle "HB-COV-009\nCoverage index, not proof" as Coverage <<external>>
+  }
+}
+
+Candidate ..> BIAN : candidate reference only, Pending / Unverified
+Candidate --> Business : assessed against bank evidence
+Business --> AppsA : performed by
+Business --> AppsB : performed by
+AppsA --> Info : authoritative for
+AppsA --> Interaction : exchanges through
+AppsB --> Interaction : exchanges through
+Interaction --> Finance : creates / tested by
+Finance --> Controls : controlled by
+Business --> Scenario : exercised in
+AppsA --> Scenario : exercised in
+Info --> Scenario : exercised in
+Controls --> Scenario : exercised in
+Scenario --> Coverage : indexed by
+
+note bottom of Candidate
+  Corridor-specific detail and exact BIAN objects remain governed gaps.
+  Dotted links mean candidate reference or evidence, never equivalence.
+end note
+@enduml

@@ -1,0 +1,41 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-32-02. Connected Banking Lifecycles
+top to bottom direction
+skinparam packageStyle rectangle
+skinparam linetype ortho
+
+rectangle "Party and customer lifecycle\nHB-VS-01 Establish and Manage Relationship" as L1 <<business>>
+rectangle "Product lifecycle\nHB-VS-02 Design and Manage Product" as L2 <<business>>
+rectangle "Agreement lifecycles\nHB-VS-03 Acquire and Service Deposit or Account\nHB-VS-05 Provide and Manage Credit\nHB-VS-06 Safeguard and Service Assets\nHB-VS-10 Provide and Manage Trade Finance" as L3 <<business>>
+rectangle "Transaction lifecycle\nHB-VS-04 Execute and Settle Transaction" as L4 <<business>>
+rectangle "Position and risk lifecycle\nHB-VS-07 Manage Financial Position" as L5 <<control>>
+rectangle "Case or exception lifecycle\nHB-VS-08 Resolve Exception" as L6 <<exception>>
+rectangle "Accounting lifecycle\nHB-VS-09 Record, Reconcile and Report" as L7 <<information>>
+rectangle "Reporting lifecycle\nGoverned reporting and review" as L8 <<information>>
+
+L1 --> L3 : enables governed participation in
+L2 --> L3 : sets governed terms for
+L3 --> L4 : enables governed transaction
+L4 --> L3 : changes agreement status, balance or position
+L4 --> L5 : changes position and risk
+L5 --> L4 : constrains transaction
+L4 --> L6 : rejection, alert, complaint or failure opens
+L6 --> L4 : authorised repair returns governed outcome to
+L4 --> L7 : recognised business event produces\naccounting consequences for
+L7 --> L8 : reconciled accounting and governed source data support
+L8 --> L3 : detected break triggers correction or review in source
+
+note right of L1
+  Relationship and product lifecycles continue
+  beyond completion of one transaction.
+end note
+note right of L7
+  Late adjustments retain history;
+  reporting never overwrites the source lifecycle.
+end note
+legend bottom
+  Value streams are traceability anchors, not lifecycle states.
+  Deposit, credit, asset-service and trade-finance agreements remain distinct.
+endlegend
+@enduml

@@ -1,0 +1,52 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-46-01. Finance and Accounting Event Architecture
+skinparam defaultFontSize 22
+skinparam titleFontSize 30
+skinparam ArrowFontSize 20
+skinparam linetype ortho
+top to bottom direction
+
+package "Panel A. Eight-stage accounting backbone" {
+ rectangle "1 Business occurrence" as s1 <<business>>
+ rectangle "2 Governed accounting event" as s2 <<information>>
+ rectangle "3 HB-APP-058\nProduct Subledger Platform" as s3 <<application>>
+ rectangle "4 HB-APP-059\nGeneral Ledger\nHB-SOR-04" as s4 <<information>>
+ rectangle "A1 CONTINUES" as a1 <<external>>
+ s1 --> s2 : records occurrence
+ s2 --> s3 : maps under effective rule
+ s3 --> s4 : HB-INT-082 Subledger Journal Batch\nposts balanced journal batch
+ s4 --> a1 : local continuation marker
+
+ rectangle "A1 CONTINUED FROM" as a2 <<external>>
+ rectangle "5 HB-APP-060\nEnterprise Reconciliation" as s5 <<information>>
+ rectangle "6 HB-APP-082\nRegulatory Data Platform" as s6 <<information>>
+ rectangle "7 HB-APP-062\nRegulatory Reporting\nHB-SOR-24" as s7 <<application>>
+ rectangle "8 HB-APP-063\nManagement Reporting and Performance" as s8 <<application>>
+ rectangle "External reporting gateway" as gateway <<external>>
+ a2 --> s5 : HB-INT-083 General Ledger Reconciliation Feed\ncompares defined populations
+ s5 --> s6 : curates attested dataset
+ s6 --> s7 : HB-INT-087 Regulatory Dataset Batch
+ s6 --> s8 : HB-INT-089 Management Reporting Dataset
+ s7 --> gateway : HB-INT-088 Regulatory Return Submission
+}
+
+package "Panel B. Representative event inputs" {
+ rectangle "HB-APP-027 Loan and Facility Servicing" as loan <<application>>
+ rectangle "HB-APP-054 Trading and Position Management" as treasury <<application>>
+ loan --> s2 : HB-INT-040 Loan Accounting Message
+ treasury --> s2 : HB-INT-081 Treasury Accounting Event
+}
+
+package "Panel C. Governance, evidence and exceptions" {
+ rectangle "Controls\nHB-CTRL-28 completeness and mapping\nHB-CTRL-29 journal approval\nHB-CTRL-30 close attestation\nHB-CTRL-32 reporting lineage" as controls <<control>>
+ rectangle "Reconciliations\nHB-REC-030 subledger to ledger\nHB-REC-031 consolidation and intercompany\nHB-REC-033 report to source\nHB-REC-034 management report to source\nHB-REC-036 suspense and unapplied cash" as recs <<information>>
+ rectangle "Owned exceptions\nmissing or duplicate event • mapping or posting failure • close break • reporting rejection • versioned correction and resubmission" as exceptions <<exception>>
+ controls .. s2 : governs mapping, close and reporting
+ recs .. s5 : evidence only; no source write
+ exceptions .. s5 : routes to accountable owner
+}
+note bottom
+The paired A1 markers represent the publication gutter; no connector crosses it. Product applications provide governed events, never uncontrolled debit or credit lines to the General Ledger.
+end note
+@enduml

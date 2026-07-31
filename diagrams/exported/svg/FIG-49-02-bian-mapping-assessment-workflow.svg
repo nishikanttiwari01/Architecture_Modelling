@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1540" viewBox="0 0 1280 1540" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-49-02. Mapping assessment workflow</title>
+  <desc id="desc">FIG-49-02. Mapping assessment workflow</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="640" y="26" text-anchor="middle" class="title">FIG-49-02. Mapping assessment workflow</text>
+<rect x="40" y="70" width="980" height="1430" rx="4" class="pool"/>
+<rect x="1040" y="220" width="200" height="180" rx="4" class="pool"/>
+<rect x="70" y="70" width="950" height="340" class="lane"/>
+<text x="92" y="233" text-anchor="start" class="poolText">Proposer</text>
+<rect x="70" y="410" width="950" height="480" class="lane"/>
+<text x="92" y="634" text-anchor="start" class="poolText">BIAN mapping</text>
+<text x="92" y="652" text-anchor="start" class="poolText">steward</text>
+<rect x="70" y="890" width="950" height="260" class="lane"/>
+<text x="92" y="996" text-anchor="start" class="poolText">Business and</text>
+<text x="92" y="1013" text-anchor="start" class="poolText">architecture</text>
+<text x="92" y="1030" text-anchor="start" class="poolText">reviewers</text>
+<rect x="70" y="1150" width="950" height="350" class="lane"/>
+<text x="92" y="1301" text-anchor="start" class="poolText">Authorised</text>
+<text x="92" y="1318" text-anchor="start" class="poolText">decision</text>
+<text x="92" y="1335" text-anchor="start" class="poolText">owner</text>
+<circle cx="133" cy="148" r="18" class="event"/>
+<rect x="190" y="105" width="180" height="80" rx="10" class="userTask"/>
+<text x="280" y="150" text-anchor="middle" class="label">Define decision and scope</text>
+<rect x="420" y="105" width="210" height="80" rx="10" class="userTask"/>
+<text x="525" y="142" text-anchor="middle" class="label">Establish governed Horizon</text>
+<text x="525" y="158" text-anchor="middle" class="label">Bank responsibility</text>
+<rect x="150" y="455" width="190" height="80" rx="10" class="userTask"/>
+<text x="245" y="492" text-anchor="middle" class="label">Inspect exact BIAN 14.0</text>
+<text x="245" y="508" text-anchor="middle" class="label">artefact</text>
+<polygon points="415,470 440,495 415,520 390,495" class="gateway"/>
+<text x="415" y="500" text-anchor="middle" class="gatewayMarker">X</text>
+<circle cx="518" cy="583" r="18" class="end"/>
+<rect x="490" y="445" width="230" height="90" rx="10" class="userTask"/>
+<text x="605" y="479" text-anchor="middle" class="label">Compare purpose, lifecycle,</text>
+<text x="605" y="495" text-anchor="middle" class="label">authority, information and</text>
+<text x="605" y="511" text-anchor="middle" class="label">exclusions</text>
+<rect x="760" y="445" width="220" height="90" rx="10" class="userTask"/>
+<text x="870" y="487" text-anchor="middle" class="label">Record source, confidence and</text>
+<text x="870" y="503" text-anchor="middle" class="label">verification separately</text>
+<rect x="150" y="650" width="260" height="100" rx="10" class="task"/>
+<text x="280" y="681" text-anchor="middle" class="label">Classify assessment conclusion:</text>
+<text x="280" y="697" text-anchor="middle" class="label">Strong semantic fit / Partial overlap</text>
+<text x="280" y="713" text-anchor="middle" class="label">/ Composite requirement / No useful</text>
+<text x="280" y="729" text-anchor="middle" class="label">match</text>
+<polygon points="495,675 520,700 495,725 470,700" class="gateway"/>
+<text x="495" y="705" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="190" y="955" width="260" height="90" rx="10" class="userTask"/>
+<text x="320" y="997" text-anchor="middle" class="label">Challenge semantic fit and many-to-</text>
+<text x="320" y="1013" text-anchor="middle" class="label">many rationale</text>
+<polygon points="545,975 570,1000 545,1025 520,1000" class="gateway"/>
+<text x="545" y="1005" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="650" y="945" width="210" height="90" rx="10" class="userTask"/>
+<text x="755" y="995" text-anchor="middle" class="label">Resolve review findings</text>
+<circle cx="773" cy="1035" r="18" class="event"/>
+<circle cx="773" cy="1035" r="13" class="innerEvent"/>
+<circle cx="773" cy="1035" r="11" class="timerIcon"/>
+<path d="M773 1035 L773 1026 M773 1035 L781 1039" class="timerHand"/>
+<rect x="170" y="1210" width="220" height="80" rx="10" class="userTask"/>
+<text x="280" y="1255" text-anchor="middle" class="label">Make governance decision</text>
+<polygon points="485,1225 510,1250 485,1275 460,1250" class="gateway"/>
+<text x="485" y="1255" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="580" y="1185" width="220" height="80" rx="10" class="userTask"/>
+<text x="690" y="1222" text-anchor="middle" class="label">Publish evidence and review</text>
+<text x="690" y="1238" text-anchor="middle" class="label">trigger</text>
+<circle cx="888" cy="1223" r="18" class="end"/>
+<circle cx="638" cy="1358" r="18" class="end"/>
+<circle cx="838" cy="1358" r="18" class="end"/>
+<rect x="50" y="46" width="268" height="22" rx="3" class="poolBadge"/>
+<text x="60" y="54" text-anchor="start" class="poolText">Horizon Bank mapping</text>
+<text x="60" y="70" text-anchor="start" class="poolText">governance</text>
+<text x="1062" y="294" text-anchor="start" class="poolText">Official BIAN 14.0</text>
+<text x="1062" y="312" text-anchor="start" class="poolText">artefact source</text>
+<path d="M1040 310 L340 495" class="message"/>
+<path d="M151 148 L190 145" class="flow"/>
+<path d="M370 145 L420 145" class="flow"/>
+<path d="M525 185 L245 455" class="flow"/>
+<path d="M340 495 L390 495" class="flow"/>
+<path d="M440 495 L490 490" class="flow"/>
+<text x="466" y="482" text-anchor="middle" class="small">[Yes]</text>
+<path d="M415 520 L518 565" class="flow"/>
+<text x="470" y="536" text-anchor="middle" class="small">[No: record</text>
+<text x="470" y="552" text-anchor="middle" class="small">explicit</text>
+<text x="470" y="568" text-anchor="middle" class="small">evidence gap]</text>
+<path d="M720 490 L760 490" class="flow"/>
+<path d="M870 535 L280 650" class="flow"/>
+<path d="M410 700 L470 700" class="flow"/>
+<path d="M495 725 L320 955" class="flow"/>
+<text x="405" y="832" text-anchor="middle" class="small">[Yes]</text>
+<path d="M450 1000 L520 1000" class="flow"/>
+<path d="M570 1000 L650 990" class="flow"/>
+<text x="605" y="982" text-anchor="middle" class="small">[No]</text>
+<path d="M545 1025 L280 1210" class="flow"/>
+<text x="408" y="1102" text-anchor="middle" class="small">[Yes]</text>
+<path d="M390 1250 L460 1250" class="flow"/>
+<path d="M510 1250 L580 1225" class="flow"/>
+<text x="562" y="1214" text-anchor="middle" class="small">[Accept</text>
+<text x="562" y="1230" text-anchor="middle" class="small">qualified]</text>
+<path d="M800 1225 L870 1223" class="flow"/>
+<path d="M485 1275 L638 1340" class="flow"/>
+<text x="560" y="1312" text-anchor="middle" class="small">[Reject]</text>
+<path d="M510 1250 L838 1340" class="flow"/>
+<text x="698" y="1302" text-anchor="middle" class="small">[Revision]</text>
+<path d="M773 1053 L838 1340" class="flow"/>
+<text x="830" y="1174" text-anchor="middle" class="small">[Review date</text>
+<text x="830" y="1190" text-anchor="middle" class="small">reached]</text>
+</svg>

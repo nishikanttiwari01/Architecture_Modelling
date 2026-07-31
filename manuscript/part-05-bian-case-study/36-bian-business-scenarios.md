@@ -35,7 +35,7 @@ By the end of this chapter, you should be able to:
 
 This chapter uses `technology-resilience.md`, `critical-operations.md`, `applications.md`, `interfaces.md`, `external-networks.md`, `controls.md`, `reconciliations.md` and `scenario-catalogue.md`.
 
-`FIG-36-01 Horizon Bank critical-operation dependency map` is registered and specified. Diagram source remains deferred because the specification has not been approved by the author.
+`FIG-36-01 Horizon Bank critical-operation dependency map` now implements its author-approved specification as editable source and an SVG export.
 
 ## Worked examples
 
@@ -166,6 +166,14 @@ API security includes client and service identity, access authorisation, input v
 
 External interfaces also depend on membership, certificates, keys, counterparties, message profiles and fallback. The `HB-EXT-*` records keep these gaps visible rather than relying on network names as security evidence.
 
+Figure FIG-36-02 answers how preventive, detective, responsive and recovery control lenses surround representative bank operations. Identity decisions, domain controls, operating platforms and external trust boundaries remain separately labelled.
+
+![Security control architecture](../../diagrams/exported/svg/FIG-36-02-security-control-architecture.svg)
+
+*Figure FIG-36-02. Security control architecture. It surrounds representative bank operations with preventive, detective, responsive and recovery control lenses while keeping identity decisions, domain controls, security platforms, operating evidence and supplier boundaries distinct.*
+
+The lenses are explanatory rather than stored catalogue types, and repeated appearances refer to the same governed control. The figure is neither a complete control catalogue nor evidence that a control operates effectively.
+
 ## Secure delivery and change
 
 Secure delivery connects source control, peer review, dependency and code checks, build provenance, artefact integrity, environment separation, deployment approval and production evidence. Automation can strengthen evidence, but it does not remove accountability.
@@ -245,6 +253,14 @@ The direct classification is `HB-TECH-009 Payments Processing Classification`. S
 
 The operation also depends on qualified staff, service inventories, runbooks, certificates and keys, customer communication, external-network availability and manual exception capacity. This is why recovery cannot be demonstrated by showing two runtime instances.
 
+Figure FIG-36-01 answers what must continue, degrade safely or recover for one representative time-critical payment. The multi-panel layout separates the principal application flow from people, authority, control, technology and external dependencies, then summarises five owned degraded modes.
+
+![Critical-payment dependency map](../../diagrams/exported/svg/FIG-36-01-critical-payment-dependency-map.svg)
+
+*Figure FIG-36-01. Critical-payment dependency map. This two-page multi-panel view follows one representative corporate high-value-payment path, groups its principal people, information, control, technology and external dependencies, and summarises five governed degraded modes; Chapter 36 and the catalogues retain the omitted detail.*
+
+The high-value route is illustrative and not applicable to every payment. The figure omits physical topology, alternative routes and quantitative recovery values, and the technology classifications are consequence and recovery concerns rather than runtime nodes.
+
 ## Worked recovery: payment service after cyber disruption
 
 `HB-SCN-19 Recover Payment Service after Cyber Disruption` joins `HB-CRIT-18 Contain and Recover from a Material Cyber Incident`, `HB-CRIT-19 Coordinate Enterprise Service Recovery` and the payment operation.
@@ -261,6 +277,14 @@ An illustrative response sequence is:
 8. The bank validates normal service, controls failback and retains incident and recovery evidence.
 
 A degraded mode is a business decision. Queuing a payment may be safe before a cut-off and unacceptable after it. Operating without screening or duplicate protection is not a valid degraded mode merely because transaction throughput resumes.
+
+Figure FIG-36-03 answers how the bank contains, recovers, reconciles and communicates after a material cyber disruption. Normal service is withheld until business, security, technology, reconciliation and communication evidence agrees.
+
+![Cyber-disruption recovery sequence](../../diagrams/exported/svg/FIG-36-03-cyber-disruption-recovery-sequence.svg)
+
+*Figure FIG-36-03. Cyber-disruption recovery sequence. It follows governed detection, containment, business restriction, dependency-aware recovery, replay, reconciliation, communication and failback, and it prevents technical restoration from being mistaken for recovered payment service.*
+
+The sequence makes no claim about threat technique, clean-room topology, recovery time, recovery point or impact tolerance. Pending hand-offs remain labelled gaps, and failed validation, reconciliation or failback prevents closure.
 
 ## Batch, close and business-day operation
 
@@ -385,5 +409,5 @@ Model `HB-CRIT-11 Issue and Honour Trade-Finance Instruments` during loss of `HB
 
 ## Drafting notes
 
-- `FIG-36-01` remains `Planned`; no diagram source has been created.
+- `FIG-36-01` has editable source and an SVG export; final diagram approval remains with the author.
 - Physical deployment, quantitative impact tolerances, RTOs, RPOs and verified supplier arrangements remain governed gaps.

@@ -1,0 +1,44 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-45-02. Trade-to-Position-to-Ledger Sequence
+skinparam defaultFontSize 22
+skinparam titleFontSize 30
+skinparam ArrowFontSize 20
+skinparam linetype ortho
+top to bottom direction
+
+package "1. Decide, execute and control" {
+ rectangle "Authorised treasury dealer" as dealer <<business>>
+ rectangle "Logical external market\nexecution interface gap" as market <<external>>
+ rectangle "HB-APP-054\nTrading and Position Management" as trade <<application>>
+ rectangle "Independent confirmer" as confirm <<control>>
+ rectangle "HB-APP-055\nMarket and Counterparty Risk" as risk <<control>>
+ dealer --> market : execute only after authorised decision
+ market --> trade : retain external execution evidence
+ trade --> confirm : independent confirmation population
+ trade --> risk : HB-INT-078 Market Risk Position Feed
+}
+
+package "2. Position, liquidity and settlement" {
+ rectangle "HB-APP-054\nTrading and Position Management" as trade2 <<application>>
+ rectangle "HB-APP-056\nFunding and Liquidity Management" as liq <<application>>
+ rectangle "HB-APP-036\nSettlement and Nostro" as settle <<application>>
+ trade2 --> liq : HB-INT-079 Treasury Liquidity Position Event
+ settle --> liq : HB-INT-066 Intraday Settlement Position Event
+}
+
+package "3. Account and reconcile" {
+ rectangle "HB-APP-054\nTrading and Position Management" as trade3 <<application>>
+ rectangle "HB-APP-058\nProduct Subledger" as subledger <<information>>
+ rectangle "HB-APP-059\nGeneral Ledger" as ledger <<information>>
+ rectangle "HB-APP-060\nEnterprise Reconciliation" as rec <<information>>
+ trade3 --> subledger : HB-INT-081 Treasury Accounting Event
+ subledger --> ledger : HB-INT-082 Subledger Journal Batch
+ ledger --> rec : HB-INT-083 General Ledger Reconciliation Feed
+}
+trade .. trade2 : governed position continues
+trade2 .. trade3 : settlement outcome continues
+note bottom
+HB-INT-068 is intentionally absent: it carries customer FX booking from HB-APP-039 to HB-APP-054, not treasury market execution. Limit and collateral execution interfaces remain catalogue gaps.
+end note
+@enduml

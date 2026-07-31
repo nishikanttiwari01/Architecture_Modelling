@@ -62,6 +62,12 @@ The Horizon catalogue separates wealth and investment management from securities
 | `HB-DOM-080 Wealth and Investments` | Advice, portfolio, orders and client reporting |
 | `HB-DOM-090 Securities, Custody and Asset Servicing` | Settlement, custody accounts, positions and asset events |
 
+![Wealth, securities and custody landscape from client mandate through order, settlement, custody and corporate actions](../../diagrams/exported/svg/FIG-44-01-wealth-securities-custody-landscape.svg)
+
+Figure FIG-44-01. Wealth, securities and custody landscape. It separates mandate, portfolio, order, execution, settlement, custody and entitlement authorities and shows the external market and custody boundaries that connect them.
+
+The four lifecycle bands should be read as linked responsibilities, not as one application stack. External venue, depository and market-data nodes are logical and do not assert membership or direct connectivity.
+
 Both support `HB-PRD-10 Investment, Advisory and Custody` and `HB-VS-06 Safeguard and Service Assets`, but their ownership and evidence differ. `HB-DOM-080` focuses on the client's mandate and investment outcome. `HB-DOM-090` focuses on settling, safeguarding and servicing the assets.
 
 This separation does not require two legal entities or vendors. It provides clear accountability when an investment order is executed but not settled, a portfolio view differs from a custody holding, or a corporate-action entitlement is disputed.
@@ -197,6 +203,12 @@ The example deliberately leaves the applicable advice regime, venue, execution p
 `HB-SCN-14 Safekeep Securities and Process a Corporate Action` begins with an external notice for a held security. `HB-APP-053` validates the notice, while `HB-APP-052` supplies the eligible position. The asset-servicing application records any client election and sends it through `HB-INT-077`.
 
 When proceeds or securities arrive, `HB-CTRL-24` validates the outcome, `HB-ACC-23` records the entitlement and `HB-REC-026` compares the notice, position, election, receipt and allocation. A missing response remains an exception with an owner rather than becoming a silent default.
+
+![Sequence from investment advice and approved order through execution, settlement, custody and a later corporate action](../../diagrams/exported/svg/FIG-44-02-investment-order-asset-servicing-sequence.svg)
+
+Figure FIG-44-02. Investment order to asset-servicing sequence. It connects suitability and order approval to execution, settlement, custody and a later corporate action while preserving each authoritative state.
+
+The later corporate action uses the governed custody holding to determine entitlement; it does not treat the portfolio view as custody authority. Venue, custody, tax-lot and default-election arrangements remain subject to verified external rules.
 
 ## Current-to-target considerations
 

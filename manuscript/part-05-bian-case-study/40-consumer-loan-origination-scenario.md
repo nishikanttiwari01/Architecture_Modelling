@@ -92,6 +92,12 @@ These concepts are related, but not interchangeable:
 | Default | A separately governed credit-risk or contractual classification |
 | Write-off | An authorised accounting action; it does not necessarily end recovery rights |
 
+![Credit-risk lifecycle connecting limits, collateral, exposure, collections, recovery and accounting evidence](../../diagrams/exported/svg/FIG-40-01-credit-risk-lifecycle.svg)
+
+Figure FIG-40-01. Credit-risk lifecycle. It connects limits, collateral, exposure, monitoring, customer treatment, recovery and accounting while preserving their separate authorities and evidence.
+
+The central exposure position is derived for a stated purpose and effective time. The figure deliberately keeps accounting consequences, customer treatment and recovery ownership separate, and it does not prescribe a default or impairment threshold.
+
 One amount called `credit balance` cannot answer all these questions. The data model needs measure type, currency, effective time, legal entity, party or group scope, netting assumptions, source and status.
 
 ## Limits and utilisation
@@ -165,6 +171,12 @@ Potential delinquency
 -> Promise or treatment arrangement
 -> Cured, Restructuring review or Recovery referral
 ```
+
+![State model for delinquency, collections, restructuring, recovery and parallel accounting consequences](../../diagrams/exported/svg/FIG-40-02-delinquency-recovery-state-model.svg)
+
+Figure FIG-40-02. Delinquency to recovery state model. It separates servicing, collections and recovery states from related accounting consequences and shows cure, restructure, write-off and later recovery paths without prescribing jurisdictional thresholds.
+
+Business, control and recovery states are shown in separate bands. The accounting states are consequences that may occur in parallel, not lifecycle shortcuts or proof that operational recovery has ended.
 
 The exact states, contact rules and customer protections depend on product and jurisdiction. `HB-CTRL-13 Collections Conduct and Treatment Review` requires authorised and traceable treatment, including customer circumstances, contact history, promises and approvals.
 

@@ -1,0 +1,46 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-44-02. Investment Order to Asset-Servicing Sequence
+skinparam defaultFontSize 22
+skinparam titleFontSize 30
+skinparam ArrowFontSize 20
+skinparam linetype ortho
+top to bottom direction
+rectangle "HB-SCN-13 Execute an Investment Order" as scn13 <<business>>
+
+package "1. Advice, approval and execution" {
+ rectangle "HB-APP-049\nPortfolio and Advisory" as portfolio <<application>>
+ rectangle "HB-APP-050\nInvestment Order Management" as orders <<application>>
+ rectangle "HB-EXT-008\nTrading Venue Connectivity" as venue <<external>>
+ rectangle "HB-APP-051\nSecurities Processing" as processing <<application>>
+ portfolio --> orders : HB-INT-049 Approv&#101;d Investment Order
+ orders --> venue : HB-INT-075 Investment Venue Order Exchange
+ venue --> processing : governed external execution response
+ orders --> processing : HB-INT-050 Executed Investment Allocation
+}
+
+package "2. Settlement and custody" {
+ rectangle "HB-APP-051\nSecurities Processing" as processing2 <<application>>
+ rectangle "HB-EXT-009\nDepository and Custody Connectivity" as depository <<external>>
+ rectangle "HB-APP-052\nCustody and Safekeeping" as custody <<application>>
+ processing2 --> depository : HB-INT-076 Securities Settlement Exchange
+ depository --> custody : governed settlement status and evidence
+}
+
+rectangle "HB-SCN-14 Process a Corporate Action" as scn14 <<business>>
+package "3. Later corporate action" {
+ rectangle "HB-APP-053\nCorporate Actions and Asset Servicing" as actions <<application>>
+ rectangle "HB-EXT-009\nDepository and Custody Connectivity" as depository2 <<external>>
+ rectangle "HB-APP-052\nCustody and Safekeeping" as custody2 <<application>>
+ rectangle "Entitlement and finance endpoint" as entitlement <<information>>
+ actions --> depository2 : HB-INT-077 Corporate Action Exchange
+ depository2 --> custody2 : announcement, election and confirmation
+ custody2 --> entitlement : reconciled holding establishes entitlement
+}
+scn13 .. portfolio : starts order trace
+processing .. processing2 : accepted allocation continues
+scn14 .. actions : starts after visible time break
+note bottom
+Portfolio View is derived and is not custody authority. Venue membership, tax-lot rules and market deadlines remain unverified.
+end note
+@enduml

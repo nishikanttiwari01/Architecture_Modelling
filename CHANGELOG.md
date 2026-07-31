@@ -2,6 +2,19 @@
 
 All notable repository and manuscript changes are recorded here. This is a project history, not a replacement for Git commits.
 
+## 2026-08-01
+
+### Produced, repaired and reviewed the Part V full-bank diagram atlas
+
+- Completed the 57-figure atlas for Chapters 31 to 56: every figure has a specification, an editable PlantUML, BPMN or Draw.io source, an SVG export, a register record and a chapter placement with caption.
+- Added `scripts/audit-diagram-exports.py`, which measures the published SVG exports for clipping, label overflow, connector labels covering other text, overlapping elements, text size, connector crossings, text contrast and placed point size, so diagram review rests on reproducible evidence rather than impression.
+- Repaired the Draw.io renderer, which placed every connector label at its connector midpoint with no collision avoidance and sized the canvas from element geometry alone. Labels are now wrapped, placed clear of elements and of each other, and included in the canvas; an element too short for its wrapped text now grows to fit.
+- Fixed `scripts/render-bpmn-diagrams.py`, which defaulted to `FIG-06-*.bpmn` and therefore skipped every Part V BPMN figure when run without arguments, and which published each figure's filename as its on-page title instead of the approved title from `DIAGRAM_REGISTER.md`.
+- Repaired the figures themselves: opened connector-label lanes in eight landscape figures, laid out an overlapping BPMN region in `FIG-38-01`, raised sub-12 pt connector labels to the palette floor in four figures, corrected the title of `FIG-33-02` and added the missing title to `FIG-56-01`.
+- Verified all 57 exports: none clips, one (`FIG-36-02`) has an open connector-label finding, the lowest text contrast anywhere is 10.2:1 against a 4.5:1 requirement, and every `HB-` identifier drawn in any figure exists in the Horizon Bank catalogues.
+- Recorded an atlas-level finding: scaled into the declared two-page live area, the smallest text lands between 1.6 pt and 11.1 pt, so no figure reaches the palette's 12 pt minimum. Reducing scope or splitting views is an author decision and has been recorded, not taken.
+- Moved 56 figures to `Review` and `FIG-36-02` to `Drafting` in `DIAGRAM_REGISTER.md`. No figure is `Approved`.
+
 ## 2026-07-20
 
 ### Completed the Part V full-bank draft and final integration reviews

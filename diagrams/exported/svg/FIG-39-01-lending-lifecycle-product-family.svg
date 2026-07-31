@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1092" height="1225" viewBox="0 0 1092 1225" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-39-01-lending-lifecycle-product-family</title>
+  <desc id="dsc">FIG-39-01-lending-lifecycle-product-family</desc>
+  <rect x="0" y="0" width="1092" height="1225" fill="#FFFFFF"/>
+  <text x="576.0" y="58.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#111827">FIG-39-01. Lending lifecycle by product family</text>
+  <rect x="90.0" y="183.0" width="972.0" height="105.6" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="3"/>
+  <text x="576.0" y="213.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#111827">COMMON CREDIT BACKBONE</text>
+  <text x="576.0" y="244.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#111827">Application → governed decision → offer → agreement and facility → fulfilment →</text>
+  <text x="576.0" y="275.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#111827">servicing and schedule → exposure</text>
+  <rect x="80.0" y="401.0" width="430.0" height="97.8" rx="8" ry="8" fill="#F7F9FB" stroke="#1F4E79" stroke-width="2"/>
+  <text x="86.0" y="429.0" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">CONSUMER UNSECURED</text>
+  <text x="86.0" y="457.6" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-023 • affordability, fraud and</text>
+  <text x="86.0" y="486.2" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">high-volume fulfilment</text>
+  <rect x="80.0" y="609.0" width="430.0" height="97.8" rx="8" ry="8" fill="#F7F9FB" stroke="#1F4E79" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="86.0" y="637.0" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">MORTGAGE</text>
+  <text x="86.0" y="665.6" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-024 • property, valuation, legal</text>
+  <text x="86.0" y="694.2" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">completion and collateral</text>
+  <rect x="642.0" y="401.0" width="430.0" height="97.8" rx="8" ry="8" fill="#F7F9FB" stroke="#007C83" stroke-width="2"/>
+  <text x="648.0" y="429.0" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">SME</text>
+  <text x="648.0" y="457.6" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-025 • business evidence,</text>
+  <text x="648.0" y="486.2" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">guarantees and mixed automation</text>
+  <rect x="642.0" y="609.0" width="430.0" height="97.8" rx="8" ry="8" fill="#F7F9FB" stroke="#007C83" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="648.0" y="637.0" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">CORPORATE</text>
+  <text x="648.0" y="665.6" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-025 • group facilities, limits,</text>
+  <text x="648.0" y="694.2" text-anchor="start" font-family="Arial, sans-serif" font-size="22" fill="#111827">covenants and drawdowns</text>
+  <rect x="80.0" y="837.0" width="620.0" height="130.0" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="2"/>
+  <text x="390.0" y="866.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">QUALIFIED AUTHORITY</text>
+  <text x="390.0" y="895.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Decision: HB-APP-026 • servicing: HB-APP-027 • limits:</text>
+  <text x="390.0" y="924.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-029 • collateral: HB-APP-028 • derived exposure:</text>
+  <text x="390.0" y="952.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-APP-030 / HB-SOR-03</text>
+  <rect x="730.0" y="817.0" width="342.0" height="212.2" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="3"/>
+  <text x="901.0" y="845.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">OWNED EXCEPTION PATHS</text>
+  <text x="901.0" y="873.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Incomplete evidence or expired</text>
+  <text x="901.0" y="902.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">offer → origination owner</text>
+  <text x="901.0" y="930.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Referral or decline → credit</text>
+  <text x="901.0" y="959.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">authority</text>
+  <text x="901.0" y="988.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">Failed documentation, booking or</text>
+  <text x="901.0" y="1016.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">disbursement → fulfilment owner</text>
+  <rect x="80.0" y="1105.0" width="992.0" height="100.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="576.0" y="1148.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">HB-CTRL-10 Credit Decision and Delegated Authority • HB-CTRL-11 Collateral Eligibility, Valuation</text>
+  <text x="576.0" y="1177.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#111827">and Lien Control • HB-CTRL-12 Limit, Covenant and Exposure Monitoring</text>
+  <path d="M359.2 401.0 L506.7 288.6" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="506.7,288.6 502.2,297.5 496.9,290.6" fill="#333333"/>
+  <rect x="370.9" y="328.5" width="124.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="432.9" y="352.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">shared path</text>
+  <path d="M327.6 609.0 L540.9 288.6" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="540.9,288.6 539.5,298.5 532.2,293.7" fill="#333333"/>
+  <rect x="295.5" y="509.4" width="175.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="383.0" y="533.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">secured variation</text>
+  <path d="M792.8 401.0 L645.3 288.6" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="645.3,288.6 655.1,290.6 649.8,297.5" fill="#333333"/>
+  <rect x="624.6" y="328.5" width="189.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="719.1" y="352.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">business evidence</text>
+  <path d="M824.4 609.0 L611.1 288.6" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <polygon points="611.1,288.6 619.8,293.7 612.5,298.5" fill="#333333"/>
+  <rect x="689.5" y="509.4" width="159.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="769.0" y="533.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">facility variation</text>
+  <path d="M408.1 837.0 L561.3 288.6" fill="none" stroke="#6B4C9A" stroke-width="1.5"/>
+  <polygon points="561.3,288.6 563.0,298.4 554.7,296.1" fill="#6B4C9A"/>
+  <rect x="439.7" y="546.5" width="90.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="484.7" y="570.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">qualifies</text>
+  <path d="M601.0 288.6 L850.8 817.0" fill="none" stroke="#B3261E" stroke-width="1.5"/>
+  <polygon points="850.8,817.0 843.1,810.7 850.9,807.0" fill="#B3261E"/>
+  <rect x="631.9" y="549.0" width="135.0" height="32.6" rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>
+  <text x="699.4" y="573.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#1D2939">routes failure</text>
+</svg>

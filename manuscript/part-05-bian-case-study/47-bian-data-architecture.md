@@ -122,6 +122,12 @@ The second line provides independent framework, oversight and challenge. `HB-ORG
 
 The organisation trace exposes who owns the record and who may challenge it. A shared committee or application does not remove these distinctions.
 
+![Enterprise risk and three-lines model separating business ownership, oversight, assurance, governance and legal advice](../../diagrams/exported/svg/FIG-47-01-enterprise-risk-three-lines-control-model.svg)
+
+Figure FIG-47-01. Enterprise risk and three-lines control model for Horizon Bank. It distinguishes first-line business ownership, independent risk and compliance oversight, governing-body oversight, Legal advice and independent internal-audit assurance; it is not a universal organisation chart.
+
+The arrows show direction, challenge, assurance and advice rather than operational data ownership. Organisation names and reporting relationships are specific to the Horizon Bank case study.
+
 ### Control objective, activity and evidence
 
 A **control objective** states the result the bank needs, such as preventing a prohibited payment from being released. A **control activity** is the action used to achieve it, such as pre-release screening, referral and authorised disposition. **Control evidence** shows which population, rule version, decision and exception handling actually occurred.
@@ -228,6 +234,12 @@ The current accounting-event catalogue does not yet define specific legal-settle
 8. `HB-SOR-20` remains the authority for the case and evidence references, while source applications remain authoritative for original parties and transactions.
 
 `HB-CRIT-16 Perform Mandatory Screening and Financial-Crime Intervention` and `HB-TECH-022 Financial Crime, Fraud and Compliance Classification` identify the operational and technology dependency. A degraded service decision must be approved in advance. `Keep processing and check later` is not an acceptable undocumented fallback.
+
+![BPMN collaboration from screening or monitoring alert through investigation, authorised action and governed closure](../../diagrams/exported/svg/FIG-47-02-financial-crime-alert-case-resolution.svg)
+
+Figure FIG-47-02. BPMN collaboration from financial-crime alert to governed case resolution. Screening and monitoring alerts retain their source meaning, investigation preserves evidence and authority, and any external disclosure remains jurisdiction-specific rather than an invented catalogue interface.
+
+The disclosure participant is intentionally abstract because authority, content and timing depend on jurisdiction. The process also keeps fraud action, financial-crime disposition and source-transaction authority separate.
 
 ## Security, privacy and resilience
 

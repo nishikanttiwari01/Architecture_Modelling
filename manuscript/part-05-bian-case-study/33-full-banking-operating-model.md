@@ -68,6 +68,14 @@ A capability is not a department. A process is not a value stream. A product is 
 
 The Open Group's public business-architecture guidance treats capabilities and value streams as related business-architecture elements and supports mapping them to other viewpoints. Horizon Bank follows that principle, while its exact taxonomy remains an author model. [OPEN-GROUP-BIZARCH-GUIDES-2022]
 
+Figure FIG-33-01 answers how the main business-architecture model types connect without becoming one hierarchy. Two teaching threads sit above complete navigation portfolios so a reader can trace an outcome while still seeing whole-bank coverage.
+
+![Horizon Bank enterprise business architecture](../../diagrams/exported/svg/FIG-33-01-horizon-bank-enterprise-business-architecture.svg)
+
+*Figure FIG-33-01. Horizon Bank enterprise business architecture. It keeps outcomes, value streams, Level 1 capabilities, process families and accountable organisation records distinct, then connects them through two governed teaching threads.*
+
+The portfolio panels do not assert an undocumented many-to-many cross-map. Detailed sequence, application, data and BIAN mapping questions remain in later views, and the organisation verbs preserve different accountability, performance and oversight meanings.
+
 ## Stakeholder outcomes provide direction
 
 The business architecture begins with outcomes rather than catalogue completeness. Horizon Bank considers at least six stakeholder perspectives:
@@ -130,6 +138,14 @@ The business-domain catalogue has Level 1 domains for whole-bank navigation and 
 | `HB-DOM-170` | Technology, Cyber Security and Resilience | Engineering, platforms, infrastructure, integration, cyber security and operations |
 | `HB-DOM-180` | People, Suppliers and Facilities | Workforce, sourcing, suppliers, facilities and physical services |
 | `HB-DOM-190` | Legal, Audit and Corporate Secretariat | Legal advice, contracts, disputes, corporate records and internal audit |
+
+Figure FIG-33-02 answers which 20 governed Level 1 domains constitute the full bank. Equal visual weight and four explanatory bands provide navigation without suggesting process order, hierarchy, maturity or importance.
+
+![Level 1 business-domain map](../../diagrams/exported/svg/FIG-33-02-level-1-business-domain-map.svg)
+
+*Figure FIG-33-02. Level 1 business-domain map. It provides complete Horizon Bank navigation across customer, product, transaction, finance, control, operations and enterprise-enabling responsibilities without implying process sequence or organisational hierarchy.*
+
+The view deliberately excludes Level 2 detail, applications, processes, capability ratings and BIAN mappings. Those concerns are reached through the governed catalogue rather than a residual `Other` domain.
 
 This portfolio prevents the enterprise landscape from stopping at retail products and digital channels. Finance, operations, legal, workforce, supplier and resilience responsibilities are part of a real bank architecture.
 
@@ -255,6 +271,14 @@ The transaction thread starts with a valid instruction or event and ends when th
 
 This view already exposes more than a `Payments` department box. It still does not show applications, information, interfaces, controls or deployment. Chapters 34 to 36 connect those layers.
 
+Figure FIG-33-03 answers how the relationship and transaction outcomes traverse the same model-type columns. The payment lane adds the explicit repair branch, financial-evidence stream and unverified candidate reference without collapsing them into an application or team.
+
+![Customer relationship and transaction threads](../../diagrams/exported/svg/FIG-33-03-customer-relationship-and-transaction-threads.svg)
+
+*Figure FIG-33-03. Customer relationship and transaction threads. It compares two governed business-architecture traces and shows how one transaction outcome adds explicit repair, financial evidence and an unverified BIAN candidate.*
+
+The lanes are catalogue-level traces, not universal hierarchies or detailed processes. They omit application, interface, information, control and deployment detail, and the dotted BIAN link remains a candidate-reference assessment only.
+
 ## Heat maps, measures and evidence
 
 A capability heat map can compare business importance, current effectiveness, risk or change urgency. It is a decision aid, not an objective fact. Every rating needs a scale definition, date, owner, evidence and comment. Colour must not be the only carrier of meaning.
@@ -293,7 +317,7 @@ Horizon Bank's enterprise business architecture is a set of connected, governed 
 - [x] Process and capability hierarchies use the controlled catalogues.
 - [x] Ownership types and candidate BIAN status are explicit.
 - [x] Customer and transaction threads are catalogue-backed.
-- [ ] `FIG-33-01` source remains deferred until its specification is author-approved.
+- [x] `FIG-33-01` source and SVG export implement the author-approved specification.
 
 ## Key takeaways
 
@@ -328,4 +352,4 @@ For every connection, write the relationship in words. Explain why `HB-VS-04 Exe
 ## Drafting notes
 
 - The business-domain, capability, process, product and organisation catalogues now provide the governed baseline required by this chapter. Exact BIAN mappings and country-specific product variants remain explicit gaps.
-- `FIG-33-01` is registered and specified. No diagram source may be created before author approval.
+- `FIG-33-01` now has editable source and an SVG export; final diagram approval remains with the author.

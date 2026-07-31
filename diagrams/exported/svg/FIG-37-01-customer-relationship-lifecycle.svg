@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2640" height="910" viewBox="0 0 2640 910" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-37-01. Customer relationship lifecycle</title>
+  <desc id="desc">FIG-37-01. Customer relationship lifecycle</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="1320" y="26" text-anchor="middle" class="title">FIG-37-01. Customer relationship lifecycle</text>
+<rect x="80" y="60" width="2520" height="70" rx="4" class="pool"/>
+<rect x="80" y="170" width="2520" height="700" rx="4" class="pool"/>
+<rect x="80" y="170" width="2520" height="140" class="lane"/>
+<text x="102" y="224" text-anchor="start" class="poolText">Channel and</text>
+<text x="102" y="242" text-anchor="start" class="poolText">sales</text>
+<rect x="80" y="310" width="2520" height="140" class="lane"/>
+<text x="102" y="373" text-anchor="start" class="poolText">Onboarding</text>
+<rect x="80" y="450" width="2520" height="140" class="lane"/>
+<text x="102" y="496" text-anchor="start" class="poolText">Party and</text>
+<text x="102" y="513" text-anchor="start" class="poolText">due</text>
+<text x="102" y="530" text-anchor="start" class="poolText">diligence</text>
+<rect x="80" y="590" width="2520" height="140" class="lane"/>
+<text x="102" y="644" text-anchor="start" class="poolText">Authorised</text>
+<text x="102" y="662" text-anchor="start" class="poolText">review</text>
+<rect x="80" y="730" width="2520" height="140" class="lane"/>
+<text x="102" y="784" text-anchor="start" class="poolText">Customer</text>
+<text x="102" y="802" text-anchor="start" class="poolText">servicing</text>
+<circle cx="228" cy="240" r="18" class="event"/>
+<rect x="218" y="233" width="20" height="14" class="messageIcon"/>
+<path d="M218 233 L228 241 L238 233" class="iconLine"/>
+<text x="230" y="266" text-anchor="middle" class="small">Relationship</text>
+<text x="230" y="282" text-anchor="middle" class="small">application</text>
+<text x="230" y="298" text-anchor="middle" class="small">submitted</text>
+<rect x="300" y="210" width="150" height="60" rx="10" class="task"/>
+<text x="375" y="229" text-anchor="middle" class="label">Capture application</text>
+<text x="375" y="245" text-anchor="middle" class="label">and consent · HB-</text>
+<text x="375" y="261" text-anchor="middle" class="label">APP-016</text>
+<polygon points="535,205 570,240 535,275 500,240" class="gateway"/>
+<text x="535" y="245" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="535" y="284" text-anchor="middle" class="small">Application</text>
+<text x="535" y="300" text-anchor="middle" class="small">complete?</text>
+<rect x="620" y="210" width="150" height="60" rx="10" class="sendTask"/>
+<text x="695" y="237" text-anchor="middle" class="label">Request additional</text>
+<text x="695" y="253" text-anchor="middle" class="label">evidence</text>
+<polygon points="845,205 880,240 845,275 810,240" class="gateway"/>
+<polygon points="845,224 860,235 854,253 836,253 830,235" class="eventMarker"/>
+<circle cx="845" cy="240" r="9" class="eventMarkerCircle"/>
+<text x="845" y="284" text-anchor="middle" class="small">Await requested</text>
+<text x="845" y="300" text-anchor="middle" class="small">evidence</text>
+<circle cx="948" cy="240" r="18" class="event"/>
+<circle cx="948" cy="240" r="13" class="innerEvent"/>
+<rect x="938" y="233" width="20" height="14" class="messageIcon"/>
+<path d="M938 233 L948 241 L958 233" class="iconLine"/>
+<text x="945" y="264" text-anchor="middle" class="small">Additional</text>
+<text x="945" y="280" text-anchor="middle" class="small">evidence</text>
+<text x="945" y="296" text-anchor="middle" class="small">received</text>
+<circle cx="1028" cy="240" r="18" class="event"/>
+<circle cx="1028" cy="240" r="13" class="innerEvent"/>
+<rect x="1018" y="233" width="20" height="14" class="messageIcon"/>
+<path d="M1018 233 L1028 241 L1038 233" class="iconLine"/>
+<text x="1030" y="290" text-anchor="middle" class="small">Application</text>
+<text x="1030" y="306" text-anchor="middle" class="small">withdrawn</text>
+<circle cx="1108" cy="240" r="18" class="event"/>
+<circle cx="1108" cy="240" r="13" class="innerEvent"/>
+<circle cx="1108" cy="240" r="11" class="timerIcon"/>
+<path d="M1108 240 L1108 231 M1108 240 L1116 244" class="timerHand"/>
+<text x="1110" y="272" text-anchor="middle" class="small">Evidence-response</text>
+<text x="1110" y="288" text-anchor="middle" class="small">period expired</text>
+<circle cx="1208" cy="240" r="18" class="end"/>
+<text x="1215" y="282" text-anchor="middle" class="small">Application</text>
+<text x="1215" y="298" text-anchor="middle" class="small">withdrawn or</text>
+<text x="1215" y="314" text-anchor="middle" class="small">expired</text>
+<rect x="630" y="485" width="160" height="60" rx="10" class="task"/>
+<text x="710" y="504" text-anchor="middle" class="label">Resolve existing party</text>
+<text x="710" y="520" text-anchor="middle" class="label">· HB-APP-015 · HB-</text>
+<text x="710" y="536" text-anchor="middle" class="label">CTRL-05</text>
+<polygon points="865,480 900,515 865,550 830,515" class="gateway"/>
+<text x="865" y="520" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="865" y="556" text-anchor="middle" class="small">Possible</text>
+<text x="865" y="572" text-anchor="middle" class="small">duplicate?</text>
+<rect x="950" y="500" width="150" height="60" rx="10" class="task"/>
+<text x="1025" y="527" text-anchor="middle" class="label">Review duplicate or</text>
+<text x="1025" y="543" text-anchor="middle" class="label">potential match</text>
+<rect x="1140" y="350" width="160" height="60" rx="10" class="task"/>
+<text x="1220" y="377" text-anchor="middle" class="label">Collect and verify</text>
+<text x="1220" y="393" text-anchor="middle" class="label">evidence · HB-APP-070</text>
+<rect x="1340" y="485" width="180" height="60" rx="10" class="task"/>
+<text x="1430" y="504" text-anchor="middle" class="label">Screen and assess · HB-</text>
+<text x="1430" y="520" text-anchor="middle" class="label">APP-017 / HB-APP-018 ·</text>
+<text x="1430" y="536" text-anchor="middle" class="label">HB-CTRL-01</text>
+<polygon points="1595,480 1630,515 1595,550 1560,515" class="gateway"/>
+<text x="1595" y="520" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="1595" y="554" text-anchor="middle" class="small">Screening or due-</text>
+<text x="1595" y="570" text-anchor="middle" class="small">diligence</text>
+<text x="1595" y="586" text-anchor="middle" class="small">referral?</text>
+<rect x="1670" y="625" width="170" height="60" rx="10" class="task"/>
+<text x="1755" y="652" text-anchor="middle" class="label">Authorised reviewer</text>
+<text x="1755" y="668" text-anchor="middle" class="label">returns disposition</text>
+<rect x="1880" y="625" width="150" height="60" rx="10" class="task"/>
+<text x="1955" y="652" text-anchor="middle" class="label">Decide relationship</text>
+<text x="1955" y="668" text-anchor="middle" class="label">outcome</text>
+<polygon points="2105,620 2140,655 2105,690 2070,655" class="gateway"/>
+<text x="2105" y="660" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2105" y="696" text-anchor="middle" class="small">Relationship</text>
+<text x="2105" y="712" text-anchor="middle" class="small">decision?</text>
+<rect x="2190" y="350" width="170" height="60" rx="10" class="task"/>
+<text x="2275" y="369" text-anchor="middle" class="label">Establish or link party</text>
+<text x="2275" y="385" text-anchor="middle" class="label">· HB-INT-020 to HB-</text>
+<text x="2275" y="401" text-anchor="middle" class="label">APP-015</text>
+<rect x="2390" y="350" width="170" height="60" rx="10" class="serviceTask"/>
+<text x="2475" y="369" text-anchor="middle" class="label">Establish customer</text>
+<text x="2475" y="385" text-anchor="middle" class="label">relationship · HB-</text>
+<text x="2475" y="401" text-anchor="middle" class="label">APP-016</text>
+<circle cx="2478" cy="410" r="18" class="event"/>
+<circle cx="2478" cy="410" r="13" class="innerEvent"/>
+<path d="M2471 420 L2477 400 L2481 408 L2487 400 L2482 420 L2478 412 Z" class="errorIcon"/>
+<rect x="2300" y="440" width="170" height="60" rx="10" class="task"/>
+<text x="2385" y="459" text-anchor="middle" class="label">Retain failed-</text>
+<text x="2385" y="475" text-anchor="middle" class="label">establishment case for</text>
+<text x="2385" y="491" text-anchor="middle" class="label">repair</text>
+<circle cx="2538" cy="470" r="18" class="end"/>
+<text x="2535" y="494" text-anchor="middle" class="small">Establishment</text>
+<text x="2535" y="510" text-anchor="middle" class="small">failed with</text>
+<text x="2535" y="526" text-anchor="middle" class="small">owned repair</text>
+<rect x="2190" y="760" width="160" height="60" rx="10" class="task"/>
+<text x="2270" y="787" text-anchor="middle" class="label">Provision access · HB-</text>
+<text x="2270" y="803" text-anchor="middle" class="label">APP-008</text>
+<rect x="2390" y="760" width="170" height="60" rx="10" class="task"/>
+<text x="2475" y="771" text-anchor="middle" class="label">Retain evidence · HB-</text>
+<text x="2475" y="787" text-anchor="middle" class="label">REC-001 Party Identity</text>
+<text x="2475" y="803" text-anchor="middle" class="label">and Due-Diligence</text>
+<text x="2475" y="819" text-anchor="middle" class="label">Alignment</text>
+<rect x="1740" y="770" width="150" height="60" rx="10" class="task"/>
+<text x="1815" y="797" text-anchor="middle" class="label">Schedule review · HB-</text>
+<text x="1815" y="813" text-anchor="middle" class="label">APP-019</text>
+<rect x="1930" y="770" width="150" height="60" rx="10" class="task"/>
+<text x="2005" y="797" text-anchor="middle" class="label">Assess later material</text>
+<text x="2005" y="813" text-anchor="middle" class="label">change</text>
+<polygon points="2145,765 2180,800 2145,835 2110,800" class="gateway"/>
+<text x="2145" y="805" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2145" y="834" text-anchor="middle" class="small">Later material</text>
+<text x="2145" y="850" text-anchor="middle" class="small">change requires</text>
+<text x="2145" y="866" text-anchor="middle" class="small">reassessment?</text>
+<circle cx="2538" cy="790" r="18" class="end"/>
+<text x="2538" y="822" text-anchor="middle" class="small">Relationship</text>
+<text x="2538" y="838" text-anchor="middle" class="small">established</text>
+<rect x="2190" y="640" width="170" height="60" rx="10" class="task"/>
+<text x="2275" y="667" text-anchor="middle" class="label">Retain refusal rationale</text>
+<text x="2275" y="683" text-anchor="middle" class="label">and decision evidence</text>
+<circle cx="2538" cy="668" r="18" class="end"/>
+<text x="2538" y="694" text-anchor="middle" class="small">Refusal</text>
+<text x="2538" y="710" text-anchor="middle" class="small">recorded</text>
+<text x="102" y="88" text-anchor="start" class="poolText">Prospect</text>
+<rect x="90" y="146" width="116" height="22" rx="3" class="poolBadge"/>
+<text x="100" y="162" text-anchor="start" class="poolText">Horizon Bank</text>
+<path d="M246 240 L300 240" class="flow"/>
+<path d="M450 240 L500 240" class="flow"/>
+<path d="M535 275 L535 515 L630 515" class="flow"/>
+<text x="570" y="387" text-anchor="middle" class="small">[complete]</text>
+<path d="M570 240 L620 240" class="flow"/>
+<text x="610" y="227" text-anchor="middle" class="small">[incomplete]</text>
+<path d="M770 240 L810 240" class="flow"/>
+<path d="M880 220 L930 240" class="flow"/>
+<text x="925" y="189" text-anchor="middle" class="small">[evidence</text>
+<text x="925" y="205" text-anchor="middle" class="small">received]</text>
+<path d="M880 240 L1010 240" class="flow"/>
+<text x="965" y="227" text-anchor="middle" class="small">[withdrawn]</text>
+<path d="M880 260 L1090 240" class="flow"/>
+<text x="1020" y="277" text-anchor="middle" class="small">[expired]</text>
+<path d="M948 222 L948 180 L535 180 L535 205" class="flow"/>
+<path d="M1046 240 L1190 240" class="flow"/>
+<path d="M1126 240 L1190 240" class="flow"/>
+<path d="M790 515 L830 515" class="flow"/>
+<path d="M865 480 L865 380 L1140 380" class="flow"/>
+<text x="965" y="367" text-anchor="middle" class="small">[no match]</text>
+<path d="M900 515 L950 530" class="flow"/>
+<text x="948" y="539" text-anchor="middle" class="small">[review</text>
+<text x="948" y="555" text-anchor="middle" class="small">required]</text>
+<path d="M1100 530 L1120 530 L1120 380 L1140 380" class="flow"/>
+<path d="M1300 380 L1320 380 L1320 515 L1340 515" class="flow"/>
+<path d="M1520 515 L1560 515" class="flow"/>
+<path d="M1630 515 L1860 515 L1860 655 L1880 655" class="flow"/>
+<text x="1762" y="502" text-anchor="middle" class="small">[clear]</text>
+<path d="M1595 550 L1595 655 L1670 655" class="flow"/>
+<text x="1642" y="589" text-anchor="middle" class="small">[referral</text>
+<text x="1642" y="605" text-anchor="middle" class="small">required]</text>
+<path d="M1840 655 L1880 655" class="flow"/>
+<path d="M2030 655 L2070 655" class="flow"/>
+<path d="M2105 620 L2105 380 L2190 380" class="flow"/>
+<text x="2140" y="487" text-anchor="middle" class="small">[establish]</text>
+<path d="M2105 690 L2105 800 L1890 800" class="flow"/>
+<text x="2015" y="779" text-anchor="middle" class="small">[restrict or</text>
+<text x="2015" y="795" text-anchor="middle" class="small">defer]</text>
+<path d="M2140 655 L2190 670" class="flow"/>
+<text x="2165" y="637" text-anchor="middle" class="small">[refuse]</text>
+<path d="M2360 380 L2390 380" class="flow"/>
+<path d="M2560 380 L2580 380 L2580 790 L2350 790" class="flow"/>
+<path d="M2478 428 L2478 470 L2470 470" class="flow"/>
+<text x="2420" y="449" text-anchor="middle" class="small">[establishment</text>
+<text x="2420" y="465" text-anchor="middle" class="small">failed]</text>
+<path d="M2470 470 L2520 470" class="flow"/>
+<path d="M2350 790 L2390 790" class="flow"/>
+<path d="M2390 790 L1890 800" class="flow"/>
+<path d="M1890 800 L1930 800" class="flow"/>
+<path d="M2080 800 L2110 800" class="flow"/>
+<path d="M2180 800 L2520 790" class="flow"/>
+<text x="2345" y="787" text-anchor="middle" class="small">[no]</text>
+<path d="M2145 765 L2145 455 L1430 455 L1430 485" class="flow"/>
+<text x="1785" y="442" text-anchor="middle" class="small">[yes]</text>
+<path d="M2360 670 L2520 668" class="flow"/>
+<path d="M228 130 L228 222" class="message"/>
+<text x="305" y="146" text-anchor="middle" class="small">Relationship</text>
+<text x="305" y="162" text-anchor="middle" class="small">application</text>
+<text x="305" y="178" text-anchor="middle" class="small">submitted</text>
+<path d="M695 210 L695 130" class="message"/>
+<text x="765" y="142" text-anchor="middle" class="small">Request</text>
+<text x="765" y="158" text-anchor="middle" class="small">additional</text>
+<text x="765" y="174" text-anchor="middle" class="small">evidence</text>
+<path d="M948 130 L948 222" class="message"/>
+<text x="1022" y="142" text-anchor="middle" class="small">Additional</text>
+<text x="1022" y="158" text-anchor="middle" class="small">evidence</text>
+<text x="1022" y="174" text-anchor="middle" class="small">received</text>
+<path d="M1028 130 L1028 222" class="message"/>
+<text x="1090" y="150" text-anchor="middle" class="small">Application</text>
+<text x="1090" y="166" text-anchor="middle" class="small">withdrawn</text>
+<path d="M2475 760 L2475 130" class="message"/>
+<text x="2405" y="150" text-anchor="middle" class="small">Decision</text>
+<text x="2405" y="166" text-anchor="middle" class="small">communicated</text>
+<path d="M2270 760 L2270 130" class="message"/>
+<text x="2190" y="150" text-anchor="middle" class="small">Access</text>
+<text x="2190" y="166" text-anchor="middle" class="small">provisioned</text>
+</svg>

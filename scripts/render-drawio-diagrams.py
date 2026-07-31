@@ -25,10 +25,12 @@ fails with a clear message if no supported font is available.
 from __future__ import annotations
 
 import html
+import math
 import re
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from typing import NamedTuple
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -38,6 +40,18 @@ PNG_DIR = ROOT / "diagrams/exported/png"
 
 MARGIN = 20
 PNG_SCALE = 2  # supersample for a crisp preview
+TEXT_PAD = 6
+MIN_VERTEX_GAP = 12  # keep this much clear space when growing a box to fit its text
+LABEL_PAD_X = 5
+LABEL_PAD_Y = 2
+# Candidate positions for an edge label, as a fraction along the connector and a
+# multiple of the label height perpendicular to it. The first entry is the plain
+# midpoint, so an uncrowded figure keeps the placement Draw.io itself would use.
+LABEL_OFFSETS = (
+    0.0, -0.9, 0.9, -1.2, 1.2, -1.5, 1.5, -1.8, 1.8,
+    -2.2, 2.2, -2.6, 2.6, -3.0, 3.0, -3.5, 3.5,
+)
+LABEL_FRACTIONS = (0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82)
 
 # Deterministic cross-platform font selection. Arial is preferred so that the
 # reference exports rendered on Windows stay byte-stable; DejaVu Sans is the
@@ -225,6 +239,48 @@ class Cell:
         return self.y + self.h / 2
 
 
+class LabelBox(NamedTuple):
+    x: float
+    y: float
+    w: float
+    h: float
+    lines: list[str]
+    size: int
+    line_height: float
+
+    @property
+    def cx(self) -> float:
+        return self.x + self.w / 2
+
+    @property
+    def cy(self) -> float:
+        return self.y + self.h / 2
+
+
+def overlap_area(a: tuple[float, float, float, float], b: tuple[float, float, float, float]) -> float:
+    ix = min(a[0] + a[2], b[0] + b[2]) - max(a[0], b[0])
+    iy = min(a[1] + a[3], b[1] + b[3]) - max(a[1], b[1])
+    return ix * iy if ix > 0 and iy > 0 else 0.0
+
+
+def point_along(path: list[tuple[float, float]], fraction: float) -> tuple[float, float, float, float]:
+    """Point at ``fraction`` of the polyline length, plus its unit normal."""
+    lengths = [math.hypot(path[i + 1][0] - path[i][0], path[i + 1][1] - path[i][1])
+               for i in range(len(path) - 1)]
+    total = sum(lengths)
+    if total == 0:
+        return path[0][0], path[0][1], 0.0, -1.0
+    target = total * fraction
+    for i, seg in enumerate(lengths):
+        if target <= seg or i == len(lengths) - 1:
+            t = target / seg if seg else 0.0
+            (x0, y0), (x1, y1) = path[i], path[i + 1]
+            dx, dy = (x1 - x0) / (seg or 1), (y1 - y0) / (seg or 1)
+            return x0 + (x1 - x0) * t, y0 + (y1 - y0) * t, -dy, dx
+        target -= seg
+    return path[-1][0], path[-1][1], 0.0, -1.0
+
+
 def border_point(cell: Cell, toward: tuple[float, float]) -> tuple[float, float]:
     """Point on the rectangle border of ``cell`` in the direction of ``toward``."""
     cx, cy = cell.cx, cell.cy
@@ -245,6 +301,7 @@ class Renderer:
         self.by_id = {c.id: c for c in cells if c.id}
         self.vertices = [c for c in cells if c.is_vertex and c.w > 0 and c.h > 0]
         self.edges = [c for c in cells if c.is_edge]
+        self._fit_vertex_heights()
         max_x = max((c.x + c.w for c in self.vertices), default=100.0)
         max_y = max((c.y + c.h for c in self.vertices), default=100.0)
         for edge in self.edges:
@@ -253,6 +310,174 @@ class Renderer:
                 max_y = max(max_y, wy)
         self.width = int(max_x + MARGIN)
         self.height = int(max_y + MARGIN)
+        # Place every edge label once, so SVG and PNG agree and the canvas can
+        # be grown to hold whatever the placement produced.
+        self.labels = self._plan_labels()
+        for box in self.labels.values():
+            max_x = max(max_x, box.x + box.w)
+            max_y = max(max_y, box.y + box.h)
+        self.width = int(max_x + MARGIN)
+        self.height = int(max_y + MARGIN)
+
+    # ---- text fitting -----------------------------------------------------
+    def vertex_lines(self, cell: Cell) -> tuple[list[str], int, float]:
+        """Wrapped label lines, font size and line height for a vertex."""
+        hard = clean_text(cell.value)
+        if not hard:
+            return [], 0, 0.0
+        s = cell.style
+        size = int(s.get("fontSize", "12"))
+        bold = (int(s.get("fontStyle", "0")) & 1) == 1
+        italic = (int(s.get("fontStyle", "0")) & 2) == 2
+        font = get_font(bold, italic, size)
+        wrap = s.get("whiteSpace") == "wrap"
+        lines = wrap_lines(hard, font, max(cell.w - 2 * TEXT_PAD, 10), wrap)
+        return lines, size, size * 1.3
+
+    def _fit_vertex_heights(self) -> None:
+        """Grow any vertex that is too short for its wrapped label.
+
+        Draw.io sizes boxes interactively; a hand-authored source can declare a
+        height that the wrapped text overruns, which reads as clipped text. The
+        box grows downwards only as far as the next vertex below allows, so a
+        laid-out row keeps its spacing.
+        """
+        for cell in self.vertices:
+            lines, _size, line_height = self.vertex_lines(cell)
+            if not lines:
+                continue
+            needed = line_height * len(lines) + 2 * TEXT_PAD
+            if needed <= cell.h:
+                continue
+            headroom = float("inf")
+            for other in self.vertices:
+                if other is cell or other.w <= 0:
+                    continue
+                horizontal_overlap = min(cell.x + cell.w, other.x + other.w) - max(cell.x, other.x)
+                if horizontal_overlap <= 2 or other.y < cell.y + cell.h:
+                    continue
+                headroom = min(headroom, other.y - (cell.y + cell.h) - MIN_VERTEX_GAP)
+            cell.h += min(needed - cell.h, max(headroom, 0.0))
+
+    # ---- edge label placement ---------------------------------------------
+    def edge_label_lines(self, edge: Cell) -> tuple[list[str], int, float]:
+        hard = clean_text(edge.value)
+        if not hard:
+            return [], 0, 0.0
+        size = int(edge.style.get("fontSize", "11"))
+        font = get_font(False, False, size)
+        # A connector label is free-floating, so it has no box to wrap into.
+        # Cap it near a dozen characters per em so long governed names break
+        # into a compact block instead of one very wide strip.
+        lines = wrap_lines(hard, font, max(150.0, size * 11.0), wrap=True)
+        return lines, size, size * 1.3
+
+    def _plan_labels(self) -> dict[str, LabelBox]:
+        """Choose a position for every edge label that avoids known obstacles.
+
+        Placing each label at the midpoint of its connector is what Draw.io
+        does when the author has not dragged the label, but the midpoint often
+        lands on a node or on another label. Each label is offered a series of
+        positions along and beside its own connector and takes the first clear
+        one, so no label hides a node name or another label.
+        """
+        placed: list[LabelBox] = []
+        result: dict[str, LabelBox] = {}
+        obstacles = self._obstacles()
+        # Longest labels first: they are the hardest to place, so they get the
+        # widest choice of positions rather than the leftovers.
+        def label_area(edge: Cell) -> float:
+            lines, size, line_height = self.edge_label_lines(edge)
+            if not lines:
+                return 0.0
+            font = get_font(False, False, size)
+            return max(font.getlength(line) for line in lines) * line_height * len(lines)
+
+        for edge in sorted(self.edges, key=label_area, reverse=True):
+            lines, size, line_height = self.edge_label_lines(edge)
+            if not lines:
+                continue
+            path = self.edge_path(edge)
+            if len(path) < 2:
+                continue
+            font = get_font(False, False, size)
+            box_w = max(font.getlength(line) for line in lines) + 2 * LABEL_PAD_X
+            box_h = line_height * len(lines) + 2 * LABEL_PAD_Y
+            best: tuple[float, LabelBox] | None = None
+            if "lx" in edge.style and "ly" in edge.style:
+                # An author-pinned position wins unless it hides something. The
+                # pin was set against a different label size, so it can no
+                # longer be trusted blindly.
+                cx, cy = float(edge.style["lx"]), float(edge.style["ly"])
+                pinned = LabelBox(cx - box_w / 2, cy - box_h / 2, box_w, box_h, lines, size, line_height)
+                pin_cost = self._label_cost(pinned, obstacles, placed)
+                if pin_cost < 1.0:
+                    placed.append(pinned)
+                    result[edge.id] = pinned
+                    continue
+                best = (pin_cost * 0.6, pinned)
+            for fraction in LABEL_FRACTIONS:
+                px, py, nx, ny = point_along(path, fraction)
+                for offset in LABEL_OFFSETS:
+                    cx = px + nx * offset * box_h
+                    cy = py + ny * offset * box_h
+                    box = LabelBox(cx - box_w / 2, cy - box_h / 2, box_w, box_h, lines, size, line_height)
+                    cost = self._label_cost(box, obstacles, placed)
+                    # Prefer the midpoint and no displacement when several
+                    # positions are equally clear, and prefer staying inside
+                    # the drawing rather than growing the canvas.
+                    cost += abs(fraction - 0.5) * 40 + abs(offset) * 12
+                    if box.x < MARGIN or box.y < MARGIN:
+                        cost += 60
+                    if best is None or cost < best[0]:
+                        best = (cost, box)
+            assert best is not None
+            placed.append(best[1])
+            result[edge.id] = best[1]
+        return result
+
+    def _obstacles(self) -> list[tuple[float, float, float, float]]:
+        """Regions an edge label must not cover.
+
+        A grouping band is drawn behind its members, so a label crossing its
+        empty interior costs the reader nothing; only its heading must stay
+        clear. An ordinary element, by contrast, is opaque all over.
+        """
+        out: list[tuple[float, float, float, float]] = []
+        for cell in self.vertices:
+            lines, size, line_height = self.vertex_lines(cell)
+            block_h = line_height * len(lines) + 2 * TEXT_PAD if lines else 0.0
+            is_band = any(
+                other is not cell
+                and cell.x <= other.x and cell.y <= other.y
+                and cell.x + cell.w >= other.x + other.w
+                and cell.y + cell.h >= other.y + other.h
+                for other in self.vertices
+            )
+            if is_band and lines:
+                valign = cell.style.get("verticalAlign", "middle")
+                if valign == "top":
+                    top = cell.y
+                elif valign == "bottom":
+                    top = cell.y + cell.h - block_h
+                else:
+                    top = cell.cy - block_h / 2
+                out.append((cell.x, top, cell.w, block_h))
+            elif not is_band:
+                out.append((cell.x, cell.y, cell.w, max(cell.h, block_h)))
+        return out
+
+    @staticmethod
+    def _label_cost(box: LabelBox, obstacles: list[tuple[float, float, float, float]],
+                    placed: list[LabelBox]) -> float:
+        """Overlap area of ``box`` against nodes and already-placed labels."""
+        cost = 0.0
+        for ox, oy, ow, oh in obstacles:
+            cost += overlap_area((box.x, box.y, box.w, box.h), (ox, oy, ow, oh))
+        for other in placed:
+            cost += overlap_area((box.x, box.y, box.w, box.h), (other.x, other.y, other.w, other.h))
+        # Areas are large numbers; scale so the tie-breakers above stay meaningful.
+        return cost / 40.0
 
     # ---- geometry helpers -------------------------------------------------
     def edge_path(self, edge: Cell) -> list[tuple[float, float]]:
@@ -377,23 +602,10 @@ class Renderer:
             lines.extend(self._svg_arrow(path[-2], path[-1], stroke))
         if s.get("startArrow", "none") != "none":
             lines.extend(self._svg_arrow(path[1], path[0], stroke))
-        label = clean_text(edge.value)
-        if label:
-            mx, my = self._label_anchor(edge, path)
-            lines.extend(self._svg_edge_label(edge, label, mx, my))
+        box = self.labels.get(edge.id)
+        if box is not None:
+            lines.extend(self._svg_edge_label(box))
         return lines
-
-    @staticmethod
-    def _label_anchor(edge: Cell, path: list[tuple[float, float]]) -> tuple[float, float]:
-        if "lx" in edge.style and "ly" in edge.style:
-            return float(edge.style["lx"]), float(edge.style["ly"])
-        mid_index = len(path) // 2
-        if len(path) % 2 == 0:
-            mx = (path[mid_index - 1][0] + path[mid_index][0]) / 2
-            my = (path[mid_index - 1][1] + path[mid_index][1]) / 2
-        else:
-            mx, my = path[mid_index]
-        return mx, my
 
     def _svg_arrow(self, frm: tuple[float, float], to: tuple[float, float], color: str) -> list[str]:
         import math
@@ -407,22 +619,16 @@ class Renderer:
             f'fill="{color}"/>'
         ]
 
-    def _svg_edge_label(self, edge: Cell, lines: list[str], mx: float, my: float) -> list[str]:
-        size = int(edge.style.get("fontSize", "11"))
-        font = get_font(False, False, size)
-        width = max((font.getlength(line) for line in lines), default=0)
-        line_height = size * 1.3
-        box_w = width + 10
-        box_h = line_height * len(lines) + 4
+    def _svg_edge_label(self, box: LabelBox) -> list[str]:
         out = [
-            f'  <rect x="{mx - box_w/2:.1f}" y="{my - box_h/2:.1f}" width="{box_w:.1f}" height="{box_h:.1f}" '
+            f'  <rect x="{box.x:.1f}" y="{box.y:.1f}" width="{box.w:.1f}" height="{box.h:.1f}" '
             f'rx="3" ry="3" fill="#FFFFFF" stroke="#B0B7C3" stroke-width="0.8"/>'
         ]
-        y0 = my - box_h / 2 + size + 1
-        for i, line in enumerate(lines):
+        y0 = box.y + LABEL_PAD_Y + box.size
+        for i, line in enumerate(box.lines):
             out.append(
-                f'  <text x="{mx:.1f}" y="{y0 + i*line_height:.1f}" text-anchor="middle" '
-                f'font-family="Arial, sans-serif" font-size="{size}" fill="#1D2939">{html.escape(line)}</text>'
+                f'  <text x="{box.cx:.1f}" y="{y0 + i*box.line_height:.1f}" text-anchor="middle" '
+                f'font-family="Arial, sans-serif" font-size="{box.size}" fill="#1D2939">{html.escape(line)}</text>'
             )
         return out
 
@@ -510,18 +716,9 @@ class Renderer:
             self._png_arrow(draw, pts[-2], pts[-1], stroke, scale)
         if s.get("startArrow", "none") != "none":
             self._png_arrow(draw, pts[1], pts[0], stroke, scale)
-        label = clean_text(edge.value)
-        if label:
-            if "lx" in s and "ly" in s:
-                mx, my = float(s["lx"]) * scale, float(s["ly"]) * scale
-            else:
-                mid_index = len(pts) // 2
-                if len(pts) % 2 == 0:
-                    mx = (pts[mid_index - 1][0] + pts[mid_index][0]) / 2
-                    my = (pts[mid_index - 1][1] + pts[mid_index][1]) / 2
-                else:
-                    mx, my = pts[mid_index]
-            self._png_edge_label(draw, edge, label, mx, my, scale)
+        box = self.labels.get(edge.id)
+        if box is not None:
+            self._png_edge_label(draw, box, scale)
 
     def _dashed_line(self, draw, p0, p1, color, width) -> None:
         import math
@@ -548,25 +745,19 @@ class Renderer:
         p2 = (to[0] - size * math.cos(angle + math.pi / 7), to[1] - size * math.sin(angle + math.pi / 7))
         draw.polygon([to, p1, p2], fill=color)
 
-    def _png_edge_label(self, draw, edge, lines, mx, my, scale) -> None:
-        size = int(edge.style.get("fontSize", "11"))
-        font = get_font(False, False, size * scale)
-        widths = [draw.textlength(line, font=font) for line in lines]
-        width = max(widths, default=0)
-        line_height = size * 1.3 * scale
-        box_w = width + 10 * scale
-        box_h = line_height * len(lines) + 4 * scale
+    def _png_edge_label(self, draw, box: LabelBox, scale) -> None:
+        font = get_font(False, False, box.size * scale)
         draw.rounded_rectangle(
-            [mx - box_w / 2, my - box_h / 2, mx + box_w / 2, my + box_h / 2],
+            [box.x * scale, box.y * scale, (box.x + box.w) * scale, (box.y + box.h) * scale],
             radius=3 * scale,
             fill="#FFFFFF",
             outline="#B0B7C3",
             width=max(1, scale),
         )
-        y = my - box_h / 2 + 2 * scale
-        for line in lines:
-            draw.text((mx, y), line, font=font, fill="#1D2939", anchor="ma")
-            y += line_height
+        y = (box.y + LABEL_PAD_Y) * scale
+        for line in box.lines:
+            draw.text((box.cx * scale, y), line, font=font, fill="#1D2939", anchor="ma")
+            y += box.line_height * scale
 
 
 def load_cells(path: Path) -> list[Cell]:

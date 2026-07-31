@@ -66,6 +66,12 @@ All three belong to the Level 1 family `HB-PRD-08 Cards and Merchant Services`. 
 
 The Level 1 capability `HB-CAP-060 Card and Merchant-Acquiring Management` and process `HB-PROC-08 Issue, Process and Acquire Cards` connect the family. They do not claim that one team or platform performs every activity.
 
+![Card model with issuer, shared processor, scheme, acquirer and merchant responsibilities across three lifecycle bands](../../diagrams/exported/svg/FIG-42-01-card-issuing-processing-acquiring-model.svg)
+
+Figure FIG-42-01. Card issuing, processing and acquiring model. It separates issuer, processor, scheme, acquirer and merchant responsibilities across setup, authorisation, clearing, settlement, dispute and merchant funding.
+
+Read across each lifecycle band rather than treating the columns as one system. Scheme membership, token authority, stand-in rules and detailed settlement mechanics remain explicit gaps.
+
 ## Issuing and credential lifecycle
 
 Issuing establishes and services the cardholder relationship. `HB-CAP-061 Card Issuing` covers approval and fulfilment. `HB-CAP-062 Card and Credential Lifecycle Management` covers activation, controls, replacement, renewal, suspension and closure. `HB-PROC-124 Issue and Service Cards and Credentials` describes their lifecycle.
@@ -175,6 +181,12 @@ Do not combine these into one unreadable diagram. No diagram source is created i
 `HB-SCN-10 Authorise, Clear and Dispute a Card Purchase` begins when a cardholder presents an active tokenised credential to an e-commerce merchant. The merchant acceptance point sends the request through `HB-APP-046` and `HB-INT-070` to `HB-APP-042`, which uses `HB-INT-042` with `HB-APP-041`. Any applicable SCA or 3DS result is linked as pending external authentication evidence because no dedicated interface is registered. `HB-APP-043` supplies the fraud result over `HB-INT-044`. The issuer response is approved or declined with reasons and evidence.
 
 If approved activity is later presented, `HB-APP-042` records clearing state and `HB-REC-017` matches it to the authorisation. Settlement and customer posting create the `HB-ACC-17` consequence and are checked by `HB-REC-018`. A later claim transfers through `HB-INT-045` to `HB-APP-044`; the scheme exchange uses `HB-INT-071 Card Dispute Network File`. `HB-ACC-19` applies only after the governed case decision.
+
+![Sequence separating card authorisation and fraud decision from later presentment, settlement, claim and chargeback](../../diagrams/exported/svg/FIG-42-02-card-transaction-fraud-dispute-sequence.svg)
+
+Figure FIG-42-02. Card transaction, fraud and dispute sequence. It separates the real-time authorisation and fraud decision from later presentment, settlement, customer claim and chargeback processing.
+
+The three framed phases share correlation and evidence but not one completion state. An authorisation response is neither clearing nor settlement, and a later dispute does not rewrite the original transaction evidence.
 
 The scenario exposes, rather than conceals, the pending scheme rules for token data, stand-in authority, late presentment, deadlines and provisional credit.
 

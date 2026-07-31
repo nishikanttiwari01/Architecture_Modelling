@@ -1,0 +1,68 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-38-02. Deposit Servicing Application and Data View
+top to bottom direction
+skinparam packageStyle rectangle
+skinparam linetype polyline
+
+package "Business and product context" <<business>> {
+  rectangle "HB-PRD-01 Deposits and Accounts\nHB-PRD-02 Transaction Account\nHB-PRD-03 Term Deposit\nHB-VS-03 Acquire and Service Deposit or Account" as CONTEXT <<business>>
+}
+
+package "Product and permission" <<application>> {
+  rectangle "HB-APP-010 Customer Entitlement and Mandate Service\nGoverns account role and permission" as ENT <<application>>
+  rectangle "HB-APP-013 Enterprise Product Catalogue\nProduct Definition authority" as PROD <<application>>
+  rectangle "HB-APP-014 Pricing and Fee Management\nPrice Plan authority" as PRICE <<application>>
+  database "Product Definition -> Agreement\nParty -> Account Role -> Deposit Account" as PMODEL <<information>>
+}
+
+package "Servicing and calculation" <<application>> {
+  rectangle "HB-APP-020 Deposit Account Processing\nHB-SOR-02 Deposit Account Authority\nAgreement | Deposit Account | Balance Type\nHold or Reservation | Posting" as DEPOSIT <<application>>
+  rectangle "HB-APP-021 Interest and Fee Accrual\nAccrual Result authority" as ACCRUAL <<application>>
+  rectangle "HB-APP-076 Enterprise Event Streaming Platform\nHB-INT-028 Deposit Accrual Event\nDownstream consumption outside scope" as EVENT <<application>>
+}
+
+package "Communication" <<application>> {
+  rectangle "HB-APP-022 Statement and Correspondence Management\nRendered Statement authority" as STMT <<application>>
+  rectangle "HB-APP-073 Notification and Communications Hub\nDelivery Status authority" as COMM <<application>>
+}
+
+package "Accounting and reconciliation" <<information>> {
+  rectangle "HB-APP-058 Product Subledger Platform\nProduct accounting" as SUB <<information>>
+  rectangle "HB-APP-059 General Ledger\nHB-SOR-04 General Ledger Authority" as GL <<information>>
+  rectangle "HB-APP-060 Enterprise Reconciliation\nCompares sources; owns break and evidence, not source facts" as RECON <<control>>
+}
+
+CONTEXT --> PROD : governs product family through
+ENT --> DEPOSIT : HB-INT-027 Funds and Account Control
+PROD --> PMODEL : governs
+PRICE --> DEPOSIT : HB-INT-019 Deposit Price Retrieval
+PMODEL --> DEPOSIT : books agreement and account
+DEPOSIT --> ACCRUAL : supplies governed balance and terms
+ACCRUAL --> EVENT : publishes HB-INT-028 Deposit Accrual Event
+DEPOSIT --> STMT : composes governed account statement input
+STMT --> COMM : HB-INT-052 Customer Communication Request
+ACCRUAL --> SUB : posts calculation consequence
+SUB --> GL : HB-INT-082 Subledger Journal Batch
+RECON --> DEPOSIT : compares; no authority-transfer write
+RECON --> GL : compares; no authority-transfer write
+RECON --> COMM : compares delivery evidence
+
+rectangle "Failed accrual\nCalculation owner controls rerun" as E1 <<exception>>
+rectangle "Waived or reversed fee\nServicing owner authorises repair" as E2 <<exception>>
+rectangle "Delayed statement\nStatement owner repairs generation" as E3 <<exception>>
+rectangle "Failed delivery\nCommunication owner repairs delivery" as E4 <<exception>>
+rectangle "Rejected or duplicate accounting event\nSubledger owner preserves identity and repairs" as E5 <<exception>>
+rectangle "Reconciliation break\nAssigned source owner repairs with approval" as E6 <<exception>>
+ACCRUAL --> E1 #B3261E : failed accrual; controlled rerun
+DEPOSIT --> E2 #B3261E : waived or reversed fee
+STMT --> E3 #B3261E : delayed statement
+COMM --> E4 #B3261E : failed delivery
+SUB --> E5 #B3261E : rejected or duplicate event
+RECON --> E6 #B3261E : evidence-backed repair assignment
+
+legend bottom
+  Authority = labelled application responsibility and qualified HB-SOR where governed.
+  Reconciliation compares sources and cannot silently change an authoritative record.
+endlegend
+@enduml

@@ -1,0 +1,98 @@
+@startuml
+title FIG-56-02. Practitioner Modelling Decision Tree
+!include ../../styles/part-v-plantuml-style.puml
+top to bottom direction
+skinparam linetype ortho
+skinparam packageStyle rectangle
+
+rectangle "1 Trigger, observable outcome,\nscope and owner explicit?" as Q1 <<control>>
+rectangle "Create or refine governed\nHB-SCN-* scenario record" as Refine <<exception>>
+
+rectangle "2 Banking responsibility or\nreference alignment?" as Q2 <<control>>
+rectangle "Responsibility and BIAN assessment\nCapability/process/responsibility view\nNever deployment" as V2 <<business>>
+rectangle "3 Human work, messages, timing, escalation\nor exception routing central?" as Q3 <<control>>
+rectangle "BPMN process or collaboration" as V3 <<business>>
+rectangle "4 Software-system or\ncomponent structure central?" as Q4 <<control>>
+rectangle "C4 or UML structure\nat one abstraction level" as V4 <<application>>
+rectangle "5 Runtime ordering, request/response,\ncommand, event or failure central?" as Q5 <<control>>
+rectangle "UML sequence, C4 dynamic\nor event flow" as V5 <<application>>
+rectangle "6 Entity state or\nlifecycle central?" as Q6 <<control>>
+rectangle "UML state machine" as V6 <<information>>
+rectangle "7 Information meaning, authority,\nmovement or lineage central?" as Q7 <<control>>
+rectangle "Data model, flow or lineage" as V7 <<information>>
+rectangle "8 Deployment placement, trust,\ntelemetry or recovery central?" as Q8 <<control>>
+rectangle "Deployment, trust, observability\nor recovery view" as V8 <<external>>
+rectangle "9 Current-to-target\nchange central?" as Q9 <<control>>
+rectangle "Transition roadmap\nand migration flow" as V9 <<control>>
+rectangle "TERMINAL\nClarify the named architecture decision\nbefore selecting a view" as Clarify <<exception>>
+
+rectangle "Primary view selected" as Selected <<business>>
+rectangle "10 Scenario changes financial\nor governed state?" as Q10 <<control>>
+rectangle "Add accounting and\nreconciliation trace" as V10 <<information>>
+rectangle "11 Control evidence and critical-operation\nconsequences visible?" as Q11 <<control>>
+rectangle "Add control and\ncritical-operation trace" as V11 <<control>>
+rectangle "Question mixes concerns?" as QMix <<control>>
+rectangle "Split into separate views" as Split <<control>>
+rectangle "12 Selected view sufficient\nfor named decision?" as Q12 <<control>>
+rectangle "Add the smallest\ncomplementary view" as AddView <<application>>
+rectangle "Verify IDs, sources, gaps\nand quality gates" as Verify <<control>>
+rectangle "Governed ID and source available?" as QID <<control>>
+rectangle "Integrated scenario pack\nready for review" as Ready <<business>>
+rectangle "TERMINAL\nRecord governed gap before publication\nNo uncited or invented identifier" as Gap <<exception>>
+
+Q1 -right-> Refine : No, refine and reassess
+Refine -left-> Q1 : reassess
+Q1 -down-> Q2 : Yes
+Q2 -right-> V2 : Yes, primary view
+Q2 -down-> Q3 : No, next question
+Q3 -right-> V3 : Yes, primary view
+Q3 -down-> Q4 : No, next question
+Q4 -right-> V4 : Yes, primary view
+Q4 -down-> Q5 : No, next question
+Q5 -right-> V5 : Yes, primary view
+Q5 -down-> Q6 : No, next question
+Q6 -right-> V6 : Yes, primary view
+Q6 -down-> Q7 : No, next question
+Q7 -right-> V7 : Yes, primary view
+Q7 -down-> Q8 : No, next question
+Q8 -right-> V8 : Yes, primary view
+Q8 -down-> Q9 : No, next question
+Q9 -right-> V9 : Yes, primary view
+Q9 -down-> Clarify : No, terminal
+
+V2 --> Selected
+V3 --> Selected
+V4 --> Selected
+V5 --> Selected
+V6 --> Selected
+V7 --> Selected
+V8 --> Selected
+V9 --> Selected
+Selected -down-> Q10
+Q10 -right-> V10 : Yes, add view
+Q10 -down-> Q11 : No
+V10 --> Q11
+Q11 -right-> V11 : No, add view
+Q11 -down-> QMix : Yes
+V11 --> QMix
+QMix -right-> Split : Yes
+QMix -down-> Q12 : No
+Split --> Q12
+Q12 -right-> AddView : No
+AddView --> Q12 : reassess
+Q12 -down-> Verify : Yes
+Verify -down-> QID
+QID -right-> Gap : No, terminal
+QID -down-> Ready : Yes
+
+note right of Q12
+  Guardrails
+  - One diagram, one primary question
+  - Prefer several coherent views to mixed abstraction
+  - BIAN candidate is not an application, service, database or team
+  - Process, structure and deployment are distinct
+  - Authority is qualified by purpose and lifecycle
+  - Pending and Unverified remain visible
+  - No quantitative tolerance without evidence
+end note
+@enduml

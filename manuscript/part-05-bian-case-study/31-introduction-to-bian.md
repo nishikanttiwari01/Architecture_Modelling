@@ -84,6 +84,14 @@ It is not a complete enterprise design. It does not supply Horizon Bank's legal 
 | Control Record | Organises information used to govern a responsibility instance | What information tracks the responsibility's lifecycle? | One database record or physical schema |
 | Business Object Model | Provides semantic reference concepts | What shared business meaning can inform a mapping? | Horizon Bank's complete logical or physical data model |
 
+Figure FIG-31-02 answers where the BIAN reference boundary ends. It contrasts the reference concepts with one governed Horizon Bank payment example and then separates the physical application, service, database and team questions.
+
+![BIAN concepts and modelling boundaries](../../diagrams/exported/svg/FIG-31-02-bian-concepts-and-modelling-boundaries.svg)
+
+*Figure FIG-31-02. BIAN concepts and modelling boundaries. It distinguishes BIAN reference concepts from Horizon Bank's governed local records and from later physical application, service, database and team decisions.*
+
+The figure is a teaching view, not a reproduction of the complete BIAN metamodel or Service Landscape. Its candidate mapping remains unverified, and none of the three bands is equivalent to another.
+
 The word `domain` occurs in both BIAN and Horizon Bank catalogues. It does not mean the records are interchangeable. `HB-DOM-050 Payments` is a bank-owned business domain used to organise local accountabilities. A BIAN Business Domain is part of BIAN's reference classification. Their relationship must be recorded as a mapping, never inferred from similar names.
 
 ## A Service Domain is a logical responsibility
@@ -229,6 +237,14 @@ Consider a retail customer submitting an outgoing payment in `HB-APP-002 Retail 
 | Critical operation | `HB-CRIT-02 Make a Time-Critical Payment` | Connects the flow to operational resilience |
 | BIAN candidate | `HB-BIAN-02 Payment Responsibility Candidate` | Records that exact 14.0 objects and rationale remain unverified |
 
+Figure FIG-31-01 answers how one payment-initiation outcome can be followed through distinct governed records. The directional verbs show traceability and interaction, while the separate physical-design branch makes later implementation choices visible.
+
+![Part V navigation and traceability](../../diagrams/exported/svg/FIG-31-01-part-v-navigation-and-traceability.svg)
+
+*Figure FIG-31-01. Part V navigation and traceability. It follows one payment-initiation outcome through Horizon Bank's governed business, application, information, control and operating records, while keeping an unverified BIAN candidate and physical design decisions separate.*
+
+The figure stops at initiation and deliberately omits clearing, settlement, accounting and reconciliation detail. It also makes no claim that the BIAN candidate equals a local application, software service, database or team.
+
 The trace does not claim that `HB-BIAN-02` equals `HB-APP-033` or `HB-APP-034`. It identifies where reference assessment is still required. Clearing, settlement, accounting, reconciliation and customer communication extend the trace beyond initiation and are developed in Chapters 41 and 49.
 
 ## Evidence, status and confidence
@@ -283,7 +299,7 @@ BIAN contributes a versioned banking responsibility and semantic reference. Hori
 - [x] The many-to-many implementation principle is explicit.
 - [x] The case-study method uses governed Horizon Bank IDs.
 - [x] Unverified BIAN candidates remain visibly unverified.
-- [ ] `FIG-31-01` source remains deferred until its specification is author-approved.
+- [x] `FIG-31-01` source and SVG export implement the author-approved specification.
 
 ## Key takeaways
 
@@ -316,4 +332,4 @@ For every arrow, write one relationship phrase such as `uses`, `produces`, `is c
 ## Drafting notes
 
 - The prose is catalogue-backed. Exact Horizon Bank Service Domain mappings remain intentionally pending in `bian-mapping-register.md` and must be completed through the Chapter 49 governance method.
-- `FIG-31-01` is registered and specified, but no diagram source may be created before author approval.
+- `FIG-31-01` now has editable source and an SVG export; final diagram approval remains with the author.

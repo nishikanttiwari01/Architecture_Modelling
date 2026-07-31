@@ -1,0 +1,63 @@
+@startuml
+title FIG-51-02. Payment Contract and Event Sequence
+!include ../../styles/part-v-plantuml-style.puml
+hide footbox
+participant "Customer channel" as Channel <<business>>
+participant "HB-APP-033\nPayment Initiation Service" as Init <<application>>
+participant "HB-APP-010\nCustomer Entitlement and\nMandate Service" as Entitlement <<control>>
+participant "HB-APP-018\nName and Sanctions Screening" as Screening <<control>>
+participant "HB-APP-034\nPayment Orchestration" as Orch <<application>>
+participant "HB-APP-035\nPayment Routing and Clearing" as Clearing <<application>>
+participant "External networks\nHB-EXT-004 / HB-EXT-005" as Networks <<external>>
+participant "HB-APP-038\nCorrespondent Banking Management" as Correspondent <<application>>
+participant "HB-APP-036\nSettlement and Nostro Management" as Settlement <<application>>
+participant "HB-APP-056\nFunding and Liquidity Management" as Liquidity <<application>>
+participant "HB-APP-037\nPayment Investigations and Exceptions" as Investigate <<control>>
+
+Channel -> Init : 1 Payment initiation through governed initiation API
+Entitlement -> Orch : 2 HB-INT-015 Payment Entitlement Decision\n(provider -> consumer)
+alt Entitlement denied
+  Orch --> Init : Business rejection; terminate before accepted command
+else Entitlement permits action
+  Screening -> Orch : 3 HB-INT-026 Transaction Sanctions Screening
+  alt Screening referral
+    Orch -> Investigate : Payment held for review
+    Orch --> Init : Held, not accepted
+  else Screening permits release
+    Init -> Orch : 4 HB-INT-036 Accepted Payment Command\npayment reference + idempotency key
+    alt Command duplicate
+      Orch --> Init : Prior acceptance result under HB-CTRL-15\n(no second clearing instruction)
+    else New command
+      alt Immediate business acknowledgement available
+        Orch --> Init : Business acceptance or rejection, not settlement
+      else Acknowledgement unavailable
+        Orch -> Investigate : Acceptance outcome unknown; investigate
+      end
+      Orch -> Clearing : 5 HB-INT-037 Payment Clearing Instruction
+      Clearing -> Networks : 6 HB-INT-105 Cross-Border Financial Message
+      Networks -> Correspondent : 7 governed external message
+      Correspondent -> Networks : 8 HB-INT-065 Correspondent Settlement Instruction
+      Networks -> Settlement : 9 governed correspondent exchange
+      alt Clearing or correspondent timeout
+        Clearing -> Investigate : Unknown outcome; block replay
+        note over Investigate
+          Require HB-REC-012, HB-REC-014 and HB-REC-015
+          before replay or closure.
+        end note
+      else Response received
+        alt Returned or investigation required
+          Correspondent -> Investigate : Returned or investigation open
+        else Settlement outcome known
+          Settlement --> Liquidity : 10 HB-INT-066 Intraday Settlement Position Event
+          Orch --> Channel : Conceptual later status (no HB-INT ID):\nprocessing, rejected, returned, investigation or settled
+        end
+      end
+    end
+  end
+end
+legend bottom
+  Solid arrow = synchronous call or directed exchange
+  Dashed arrow = asynchronous fact or later status
+  Receipt, business acceptance, clearing and settlement are distinct outcomes.
+endlegend
+@enduml

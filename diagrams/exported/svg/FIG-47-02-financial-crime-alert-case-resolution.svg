@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2620" height="1050" viewBox="0 0 2620 1050" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-47-02. Financial-crime alert to case resolution</title>
+  <desc id="desc">FIG-47-02. Financial-crime alert to case resolution</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="1310" y="26" text-anchor="middle" class="title">FIG-47-02. Financial-crime alert to case resolution</text>
+<rect x="80" y="90" width="2500" height="780" rx="4" class="pool"/>
+<rect x="80" y="90" width="2500" height="190" class="lane"/>
+<text x="102" y="161" text-anchor="start" class="poolText">Screening</text>
+<text x="102" y="178" text-anchor="start" class="poolText">and</text>
+<text x="102" y="195" text-anchor="start" class="poolText">monitoring</text>
+<rect x="80" y="280" width="2500" height="330" class="lane"/>
+<text x="102" y="421" text-anchor="start" class="poolText">Financial-</text>
+<text x="102" y="438" text-anchor="start" class="poolText">crime</text>
+<text x="102" y="455" text-anchor="start" class="poolText">operations</text>
+<rect x="80" y="610" width="2500" height="260" class="lane"/>
+<text x="102" y="716" text-anchor="start" class="poolText">Authorised</text>
+<text x="102" y="733" text-anchor="start" class="poolText">compliance</text>
+<text x="102" y="750" text-anchor="start" class="poolText">decision</text>
+<rect x="80" y="920" width="2500" height="90" rx="4" class="pool"/>
+<circle cx="262" cy="157" r="22" class="event"/>
+<rect x="252" y="150" width="20" height="14" class="messageIcon"/>
+<path d="M252 150 L262 158 L272 150" class="iconLine"/>
+<text x="265" y="194" text-anchor="middle" class="small">Screening alert received</text>
+<text x="265" y="210" text-anchor="middle" class="small">(HB-INT-059)</text>
+<circle cx="262" cy="242" r="22" class="event"/>
+<rect x="252" y="235" width="20" height="14" class="messageIcon"/>
+<path d="M252 235 L262 243 L272 235" class="iconLine"/>
+<text x="265" y="280" text-anchor="middle" class="small">Monitoring alert</text>
+<text x="265" y="296" text-anchor="middle" class="small">received (HB-INT-091)</text>
+<polygon points="422,160 454,192 422,224 390,192" class="gateway"/>
+<text x="422" y="197" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="422" y="238" text-anchor="middle" class="small">Alert source</text>
+<rect x="510" y="345" width="210" height="75" rx="10" class="serviceTask"/>
+<text x="615" y="380" text-anchor="middle" class="label">Create or link case in HB-</text>
+<text x="615" y="396" text-anchor="middle" class="label">APP-067</text>
+<rect x="770" y="345" width="190" height="75" rx="10" class="userTask"/>
+<text x="865" y="388" text-anchor="middle" class="label">Prioritise and triage alert</text>
+<polygon points="1042,350 1074,382 1042,414 1010,382" class="gateway"/>
+<text x="1042" y="387" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="1042" y="430" text-anchor="middle" class="small">Case required?</text>
+<rect x="1140" y="320" width="240" height="90" rx="10" class="userTask"/>
+<text x="1260" y="362" text-anchor="middle" class="label">Gather linked party, transaction</text>
+<text x="1260" y="378" text-anchor="middle" class="label">and rule evidence</text>
+<rect x="1440" y="320" width="220" height="90" rx="10" class="userTask"/>
+<text x="1550" y="362" text-anchor="middle" class="label">Investigate and document</text>
+<text x="1550" y="378" text-anchor="middle" class="label">rationale</text>
+<circle cx="1596" cy="411" r="21" class="event nonInterrupting"/>
+<circle cx="1596" cy="411" r="16" class="innerEvent"/>
+<circle cx="1596" cy="411" r="14" class="timerIcon"/>
+<path d="M1596 411 L1596 402 M1596 411 L1604 415" class="timerHand"/>
+<text x="1600" y="442" text-anchor="middle" class="small">Review due date</text>
+<text x="1600" y="458" text-anchor="middle" class="small">reached</text>
+<rect x="1720" y="675" width="230" height="85" rx="10" class="userTask"/>
+<text x="1835" y="714" text-anchor="middle" class="label">Perform authorised compliance</text>
+<text x="1835" y="730" text-anchor="middle" class="label">decision</text>
+<polygon points="2032,685 2064,717 2032,749 2000,717" class="gateway"/>
+<text x="2032" y="722" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2035" y="760" text-anchor="middle" class="small">Action or escalation</text>
+<text x="2035" y="776" text-anchor="middle" class="small">required?</text>
+<polygon points="2172,685 2204,717 2172,749 2140,717" class="gateway"/>
+<text x="2172" y="722" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2175" y="762" text-anchor="middle" class="small">Disclosure applicable</text>
+<text x="2175" y="778" text-anchor="middle" class="small">and authorised?</text>
+<circle cx="2302" cy="712" r="22" class="event"/>
+<circle cx="2302" cy="712" r="17" class="innerEvent"/>
+<rect x="2292" y="705" width="20" height="14" class="messageIcon"/>
+<path d="M2292 705 L2302 713 L2312 705" class="iconLine"/>
+<text x="2305" y="744" text-anchor="middle" class="small">Send jurisdiction-</text>
+<text x="2305" y="760" text-anchor="middle" class="small">specific disclosure</text>
+<rect x="1720" y="480" width="230" height="80" rx="10" class="userTask"/>
+<text x="1835" y="517" text-anchor="middle" class="label">Verify case-to-source trace (HB-</text>
+<text x="1835" y="533" text-anchor="middle" class="label">REC-035)</text>
+<polygon points="2052,488 2084,520 2052,552 2020,520" class="gateway"/>
+<text x="2052" y="525" text-anchor="middle" class="gatewayMarker">X</text>
+<text x="2052" y="568" text-anchor="middle" class="small">Evidence complete?</text>
+<circle cx="2232" cy="482" r="22" class="end"/>
+<text x="2235" y="516" text-anchor="middle" class="small">Alert closed with</text>
+<text x="2235" y="532" text-anchor="middle" class="small">governed rationale</text>
+<circle cx="2332" cy="552" r="22" class="end"/>
+<text x="2338" y="586" text-anchor="middle" class="small">Case closed with</text>
+<text x="2338" y="602" text-anchor="middle" class="small">controlled action</text>
+<circle cx="1702" cy="542" r="22" class="end"/>
+<text x="1700" y="572" text-anchor="middle" class="small">Exception: evidence</text>
+<text x="1700" y="588" text-anchor="middle" class="small">incomplete</text>
+<polygon points="500,520 534,520 545,531 545,578 500,578" class="dataObject"/>
+<path d="M534 520 L534 531 L545 531" class="iconLine"/>
+<text x="522" y="572" text-anchor="middle" class="small">Originating</text>
+<text x="522" y="588" text-anchor="middle" class="small">alert and</text>
+<text x="522" y="604" text-anchor="middle" class="small">rule/model</text>
+<text x="522" y="620" text-anchor="middle" class="small">version</text>
+<polygon points="1160,500 1194,500 1205,511 1205,558 1160,558" class="dataObject"/>
+<path d="M1194 500 L1194 511 L1205 511" class="iconLine"/>
+<text x="1182" y="552" text-anchor="middle" class="small">Source</text>
+<text x="1182" y="568" text-anchor="middle" class="small">party and</text>
+<text x="1182" y="584" text-anchor="middle" class="small">transaction</text>
+<text x="1182" y="600" text-anchor="middle" class="small">references</text>
+<polygon points="1450,500 1484,500 1495,511 1495,558 1450,558" class="dataObject"/>
+<path d="M1484 500 L1484 511 L1495 511" class="iconLine"/>
+<text x="1472" y="568" text-anchor="middle" class="small">Investigation</text>
+<text x="1472" y="584" text-anchor="middle" class="small">evidence</text>
+<polygon points="1900,795 1934,795 1945,806 1945,853 1900,853" class="dataObject"/>
+<path d="M1934 795 L1934 806 L1945 806" class="iconLine"/>
+<text x="1922" y="863" text-anchor="middle" class="small">Disposition</text>
+<text x="1922" y="879" text-anchor="middle" class="small">record</text>
+<path d="M760 510 C760 490 840 490 840 510 L840 548 C840 568 760 568 760 548 Z" class="dataStore"/>
+<path d="M760 510 C760 529 840 529 840 510" class="iconLine"/>
+<text x="800" y="544" text-anchor="middle" class="small">HB-SOR-20</text>
+<text x="800" y="560" text-anchor="middle" class="small">Financial-</text>
+<text x="800" y="576" text-anchor="middle" class="small">Crime and</text>
+<text x="800" y="592" text-anchor="middle" class="small">Fraud Case</text>
+<text x="800" y="608" text-anchor="middle" class="small">Authority</text>
+<rect x="90" y="66" width="116" height="22" rx="3" class="poolBadge"/>
+<text x="100" y="82" text-anchor="start" class="poolText">Horizon Bank</text>
+<text x="102" y="924" text-anchor="start" class="poolText">Applicable</text>
+<text x="102" y="941" text-anchor="start" class="poolText">reporting</text>
+<text x="102" y="958" text-anchor="start" class="poolText">authority</text>
+<text x="102" y="975" text-anchor="start" class="poolText">(jurisdiction-</text>
+<text x="102" y="992" text-anchor="start" class="poolText">specific)</text>
+<path d="M284 157 L390 192" class="flow"/>
+<path d="M284 242 L390 192" class="flow"/>
+<path d="M454 192 L480 192 L480 382 L510 382" class="flow"/>
+<path d="M720 382 L770 382" class="flow"/>
+<path d="M960 382 L1010 382" class="flow"/>
+<path d="M1074 382 L1140 365" class="flow"/>
+<text x="1105" y="357" text-anchor="middle" class="small">[yes]</text>
+<path d="M1042 414 L1042 520 L1720 520" class="flow"/>
+<text x="1200" y="499" text-anchor="middle" class="small">[no: retain triage</text>
+<text x="1200" y="515" text-anchor="middle" class="small">rationale]</text>
+<path d="M1380 365 L1440 365" class="flow"/>
+<path d="M1660 365 L1690 365 L1690 717 L1720 717" class="flow"/>
+<path d="M1950 717 L2000 717" class="flow"/>
+<path d="M2064 700 L2140 700" class="flow"/>
+<text x="2135" y="663" text-anchor="middle" class="small">[yes: record</text>
+<text x="2135" y="679" text-anchor="middle" class="small">restriction,</text>
+<text x="2135" y="695" text-anchor="middle" class="small">review or</text>
+<text x="2135" y="711" text-anchor="middle" class="small">escalation]</text>
+<path d="M2064 735 L2140 735" class="flow"/>
+<path d="M2204 700 L2280 712" class="flow"/>
+<path d="M2172 685 L2172 520 L1950 520" class="flow"/>
+<path d="M2302 690 L2302 450 L1835 450 L1835 480" class="flow"/>
+<path d="M1950 520 L2020 520" class="flow"/>
+<path d="M2084 500 L2210 482" class="flow"/>
+<path d="M2084 540 L2310 552" class="flow"/>
+<path d="M2052 552 L2052 595 L1260 595 L1260 410" class="flow"/>
+<path d="M1596 432 L1702 520" class="flow"/>
+<path d="M2302 734 L2302 920" class="message"/>
+<text x="2420" y="834" text-anchor="middle" class="small">Jurisdiction-specific</text>
+<text x="2420" y="850" text-anchor="middle" class="small">disclosure, if applicable</text>
+</svg>

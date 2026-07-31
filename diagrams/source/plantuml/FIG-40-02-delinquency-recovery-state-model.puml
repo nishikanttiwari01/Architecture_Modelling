@@ -1,0 +1,63 @@
+@startuml
+!include ../../styles/part-v-plantuml-style.puml
+title FIG-40-02. Delinquency to Recovery State Model
+skinparam defaultFontSize 22
+skinparam titleFontSize 30
+skinparam stateFontSize 22
+skinparam ArrowFontSize 20
+skinparam linetype ortho
+left to right direction
+hide empty description
+
+state "HB-SCN-08 Manage Delinquency,\nRestructuring and Recovery" as scenario <<business>> {
+  state "SERVICING" as servicing <<business>> {
+    state "Performing\nHB-APP-027 retains schedule" as performing
+    state "Potential delinquency\ntrigger retained" as potential
+    state "Confirmed arrears\nHB-APP-031 evidence" as arrears
+  }
+  state "COLLECTIONS" as collections <<control>> {
+    state "Treatment in progress\nHB-CTRL-13" as treatment
+    state "Promise monitored" as promise
+    state "Restructuring review" as review
+    state "Restructured and monitored" as restructured
+  }
+  state "RECOVERY" as recovery <<exception>> {
+    state "Recovery referred\nHB-INT-035 offered" as referred
+    state "Workout in progress\nHB-APP-032 owns case" as workout
+    state "Operationally resolved\nHB-REC-011 checked" as resolved
+    state "Closed and retained" as closed
+  }
+}
+
+[*] --> performing : booked
+performing --> potential : governed trigger
+potential --> performing : corrected
+potential --> arrears : arrears confirmed
+arrears --> performing : cured
+arrears --> treatment : select treatment
+treatment --> promise : agree promise
+promise --> performing : promise kept
+promise --> treatment : promise broken
+treatment --> review : consider restructure
+review --> restructured : authorised
+review --> treatment : declined
+restructured --> performing : obligations perform
+restructured --> treatment : repeated arrears
+treatment --> referred : treatment fails
+referred --> workout : HB-INT-035 accepted
+referred --> treatment : not accepted
+workout --> resolved : obligation resolved
+resolved --> closed : evidence complete
+resolved --> workout : closure blocked
+closed --> [*]
+
+state "PARALLEL ACCOUNTING CONSEQUENCES\nnot business lifecycle states" as accounting <<information>> {
+  state "HB-ACC-11\nAllowance changed" as allowance <<information>>
+  state "HB-ACC-12\nWrite-off authorised" as writeoff <<information>>
+  state "HB-ACC-13\nRecovery proceeds received\nHB-INT-041" as proceeds <<information>>
+}
+arrears --> allowance : may trigger assessment
+workout --> writeoff : may authorise; recovery continues
+workout --> proceeds : recovered cash
+proceeds --> resolved : reconcile cash
+@enduml

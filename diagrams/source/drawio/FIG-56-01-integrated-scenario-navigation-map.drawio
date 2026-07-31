@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="FIG-56-01" name="FIG-56-01">
+    <mxGraphModel dx="1440" dy="1008" grid="1" gridSize="4" guides="1" page="1" pageWidth="1440" pageHeight="1008" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="FIG-56-01. Integrated Scenario Navigation Map" style="text;html=1;figtitle=1;align=center;fontSize=24;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="220" y="8" width="1000" height="40" as="geometry"/></mxCell>
+        <mxCell id="legendL" value="LEGEND, LEFT PAGE&#xA;Header = governed scenario(s) | 1 Outcome | 2 Value stream | 3 Process | Application is card 4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#374151;strokeWidth=2;fontSize=14;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="15" y="56" width="669" height="64.5" as="geometry" />
+        </mxCell>
+        <mxCell id="legendR" value="LEGEND, RIGHT PAGE&#xA;4 Application | 5 Authority | 6 Interaction | Footer = control, reconciliation, technology, coverage and chapter | Continue to card 4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#374151;strokeWidth=2;fontSize=14;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="756" y="56" width="669" height="64.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=2;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingTop=4;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="15" y="136" width="669" height="453" as="geometry" />
+        </mxCell>
+        <mxCell id="p1h" value="HB-SCN-01 Establish Retail Customer Relationship&#xA;HB-SCN-04 Open and Fund a Transaction Account&#xA;HB-SCN-09 Execute an Immediate Domestic Payment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="138" width="639" height="91.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c1" value="1 OUTCOME&#xA;Relationship and account established; payment completed or routed to investigation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="230" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c2" value="2 VALUE STREAM&#xA;HB-VS-04&#xA;Execute and Settle Transaction" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="247.5" y="230" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c3" value="3 PROCESS&#xA;HB-PROC-04&#xA;Execute and Settle Payments" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="463.5" y="230" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c4" value="4 APPLICATION&#xA;HB-APP-034&#xA;Payment Orchestration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="463.5" y="350" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c5" value="5 AUTHORITY&#xA;HB-SOR-08&#xA;Payment Instruction and Processing Authority" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECE4F4;strokeColor=#6B4C9A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="247.5" y="350" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c6" value="6 INTERACTION&#xA;HB-INT-064&#xA;Immediate Payment Exchange" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="350" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p1e1" value="CONTROL&#xA;HB-CTRL-15 Payment Duplicate and Idempotency Control" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF0CC;strokeColor=#B36B00;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="458" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p1e2" value="RECONCILIATION&#xA;HB-REC-013 Payment Clearing Submission and Response" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECE4F4;strokeColor=#6B4C9A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="247.5" y="458" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p1e3" value="TECHNOLOGY&#xA;HB-TECH-009 Payments Processing Classification" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#5F6368;dashed=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="463.5" y="458" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p1ref" value="HB-COV-002; HB-COV-004; HB-COV-010. Reject or investigate: Chapter 41" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2.5;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="556" width="639" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=2;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingTop=4;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="15" y="596" width="669" height="453" as="geometry" />
+        </mxCell>
+        <mxCell id="p2h" value="HB-SCN-03 Issue and Settle Trade Instrument" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="599" width="639" height="91.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p2c1" value="1 OUTCOME&#xA;Instrument resolved, closed or sent to discrepancy repair" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="690" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p2c2" value="2 VALUE STREAM&#xA;HB-VS-10&#xA;Provide and Manage Trade Finance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="247.5" y="690" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p2c3" value="3 PROCESS&#xA;HB-PROC-06&#xA;Originate and Service Trade Finance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="463.5" y="690" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p2c4" value="4 APPLICATION&#xA;HB-APP-048&#xA;Trade Finance Processing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="463.5" y="810" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p2c5" value="5 AUTHORITY&#xA;HB-SOR-13&#xA;Trade Finance Instrument Authority" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECE4F4;strokeColor=#6B4C9A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="247.5" y="810" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p2c6" value="6 INTERACTION&#xA;HB-INT-073&#xA;Trade Finance Network Message" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="810" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p2e1" value="CONTROL&#xA;HB-CTRL-21 Trade Instrument Authority and Limit Control" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF0CC;strokeColor=#B36B00;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="918" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p2e2" value="RECONCILIATION&#xA;HB-REC-021 Trade-Finance Contingent Obligation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECE4F4;strokeColor=#6B4C9A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="247.5" y="918" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p2e3" value="TECHNOLOGY&#xA;HB-TECH-014 Trade Finance Classification" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#5F6368;dashed=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="463.5" y="918" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p2ref" value="Detail: HB-COV-014; Chapter 43" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#374151;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="1016" width="639" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=2;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingTop=4;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="756" y="136" width="669" height="453" as="geometry" />
+        </mxCell>
+        <mxCell id="p3h" value="HB-SCN-13 Advise and Execute an Investment&#xA;HB-SCN-14 Safekeep Securities and Process a Corporate Action" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="138" width="639" height="91.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p3c1" value="1 OUTCOME&#xA;Entitlement evidenced or sent to mismatch repair" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="230" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p3c2" value="2 VALUE STREAM&#xA;HB-VS-06&#xA;Safeguard and Service Assets" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="988.5" y="230" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p3c3" value="3 PROCESS&#xA;HB-PROC-10&#xA;Safeguard and Service Securities" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1204.5" y="230" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p3c4" value="4 APPLICATION&#xA;HB-APP-053&#xA;Corporate Actions and Asset Servicing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1204.5" y="350" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p3c5" value="5 AUTHORITY&#xA;HB-SOR-17&#xA;Corporate Action and Entitlement Authority" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECE4F4;strokeColor=#6B4C9A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="988.5" y="350" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p3c6" value="6 INTERACTION&#xA;HB-INT-077&#xA;Corporate Action Exchange" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="350" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p3e1" value="CONTROL&#xA;HB-CTRL-24 Corporate Action Entitlement and Election Control" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF0CC;strokeColor=#B36B00;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="458" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p3e2" value="RECONCILIATION&#xA;HB-REC-026 Corporate Action and Entitlement" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECE4F4;strokeColor=#6B4C9A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="988.5" y="458" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p3e3" value="TECHNOLOGY&#xA;HB-TECH-016 Securities, Custody and Asset Servicing Classification" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#5F6368;dashed=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1204.5" y="458" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p3ref" value="Detail: HB-COV-015; HB-COV-016; Chapter 44" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#374151;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="556" width="639" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=2;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingTop=4;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="756" y="596" width="669" height="453" as="geometry" />
+        </mxCell>
+        <mxCell id="p4h" value="HB-SCN-16 Close the Books and Submit a Regulatory Return&#xA;HB-SCN-19 Recover Payment Service after Cyber Disruption" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;strokeWidth=2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="599" width="639" height="91.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p4c1" value="1 OUTCOME&#xA;Reporting or recovery evidence accepted or sent to repair" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="690" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p4c2" value="2 VALUE STREAM&#xA;HB-VS-09&#xA;Record, Reconcile and Report" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="988.5" y="690" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p4c3" value="3 PROCESS&#xA;HB-PROC-05&#xA;Record, Reconcile and Report" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E7F5;strokeColor=#1F4E79;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1204.5" y="690" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p4c4" value="4 APPLICATION&#xA;HB-APP-090&#xA;Resilience Orchestration and Recovery" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1204.5" y="810" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p4c5" value="5 AUTHORITY&#xA;HB-SOR-24&#xA;Regulatory Return Authority" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECE4F4;strokeColor=#6B4C9A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="988.5" y="810" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p4c6" value="6 INTERACTION&#xA;HB-INT-099&#xA;Recovery Workflow Handoff" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="810" width="205.5" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="p4e1" value="CONTROL&#xA;HB-CTRL-40 Backup, Restore and Recovery Test" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF0CC;strokeColor=#B36B00;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="918" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p4e2" value="RECONCILIATION&#xA;HB-REC-033 Regulatory Report to Governed Source" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECE4F4;strokeColor=#6B4C9A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="988.5" y="918" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p4e3" value="TECHNOLOGY&#xA;HB-TECH-030 Backup, Recovery and Continuity Services Classification" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#5F6368;dashed=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1204.5" y="918" width="205.5" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="p4ref" value="Detail: HB-COV-018; HB-COV-023; HB-COV-024; Chapters 46, 52" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#374151;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="771" y="1016" width="639" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;lx=161;ly=151;" edge="1" parent="1" source="p1c1" target="p1c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;lx=306;ly=151;" edge="1" parent="1" source="p1c2" target="p1c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="Continue to card 4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;lx=378;ly=192;" edge="1" parent="1" source="p1c3" target="p1c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;lx=306;ly=231;" edge="1" parent="1" source="p1c4" target="p1c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;lx=161;ly=231;" edge="1" parent="1" source="p1c5" target="p1c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p2c1" target="p2c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p2c2" target="p2c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="Continue to card 4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p2c3" target="p2c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p2c4" target="p2c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p2c5" target="p2c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p3c1" target="p3c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p3c2" target="p3c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" value="Continue to card 4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p3c3" target="p3c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p3c4" target="p3c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p3c5" target="p3c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e41" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p4c1" target="p4c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e42" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p4c2" target="p4c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e43" value="Continue to card 4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p4c3" target="p4c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e44" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p4c4" target="p4c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeColor=#374151;fontSize=12;" edge="1" parent="1" source="p4c5" target="p4c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

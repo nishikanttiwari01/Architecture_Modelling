@@ -1,0 +1,64 @@
+@startuml
+title FIG-50-01. Evidence-Led Service-Boundary Decision Model
+!include ../../styles/part-v-plantuml-style.puml
+skinparam activity {
+  BackgroundColor #D9E7F5
+  BorderColor #1F4E79
+  DiamondBackgroundColor #FFF0CC
+  DiamondBorderColor #B36B00
+}
+
+start
+:Governed responsibility and scenario\nAuthoritative business state\nAccountable owner; <<business>>
+:Assess legacy constraints and commercial constraints\ncontract lock-in, vendor boundaries, change windows, skills and exit cost; <<control>>
+note right
+  Guardrail:
+  A BIAN Service Domain candidate, logical application,
+  software service, deployment unit and team are different boundaries.
+  HB-BIAN-02 is Pending / Unverified.
+  HB-APP-033 through HB-APP-039 are logical applications, not microservices.
+end note
+if (Business purpose and lifecycle coherent?) then (Yes)
+  if (Must an invariant hold immediately?) then (Yes)
+    :Keep together or use a modular boundary\nin one deployable application; <<application>>
+  else (No)
+    if (Authority, access or control needs differ materially?) then (Yes)
+      :Separate logical responsibilities; <<application>>
+    else (No)
+      if (Independent change is valuable and contractable?) then (Yes)
+        if (Independent workload, latency or scale evidenced?) then (Yes)
+          if (Can the boundary fail and recover independently?) then (Yes)
+            if (Can transition preserve one authority?) then (Yes)
+              :Separate deployment units; <<application>>
+            else (No)
+              :Temporary split requires one writer of record,\nreconciliation and an exit condition; <<control>>
+              :Modular boundary in one deployable application; <<application>>
+            endif
+          else (No)
+            :Cannot recover independently;\nreject separate deployment; <<exception>>
+            :Several logical applications on one platform; <<application>>
+          endif
+        else (Not evidenced)
+          :Insufficient evidence: return to discovery or measurement,\ncollect workload, latency, failure and recovery evidence, then reassess; <<exception>>
+          :Do not authorise a separate boundary until evidence is sufficient; <<control>>
+        endif
+      else (No)
+        :Retain and encapsulate; <<application>>
+      endif
+    endif
+  endif
+else (No)
+  :Insufficient evidence: return to discovery, clarify purpose, lifecycle and authority, then reassess; <<exception>>
+  :Keep together while the evidence gap remains; <<application>>
+endif
+
+:Validate normal, duplicate, timeout, partial failure,\nrecovery and transition/coexistence paths; <<control>>
+if (Shared authoritative writes?) then (Yes)
+  :Return to keep-together or modular alternatives; <<exception>>
+else (No)
+  :Check HB-ORG-121 Product Owner Role\nHB-ORG-122 Data Owner Role\nHB-ORG-123 Application Service Owner Role\nHB-ORG-124 Control Owner Role; <<business>>
+endif
+:Compare alternatives:\nKeep together | Separate logical responsibilities\nModular boundary in one deployable application\nSeparate deployment units | Several logical applications on one platform\nRetain and encapsulate; <<external>>
+:Record decision, consequences, measures\nand re-evaluation trigger; <<control>>
+stop
+@enduml

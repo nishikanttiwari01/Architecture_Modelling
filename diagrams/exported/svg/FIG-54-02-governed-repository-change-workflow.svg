@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2880" height="1640" viewBox="0 0 2880 1640" role="img" aria-labelledby="title desc">
+  <title id="title">FIG-54-02. Governed repository change workflow</title>
+  <desc id="desc">FIG-54-02. Governed repository change workflow</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/></marker>
+    <marker id="msgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff" stroke="#6941c6" stroke-width="1.5"/></marker>
+    <style>
+      .pool { fill:#ffffff; stroke:#222; stroke-width:1.5; }
+      .lane { fill:#f7f8fa; stroke:#667085; stroke-width:1; }
+      .task { fill:#eef4ff; stroke:#175cd3; stroke-width:1.4; }
+      .userTask { fill:#eef4ff; stroke:#175cd3; stroke-width:1.7; }
+      .serviceTask { fill:#ecfdf3; stroke:#027a48; stroke-width:1.7; }
+      .sendTask { fill:#f4ebff; stroke:#6941c6; stroke-width:1.7; }
+      .subProcess { fill:#f8fafc; stroke:#475467; stroke-width:1.8; }
+      .dataObject, .dataStore { fill:#f4ebff; stroke:#6941c6; stroke-width:1.4; }
+      .event { fill:#ffffff; stroke:#222; stroke-width:2; }
+      .innerEvent { fill:none; stroke:#222; stroke-width:1.2; }
+      .end { fill:#ffffff; stroke:#222; stroke-width:4; }
+      .gateway { fill:#fff7e6; stroke:#b54708; stroke-width:1.5; }
+      .flow { stroke:#222; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .message { stroke:#6941c6; stroke-width:1.7; stroke-dasharray:7 5; fill:none; marker-end:url(#msgArrow); }
+      .association { stroke:#667085; stroke-width:1.2; stroke-dasharray:3 4; fill:none; }
+      .label { font: 15px Arial, sans-serif; fill:#111827; }
+      .small { font: 13px Arial, sans-serif; fill:#344054; }
+      .title { font: bold 18px Arial, sans-serif; fill:#111827; }
+      .poolText { font: bold 14px Arial, sans-serif; fill:#111827; }
+      .labelBadge, .poolBadge, .markerBadge { fill:#ffffff; stroke:#667085; stroke-width:1; }
+      .gatewayMarker { font: 16px Arial, sans-serif; fill:#111827; }
+      .eventMarker, .eventMarkerCircle { fill:none; stroke:#111827; stroke-width:1.3; }
+      .parallelMarker { fill:none; stroke:#111827; stroke-width:5; }
+      .errorIcon { fill:#ffffff; stroke:#b42318; stroke-width:1.5; }
+      .nonInterrupting { stroke-dasharray:4 3; }
+      .messageIcon { fill:#ffffff; stroke:#111827; stroke-width:1.2; }
+      .iconLine, .timerHand, .timerIcon { fill:none; stroke:#111827; stroke-width:1.2; }
+    </style>
+  </defs>
+  <text x="1440" y="26" text-anchor="middle" class="title">FIG-54-02. Governed repository change workflow</text>
+<rect x="40" y="60" width="2800" height="1410" rx="4" class="pool"/>
+<rect x="1050" y="1500" width="750" height="100" rx="4" class="pool"/>
+<rect x="70" y="60" width="2770" height="230" class="lane"/>
+<text x="92" y="168" text-anchor="start" class="poolText">Proposer</text>
+<rect x="70" y="290" width="2770" height="230" class="lane"/>
+<text x="92" y="390" text-anchor="start" class="poolText">Repository</text>
+<text x="92" y="406" text-anchor="start" class="poolText">steward</text>
+<rect x="70" y="520" width="2770" height="230" class="lane"/>
+<text x="92" y="620" text-anchor="start" class="poolText">Concern</text>
+<text x="92" y="636" text-anchor="start" class="poolText">reviewers</text>
+<rect x="70" y="750" width="2770" height="230" class="lane"/>
+<text x="92" y="841" text-anchor="start" class="poolText">Authorised</text>
+<text x="92" y="858" text-anchor="start" class="poolText">decision</text>
+<text x="92" y="875" text-anchor="start" class="poolText">owner</text>
+<rect x="70" y="980" width="2770" height="490" class="lane"/>
+<text x="92" y="1210" text-anchor="start" class="poolText">Delivery and</text>
+<text x="92" y="1226" text-anchor="start" class="poolText">verification</text>
+<circle cx="138" cy="153" r="18" class="event"/>
+<rect x="128" y="146" width="20" height="14" class="messageIcon"/>
+<path d="M128 146 L138 154 L148 146" class="iconLine"/>
+<rect x="190" y="110" width="190" height="80" rx="10" class="userTask"/>
+<text x="285" y="147" text-anchor="middle" class="label">State decision, reason,</text>
+<text x="285" y="163" text-anchor="middle" class="label">scope and affected IDs</text>
+<rect x="420" y="110" width="190" height="80" rx="10" class="userTask"/>
+<text x="515" y="147" text-anchor="middle" class="label">Analyse inbound and</text>
+<text x="515" y="163" text-anchor="middle" class="label">outbound impacts</text>
+<rect x="650" y="110" width="190" height="80" rx="10" class="userTask"/>
+<text x="745" y="147" text-anchor="middle" class="label">Gather evidence and</text>
+<text x="745" y="163" text-anchor="middle" class="label">alternatives</text>
+<rect x="880" y="350" width="230" height="85" rx="10" class="serviceTask"/>
+<text x="995" y="390" text-anchor="middle" class="label">Validate schema, IDs, controlled</text>
+<text x="995" y="406" text-anchor="middle" class="label">values and references</text>
+<polygon points="1175,368 1200,393 1175,418 1150,393" class="gateway"/>
+<text x="1175" y="398" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1260" y="580" width="210" height="80" rx="10" class="userTask"/>
+<text x="1365" y="625" text-anchor="middle" class="label">Review relevant concerns</text>
+<polygon points="1535,595 1560,620 1535,645 1510,620" class="gateway"/>
+<text x="1535" y="625" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="1610" y="570" width="190" height="80" rx="10" class="userTask"/>
+<text x="1705" y="615" text-anchor="middle" class="label">Resolve findings</text>
+<rect x="1650" y="810" width="210" height="80" rx="10" class="userTask"/>
+<text x="1755" y="855" text-anchor="middle" class="label">Make authorised decision</text>
+<polygon points="1925,825 1950,850 1925,875 1900,850" class="gateway"/>
+<text x="1925" y="855" text-anchor="middle" class="gatewayMarker">X</text>
+<circle cx="2038" cy="793" r="18" class="end"/>
+<circle cx="2038" cy="918" r="18" class="end"/>
+<rect x="2050" y="1030" width="190" height="80" rx="10" class="userTask"/>
+<text x="2145" y="1075" text-anchor="middle" class="label">Implement accepted change</text>
+<rect x="2280" y="1030" width="220" height="80" rx="10" class="userTask"/>
+<text x="2390" y="1067" text-anchor="middle" class="label">Verify implementation against</text>
+<text x="2390" y="1083" text-anchor="middle" class="label">decision</text>
+<polygon points="2565,1045 2590,1070 2565,1095 2540,1070" class="gateway"/>
+<text x="2565" y="1075" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="2600" y="1160" width="190" height="80" rx="10" class="serviceTask"/>
+<text x="2695" y="1205" text-anchor="middle" class="label">Run publication checks</text>
+<polygon points="2575,1280 2600,1305 2575,1330 2550,1305" class="gateway"/>
+<text x="2575" y="1310" text-anchor="middle" class="gatewayMarker">X</text>
+<rect x="2640" y="1260" width="190" height="80" rx="10" class="userTask"/>
+<text x="2735" y="1297" text-anchor="middle" class="label">Repair publication defect</text>
+<text x="2735" y="1313" text-anchor="middle" class="label">and prepare fresh evidence</text>
+<rect x="2380" y="1160" width="190" height="80" rx="10" class="userTask"/>
+<text x="2475" y="1197" text-anchor="middle" class="label">Publish governed records</text>
+<text x="2475" y="1213" text-anchor="middle" class="label">and views</text>
+<circle cx="2308" cy="1200" r="18" class="event"/>
+<circle cx="2308" cy="1200" r="13" class="innerEvent"/>
+<circle cx="2068" cy="1188" r="18" class="event"/>
+<circle cx="2068" cy="1188" r="13" class="innerEvent"/>
+<circle cx="2068" cy="1188" r="11" class="timerIcon"/>
+<path d="M2068 1188 L2068 1179 M2068 1188 L2076 1192" class="timerHand"/>
+<circle cx="1968" cy="1188" r="18" class="event"/>
+<circle cx="1968" cy="1188" r="13" class="innerEvent"/>
+<rect x="1700" y="1145" width="220" height="80" rx="10" class="userTask"/>
+<text x="1810" y="1182" text-anchor="middle" class="label">Perform event-driven or</text>
+<text x="1810" y="1198" text-anchor="middle" class="label">scheduled review</text>
+<polygon points="1625,1160 1650,1185 1625,1210 1600,1185" class="gateway"/>
+<text x="1625" y="1190" text-anchor="middle" class="gatewayMarker">X</text>
+<circle cx="1468" cy="1188" r="18" class="end"/>
+<rect x="50" y="36" width="308" height="22" rx="3" class="poolBadge"/>
+<text x="60" y="44" text-anchor="start" class="poolText">Horizon Bank</text>
+<text x="60" y="60" text-anchor="start" class="poolText">architecture governance</text>
+<text x="1072" y="1534" text-anchor="start" class="poolText">Version-control</text>
+<text x="1072" y="1552" text-anchor="start" class="poolText">repository</text>
+<path d="M2390 1110 L1425 1340" class="message"/>
+<path d="M1425 1340 L2695 1240" class="message"/>
+<path d="M156 153 L190 150" class="flow"/>
+<path d="M380 150 L420 150" class="flow"/>
+<path d="M610 150 L650 150" class="flow"/>
+<path d="M745 190 L995 350" class="flow"/>
+<path d="M1110 393 L1150 393" class="flow"/>
+<path d="M1175 418 L1365 580" class="flow"/>
+<path d="M1470 620 L1510 620" class="flow"/>
+<path d="M1560 620 L1610 610" class="flow"/>
+<path d="M1535 645 L1755 810" class="flow"/>
+<path d="M1860 850 L1900 850" class="flow"/>
+<path d="M1925 875 L2145 1030" class="flow"/>
+<path d="M1950 850 L2038 811" class="flow"/>
+<path d="M1925 875 L2038 900" class="flow"/>
+<path d="M2240 1070 L2280 1070" class="flow"/>
+<path d="M2500 1070 L2540 1070" class="flow"/>
+<path d="M2565 1095 L2695 1160" class="flow"/>
+<path d="M2695 1240 L2575 1280" class="flow"/>
+<path d="M2550 1305 L2475 1240" class="flow"/>
+<path d="M2600 1305 L2640 1300" class="flow"/>
+<path d="M2735 1260 L2735 1240" class="flow"/>
+<path d="M2380 1200 L2326 1200" class="flow"/>
+<path d="M2290 1200 L2086 1188" class="flow"/>
+<path d="M2290 1200 L1986 1188" class="flow"/>
+<path d="M2050 1188 L1920 1185" class="flow"/>
+<path d="M1950 1188 L1920 1185" class="flow"/>
+<path d="M1700 1185 L1650 1185" class="flow"/>
+<path d="M1600 1185 L1486 1188" class="flow"/>
+</svg>
