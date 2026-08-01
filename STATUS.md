@@ -37,18 +37,18 @@
 | 16 | Modelling Software Structure | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; FIG-16-01 at Review; DEC-024 Proposed |
 | 17 | Modelling User and System Interaction | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; FIG-17-01 at Review; DEC-025 Proposed |
 | 18 | Modelling Integration and Runtime Behaviour | Ready for Author Approval | 100 | 100 | 20 | 100 | 100 | Author review; approve `FIG-18-01` specification and accept `DEC-026`, then produce figure |
-| 19 | Modelling Data Architecture | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 20 | Modelling Infrastructure and Deployment | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 21 | Modelling Security Architecture | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 22 | Modelling Transformation and Migration | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 23 | Modelling Decisions and Business Rules | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 24 | Discovery and Problem Definition | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 25 | Requirements and Analysis | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review of chapter, `FIG-25-01` and `DEC-027` |
-| 26 | Solution Design | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 27 | Detailed Design and Implementation | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 28 | Architecture Review | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 29 | Operations and Support | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 30 | Change and Migration | Planned | 0 | 0 | 0 | 0 | 0 | — |
+| 19 | Modelling Data Architecture | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-19-01` at Review; accept or revise `DEC-027` |
+| 20 | Modelling Infrastructure and Deployment | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-20-01` at Review; accept or revise `DEC-028` |
+| 21 | Modelling Security Architecture | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-21-01` at Review; accept or revise `DEC-029` |
+| 22 | Modelling Transformation and Migration | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-22-01` at Review; accept or revise `DEC-030` |
+| 23 | Modelling Decisions and Business Rules | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-23-01` at Review; accept or revise `DEC-031` |
+| 24 | Discovery and Problem Definition | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; corrected page-width, separate-node, labelled `FIG-24-01` at Review; accept or revise `DEC-032` |
+| 25 | Requirements and Analysis | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-25-01` at Review; accept or revise `DEC-033` |
+| 26 | Solution Design | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; corrected `FIG-26-01` at Review; accept or revise `DEC-034` |
+| 27 | Detailed Design and Implementation | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; regenerated `FIG-27-01` at Review; accept or revise `DEC-035` |
+| 28 | Architecture Review | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-28-01` at Review; accept or revise `DEC-036` |
+| 29 | Operations and Support | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-29-01` at Review; accept or revise `DEC-037` |
+| 30 | Change and Migration | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; `FIG-30-01` at Review; accept or revise `DEC-038` |
 | 31 | BIAN Essentials and the Case-Study Method | Under Review | 100 | 100 | 100 | 80 | 100 | Author review; all figures produced, rendered and integrated; register status `Review`; see `reviews/part-05/part-v-diagram-review.md` |
 | 32 | How a Full-Service Bank Works | Under Review | 100 | 100 | 100 | 80 | 100 | Author review; all figures produced, rendered and integrated; register status `Review`; see `reviews/part-05/part-v-diagram-review.md` |
 | 33 | Enterprise Business Architecture of Horizon Bank | Under Review | 100 | 100 | 100 | 80 | 100 | Author review; all figures produced, rendered and integrated; register status `Review`; see `reviews/part-05/part-v-diagram-review.md` |
@@ -107,6 +107,35 @@
 
 ## Current recommended next task
 
+Chapter 31, **Introduction to BIAN**, is the current recommended author-review task. Its prose, sources and four reviews are complete. The initial 1656 by 1009 `FIG-31-01` render was replaced under the author-authorised correction recorded on 2026-07-11. The corrected 700 by 581 compact landscape passed native and intended-width inspection and fresh repository validation. The figure remains at `Review`, never `Approved`, and `DEC-039` remains `Proposed`.
+
+Chapter 22, **Modelling Transformation and Migration**, is `Ready for Author Approval`.
+It covers current, transition and target states, gaps, dependencies, roadmaps, migration
+waves, cutover, decommissioning, benefits and risks. `FIG-22-01` is specified, rendered,
+visually reviewed and integrated at `Review`, not `Approved`. `DEC-030` remains
+`Proposed`. Technical, beginner, consistency, final and quality-gate evidence was last
+reviewed on 2026-07-11. The next action is author review of Chapter 22 and `FIG-22-01`,
+plus any author decision on `DEC-030`.
+
+Chapter 21, **Modelling Security Architecture**, remains `Ready for Author Approval`.
+Its security-view selection guide, `FIG-21-01`, remains at `Review`, and `DEC-029`
+remains `Proposed`. Its review evidence was completed on 2026-07-11.
+
+Chapter 20, **Modelling Infrastructure and Deployment**, is `Ready for Author Approval`.
+It covers runtime placement, network topology, cloud services, Kubernetes, environment
+differences, availability, recovery and operational ownership. `FIG-20-01` is specified,
+rendered, integrated and at `Review`, not `Approved`. `DEC-028` remains `Proposed`.
+Technical, beginner, consistency, final and quality-gate evidence was last reviewed on
+2026-07-11 under the Chapter 20 review paths.
+
+Chapter 19, **Modelling Data Architecture**, is `Ready for Author Approval`. The chapter
+has been fully drafted as a Part III selection chapter for choosing between conceptual,
+logical and physical data views, ERDs, DFDs, lineage views, ownership matrices,
+lifecycle views and master/reference data catalogues. `FIG-19-01` is registered and
+specified, rendered, visually reviewed and integrated at `Review`. `DEC-027` remains
+`Proposed`. The next action is author review of Chapter 19 and `FIG-19-01`, plus any
+author decision on `DEC-027`.
+
 Chapter 18, **Modelling Integration and Runtime Behaviour**, is `Ready for Author Approval`. The chapter has been fully drafted as a Part III selection chapter for choosing between integration context views, API interaction views, message-flow views, UML sequence diagrams, C4 dynamic diagrams, event-flow views, queue and asynchronous processing views, error and retry views, interface catalogues and data-flow views. `FIG-18-01` is registered and specified, with source/export deferred pending author approval of the specification. `DEC-026` remains `Proposed`. The next action is author review of Chapter 18, author review of the `FIG-18-01` specification, and any author decision on `DEC-026`.
 
 Chapter 17, **Modelling User and System Interaction**, is `Ready for Author Approval`. The chapter has been fully drafted as a Part III selection chapter for choosing between use case diagrams, user journeys, service blueprints, wireframes, screen flows, UML sequence diagrams, C4 dynamic views, BPMN collaborations, activity diagrams, state machines and API interaction views. `FIG-17-01` is registered, specified, rendered and integrated in the chapter at `Review`, not `Approved`. `DEC-025` remains `Proposed`. The next action is author review of Chapter 17, author review of `FIG-17-01`, and any author decision on `DEC-025`.
@@ -120,3 +149,39 @@ Chapter 14, **Modelling Business Strategy and Capabilities**, remains `Revision 
 Chapter 13, **Other Useful Modelling Approaches**, remains `Ready for Author Approval` with final quality score 9.0. Its six figures remain at `Review`, with explicit author decisions still open for chapter and figure approval, native Draw.io graphical-open and export-fidelity comparison (`DEC-021`), and final book-page layout placement of wider landscape figures (`DEC-014`).
 
 Last updated: 2026-07-20 (Chapters 31 to 56 are `Under Review` after catalogue-backed drafting and final technical, beginner, consistency and source reviews. No Part V chapter is `Ready for Author Approval` or `Approved`; author review, BIAN evidence resolution and author-gated diagram work remain.)
+
+Chapter 23, **Modelling Decisions and Business Rules**, is `Ready for Author Approval`. It separates policy, rule, decision, logic, result and process action, and selects among tables, trees, DRDs, BPMN, ADRs and trade-off matrices. Its worked table declares a `Unique` hit policy and explicit unknown-input handling; the exercise supplies representative rules, governance and boundary tests. `FIG-23-01` is specified, rendered and visually reviewed at `Review`. Four review passes and the quality gate completed on 2026-07-11.
+
+The Part III consistency implementation pass completed on 2026-07-11. Chapters 14 to
+23, their gates and reviews, controlled examples, terminology, transitions,
+cross-references and figure conventions were checked together. The review is recorded
+in `reviews/consistency-review/part-03-review-2026-07-11.md`. The pass corrected the
+Simple Online Store naming control and did not change chapter or diagram approval
+states. The author-gated Chapter 14 and Chapter 18 figure work remains deferred.
+
+Chapter 27, **Detailed Design and Implementation**, is `Ready for Author Approval`. It refines solution intent into responsibilities, API and event contracts, physical data structures, implementable controls, deployment, configuration, observability, tests and repository evidence. `FIG-27-01` is specified, rendered, visually reviewed and integrated at `Review`, not `Approved`. `DEC-035` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-11.
+
+Chapter 28, **Architecture Review**, is `Ready for Author Approval`. It presents review as an evidence-led, iterative decision practice covering preparation, stakeholder concerns, quality attributes, findings, outcomes and follow-up. The corrected compact `FIG-28-01` is specified, rendered at 759 by 603 pixels in PNG, visually reviewed and integrated at `Review`, not `Approved`. `DEC-036` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-11.
+
+Chapter 29, **Operations and Support**, is `Ready for Author Approval`. It connects operational readiness, ownership, observability, service objectives, response, recovery, reconciliation and support learning back to architecture change. `FIG-29-01` is specified and rendered at `Review`, not `Approved`. `DEC-037` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-11.
+
+Chapter 30, **Change and Migration**, is `Ready for Author Approval`. It turns change
+triggers into governed transition states, waves, data migration, cutover, fallback,
+decommissioning and benefit feedback without presenting roadmaps as guarantees or the
+lifecycle as a mandatory waterfall. `FIG-30-01` is at `Review`, not `Approved`.
+`DEC-038` remains `Proposed`. Four review passes and the quality gate completed on
+2026-07-11.
+
+Chapter 31, **Introduction to BIAN**, is `Ready for Author Approval`. It introduces Service Landscape 14.0, its logical reference concepts and the choices BIAN does not prescribe. Corrected `FIG-31-01` is a 700 by 581 compact landscape at `Review`, not `Approved`. `DEC-039` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-11.
+
+Chapter 32, **How BIAN Relates to Other Modelling Techniques**, is `Ready for Author Approval`. It teaches qualified many-to-many mappings across ArchiMate, BPMN, C4, UML, data, DMN, domain, event and deployment models. After an author-authorised semantic and readability correction, `FIG-32-01` was regenerated natively at 699 by 468 pixels with text of at least 11 pixels and remains at `Review`, not `Approved`. `DEC-040` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-11.
+
+Chapter 33, **Defining the Full Banking Operating Model**, is `Ready for Author Approval`. It connects outcomes, value streams, capabilities, processes, candidate BIAN responsibilities, organisation, roles, information, applications, technology, controls and measures through a governed model set. `FIG-33-01` remains at `Review`, not `Approved`. `DEC-041` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-11.
+
+Chapter 34, **Complete Bank Business Process Architecture**, is `Ready for Author Approval`. It establishes a full-bank process catalogue, hierarchy, classifications, ownership, controls, measures, exception handling and repository governance while keeping local processes distinct from BIAN Business Scenarios and Service Domains. `FIG-34-01` remains at `Review`, not `Approved`. `DEC-042` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-12.
+
+Chapter 35, **Modelling Bank Value Streams with BIAN**, is `Ready for Author Approval`. It defines a full-bank value-stream portfolio and detailed customer-acquisition cross-map while keeping stakeholder value, capabilities, processes, journeys and candidate BIAN responsibilities distinct. `FIG-35-01` remains at `Review`, not `Approved`. `DEC-043` remains `Proposed`. Four review passes and the quality gate completed on 2026-07-12.
+
+Chapter 36, **Creating BIAN-Aligned Business Scenarios**, is `Ready for Author Approval`. It defines a reusable event-first method for candidate BIAN interactions and complementary human, process, decision and implementation views. `FIG-36-01` remains at `Review`; `DEC-044` remains `Proposed`. Four reviews and the gate completed on 2026-07-12.
+
+Last updated: 2026-07-12 (Chapter 36 completed)

@@ -1,4 +1,4 @@
-# Architecture and Editorial Decision Log
+﻿# Architecture and Editorial Decision Log
 
 Use the format below for all material decisions. Do not delete superseded decisions; mark their status and link the replacement.
 
@@ -280,6 +280,217 @@ Use the format below for all material decisions. Do not delete superseded decisi
 - **Consequences:** Chapter 18 has one original registered figure specification, `FIG-18-01`, with source and export deferred pending author approval. The chapter includes a complete manuscript selection table and worked examples so it remains readable before the figure is produced. Any further Chapter 18 figure requires separate author direction and the normal diagram workflow.
 - **Related chapters/files:** Chapter 18, Chapter 4, Chapter 5, Chapter 6, Chapter 10, Chapter 17, Chapter 19, `DIAGRAM_REGISTER.md`, `diagrams/specifications/FIG-18-01-choosing-the-right-integration-runtime-behaviour-view.md`, `research/uml/omg-uml-2.5.1.md`, `research/c4/c4-model-official.md`, `research/bpmn/omg-bpmn-2.0.2.md`, `research/domain-event/cloudevents-1.0.2.md`, `research/domain-event/asyncapi-3.1.0.md`.
 - **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-027: Scope Chapter 19 as data architecture view selection
+
+- **Status:** Proposed
+- **Date:** 2026-07-10
+- **Decision:** Write Chapter 19, Modelling Data Architecture, as a selection-and-combination chapter that helps readers choose between conceptual, logical and physical data views, ERDs, DFDs, lineage views, ownership matrices, lifecycle views and master/reference data catalogues. Reuse Chapter 8 data-modelling foundations rather than re-teaching each technique, and specify one original PlantUML selection guide, `FIG-19-01`.
+- **Context:** Part III helps readers choose diagrams by architecture need. Chapter 8 already explains data-modelling levels, ERDs, DFDs, lineage and lifecycle. Chapter 18 covers runtime integration, while Chapter 20 will cover infrastructure and deployment. Chapter 19 must connect structure, movement and governance without mixing those concerns or duplicating the surrounding chapters.
+- **Alternatives considered:** Re-teach Chapter 8 in full; use only a manuscript table; create diagram source before author approval; combine structure, movement, governance and infrastructure on one diagram.
+- **Reason:** A selection chapter gives beginners a clear route from question to view and shows how focused models work together. The manuscript table contains detailed guidance, while the planned figure provides a compact first filter. Deferring source and export follows the specification-first diagram policy.
+- **Consequences:** Chapter 19 has one registered figure specification with source and export pending author approval. Existing data research sources are reused. The chapter remains complete and reviewable through its table, examples, exercise and checklist. Any additional figure requires separate justification and the normal diagram workflow.
+- **Related chapters/files:** Chapter 8, Chapter 18, Chapter 19, Chapter 20, `DIAGRAM_REGISTER.md`, `diagrams/specifications/FIG-19-01-choosing-the-right-data-architecture-view.md`, `research/data/`.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-028: Scope Chapter 20 as infrastructure and deployment view selection
+
+- **Status:** Proposed
+- **Date:** 2026-07-10
+- **Decision:** Write Chapter 20 as a selection-and-combination chapter for runtime deployment, network topology, cloud architecture, Kubernetes deployment, environment comparison, availability, recovery, ownership and observability views. Reuse Chapter 11 foundations and specify one PlantUML selection guide, `FIG-20-01`.
+- **Context:** Chapter 11 already teaches the terminology. Chapter 19 covers data architecture and Chapter 21 covers security, so Chapter 20 must expose placement and operational evidence without absorbing data structures, process flows or threat modelling.
+- **Alternatives considered:** Re-teach Chapter 11; use only a table; create source before specification approval; combine every concern in one diagram.
+- **Reason:** A selection chapter moves beginners from an operational question to a suitable view and necessary companions. Deferring source follows diagram policy.
+- **Consequences:** The author authorised figure production. The registered figure has PlantUML source and SVG export at `Review`, not `Approved`. Existing official research is reused.
+- **Related chapters/files:** Chapters 11, 19, 20 and 21, `DIAGRAM_REGISTER.md`, `diagrams/specifications/FIG-20-01-choosing-the-right-infrastructure-deployment-view.md`, `research/infrastructure/`.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-029: Scope Chapter 21 as security architecture view selection
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Write Chapter 21 as a selection-and-combination chapter for security context, trust boundaries, authentication, access authorisation, threat models, control maps, privacy views, audit and monitoring. Reuse Chapter 12 foundations and create one PlantUML selection guide, `FIG-21-01`.
+- **Context:** Part III helps readers choose diagrams by architecture need. Chapter 12 already teaches security-modelling techniques. Chapter 20 covers infrastructure placement and Chapter 22 covers transformation, so Chapter 21 must expose protection assumptions and review evidence without absorbing those concerns.
+- **Alternatives considered:** Re-teach Chapter 12; use only a table; combine all security concerns in one diagram; model security products before assets and threats.
+- **Reason:** A focused selection chapter moves beginners from a security question to a suitable view and companion evidence. The table carries detailed guidance while the original labelled figure provides a compact first filter.
+- **Consequences:** The author authorised specification and figure production on 2026-07-11. `FIG-21-01` has PlantUML source plus SVG and PNG exports and remains at `Review`, not `Approved`. Existing registered Chapter 12 security sources are reused.
+- **Related chapters/files:** Chapters 12, 20, 21 and 22, `DIAGRAM_REGISTER.md`, `diagrams/specifications/FIG-21-01-choosing-the-right-security-architecture-view.md`, `research/security/`.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-040: Relate BIAN through qualified multi-technique mappings
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Connect BIAN and complementary models through qualified, evidence-backed relationships rather than a one-to-one translation table.
+- **Context:** Chapter 32 must help beginners move from banking reference semantics to enterprise, process, software, information, decision, event and runtime models without confusing their element types.
+- **Alternatives considered:** Publish a fixed BIAN-to-notation equivalence table; merge every concern into one diagram; describe each technique independently without traceability.
+- **Reason:** Qualified mappings preserve the question, abstraction and notation of each model while supporting one-to-many, many-to-one and transitional implementation relationships.
+- **Consequences:** `FIG-32-01` uses a three-band linked trace thread and explicitly rejects automatic equivalence between a Service Domain and a capability, process step, application, microservice, interface, event, data entity or deployment unit. The figure remains at `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 31 to 33, `GLOSSARY.md`, `DIAGRAM_REGISTER.md`, and the `FIG-32-01` specification.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-030: Scope Chapter 22 as transformation and migration view selection
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Write Chapter 22 as a selection-and-combination chapter for current, target and transition states, gap analysis, roadmaps, dependencies, migration waves, cutover, decommissioning, benefits and risks. Reuse Chapters 7 and 13 foundations and create one PlantUML selection guide, `FIG-22-01`.
+- **Context:** Part III helps readers choose diagrams by architecture need. Chapters 7 and 13 already introduce ArchiMate migration concepts and roadmaps. Chapter 30 will address lifecycle execution, so Chapter 22 must focus on choosing reviewable views without becoming a programme-management method.
+- **Alternatives considered:** Re-teach ArchiMate; make the chapter a detailed migration procedure; use only a table; combine every state, dependency and delivery concern in one diagram.
+- **Reason:** Question-led selection helps beginners choose a focused view and companion evidence. Explicit conditional language prevents targets, roadmaps and benefits from being presented as guarantees.
+- **Consequences:** The author authorised specification and figure production on 2026-07-11. `FIG-22-01` has PlantUML source plus SVG and PNG exports and remains at `Review`, not `Approved`. Existing ArchiMate research is reused with one focused interpretation note.
+- **Related chapters/files:** Chapters 7, 13, 22 and 30, `DIAGRAM_REGISTER.md`, `diagrams/specifications/FIG-22-01-choosing-the-right-transformation-migration-view.md`, `research/transformation/archimate-transformation-view-selection-2026.md`.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-031: Scope Chapter 23 as decision and business-rule artefact selection
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Write Chapter 23 as a selection chapter separating policy, business rule, decision, decision logic, decision result and process action. Select among decision tables, decision trees, DMN DRDs, BPMN process views, ADRs and trade-off matrices, supported by `FIG-23-01`.
+- **Context:** Chapter 9 already teaches detailed DMN concepts. Part III needs to help beginners choose an artefact without confusing repeatable operational decisions with architecture rationale.
+- **Consequences:** The author authorised specification and figure production without an approval pause on 2026-07-11. `FIG-23-01` has PlantUML source plus SVG and PNG exports and remains at `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 9, 15, 23 and 24, `DIAGRAM_REGISTER.md`, and the `FIG-23-01` specification.
+
+## DEC-032: Scope Chapter 24 as iterative discovery and problem definition
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Teach discovery as evidence-led, iterative learning using focused stakeholder, context, capability, process and uncertainty artefacts, supported by `FIG-24-01` and a readiness decision.
+- **Context:** Part IV describes a lifecycle without prescribing one mandatory linear method. Chapter 24 establishes traceable evidence before Chapter 25 develops requirements.
+- **Alternatives considered:** Prescribe one fixed method; use one comprehensive diagram; begin from a requested technology.
+- **Reason:** Focused models keep concerns reviewable and allow new evidence to reopen framing.
+- **Consequences:** The author authorised specification and figure production without an approval pause on 2026-07-11. `FIG-24-01` has PlantUML source plus SVG and PNG exports and remains at `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 2, 14, 15, 24 and 25, `DIAGRAM_REGISTER.md`, and the `FIG-24-01` specification.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-033: Use an iterative traceability thread for Chapter 25
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Teach requirements analysis as iterative refinement from stakeholder need through functional and quality requirements, analysis models, design response, verification and evidence, supported by `FIG-25-01`.
+- **Context:** Chapter 25 bridges discovery and solution design without prescribing a waterfall. The author authorised specification revision and figure production without a separate approval pause on 2026-07-11.
+- **Alternatives considered:** Use a requirements list only; reproduce formal SysML notation; show a one-way lifecycle pipeline.
+- **Reason:** Stable identifiers and labelled trace links help beginners understand coverage, change impact and assessment while feedback links preserve iteration.
+- **Consequences:** `FIG-25-01` uses an original portrait PlantUML teaching view and remains at `Review`, not `Approved`. Detailed SysML notation remains in Chapter 13.
+- **Related chapters/files:** Chapters 13, 24, 25 and 26, `DIAGRAM_REGISTER.md`, and the `FIG-25-01` specification.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-034: Use a traceable multi-view solution design thread for Chapter 26
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Teach solution design as iterative movement from drivers through option assessment and an ADR into coherent structure, interaction, information, security and deployment views, supported by `FIG-26-01`.
+- **Context:** Chapter 26 must bridge requirements analysis and implementable detail without prescribing a mandatory method or committing prematurely to physical design.
+- **Alternatives considered:** Present one preferred architecture; prescribe a fixed document pack; combine every concern in one diagram; defer trade-offs until implementation.
+- **Reason:** The thread makes rationale, complementary viewpoints, planned evidence and feedback visible to beginners while preserving proportionate tailoring.
+- **Consequences:** The author authorised specification and figure production without a separate approval pause on 2026-07-11. `FIG-26-01` remains at `Review`, not `Approved`. Chapter 27 retains API contracts, event schemas, physical models and deployment manifests.
+- **Related chapters/files:** Chapters 25, 26 and 27, `DIAGRAM_REGISTER.md`, and the `FIG-26-01` specification.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-035: Use an implementation evidence thread for Chapter 27
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Teach detailed design as iterative refinement of architecture intent into responsibilities, contracts, physical data structures, controls, deployment configuration, observability and repository evidence, supported by `FIG-27-01`.
+- **Context:** Chapter 27 must bridge solution design and architecture review without prescribing a fixed delivery method or implying that implementation cannot challenge architecture.
+- **Alternatives considered:** Present code listings; prescribe one document pack; show a one-way hand-off; combine all implementation detail in one diagram.
+- **Reason:** A traceable evidence thread makes implementable artefacts, version-controlled evidence and feedback understandable to beginners while keeping code-level detail proportionate.
+- **Consequences:** The author authorised specification and figure production without a separate approval pause on 2026-07-11. `FIG-27-01` may progress only as far as `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 26, 27 and 28, `DIAGRAM_REGISTER.md`, and the `FIG-27-01` specification.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-036: Use an evidence-led architecture review thread for Chapter 28
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Teach architecture review as a scoped, evidence-led and iterative assessment that connects stakeholder questions to governed findings, a proportionate outcome and owned follow-up, supported by `FIG-28-01`.
+- **Context:** Chapter 28 must receive implementation evidence from Chapter 27 and hand operational concerns to Chapter 29 without presenting review as a ceremonial approval meeting or transferring design ownership to a committee.
+- **Alternatives considered:** Prescribe one universal review board; provide a checklist only; present review as a one-time release gate; allow reviewers collectively to redesign the solution.
+- **Reason:** A visible thread helps beginners distinguish preparation, questioning, evidence assessment, risks, decisions, actions, exceptions and follow-up. Explicit feedback preserves iteration.
+- **Consequences:** The author authorised figure production without a separate approval pause on 2026-07-11. Native inspection caused a separately committed layout-specification correction before regeneration. `FIG-28-01` may progress only as far as `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 27, 28 and 29, `DIAGRAM_REGISTER.md`, and the `FIG-28-01` specification.
+
+## DEC-037: Use an operational feedback loop for Chapter 29
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Teach operations and support as an owned feedback loop in which telemetry and customer reports drive response, restoration and learning, and material evidence can update architecture records and governed change. Support the teaching with `FIG-29-01`.
+- **Context:** Chapter 29 must connect architecture review to runtime evidence and hand change evidence to Chapter 30. A deployment or monitoring-only view would hide service ownership, customer support and architectural learning.
+- **Alternatives considered:** A detailed incident sequence; a product-specific observability architecture; a disaster-recovery topology; no figure.
+- **Consequences:** The compact figure prioritises lifecycle feedback while detailed deployment, security and recovery views remain in earlier chapters. The author authorised production without a separate approval pause on 2026-07-11. `FIG-29-01` may progress only as far as `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 28, 29 and 30, `DIAGRAM_REGISTER.md`, and the `FIG-29-01` specification.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-038: Use a migration control thread for Chapter 30
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Use one page-readable Horizon Bank migration control thread to connect intake, architecture states, a bounded wave, readiness authority, cutover, verification, fallback, decommissioning and feedback.
+- **Context:** Chapter 22 already teaches transformation-view selection. Chapter 30 needs an execution and governance thread that makes intermediate operation, evidence and iteration visible without implying a guaranteed roadmap or mandatory waterfall.
+- **Alternatives considered:** A roadmap only; a detailed cutover sequence; a current-to-target comparison without feedback; no figure.
+- **Reason:** One governed thread makes decision authority, recoverable boundaries, residual obligations and iterative evidence visible to beginners.
+- **Consequences:** `FIG-30-01` is an original PlantUML teaching view, remains no higher than `Review`, and uses explicit labels for stop, fallback and feedback paths.
+- **Related chapters/files:** Chapters 22, 29 and 30, `DIAGRAM_REGISTER.md`, and the `FIG-30-01` specification.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-039: Separate BIAN reference concepts from implementation choices
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Teach BIAN as a logical banking reference and semantic standard, then require an explicit Horizon Bank assessment before application, interface, data, security or deployment choices.
+- **Context:** Chapter 31 starts Part V and must prevent beginners from treating the Service Landscape as a deployable target architecture.
+- **Alternatives considered:** Copy the landscape as an application map; equate each Service Domain with one microservice; describe BIAN without an implementation bridge.
+- **Reason:** The separation preserves reusable semantics while making bank-specific ownership and evidence visible.
+- **Consequences:** `FIG-31-01` shows feedback from implementation evidence and states that a Service Domain is not automatically a microservice. The author authorised production without a separate pause on 2026-07-11. The figure remains at `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 31 and 32, BIAN research notes, `DIAGRAM_REGISTER.md`, and the `FIG-31-01` specification.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-041: Define the full-bank operating model as a governed model set
+
+- **Status:** Proposed
+- **Date:** 2026-07-11
+- **Decision:** Describe Horizon Bank's operating model through connected, question-specific models and qualified traceability rather than one universal full-bank diagram or one-to-one BIAN implementation map.
+- **Context:** Chapter 33 must cover the breadth of a full-service bank while remaining readable and preserving the distinction between outcomes, value streams, capabilities, processes, Service Domains, organisation, information and implementation.
+- **Alternatives considered:** Use one mixed-layer master diagram; adopt the BIAN Service Landscape as the target operating model; organise the model around the current organisation chart or applications.
+- **Reason:** A governed model set supports different stakeholder questions, allows many-to-many and transitional mappings, and keeps BIAN reference responsibilities distinct from Horizon Bank's local choices.
+- **Consequences:** `FIG-33-01` shows only a labelled onboarding traceability thread. Catalogues provide bank-wide coverage, while detailed views are created for priority questions. The figure remains at `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 31 to 35, `GLOSSARY.md`, `DIAGRAM_REGISTER.md`, Horizon Bank examples and `FIG-33-01` assets.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-042: Govern full-bank processes through a catalogue and selected detail
+
+- **Status:** Proposed
+- **Date:** 2026-07-12
+- **Decision:** Define Horizon Bank's complete process architecture as a governed hierarchy and catalogue with selected behavioural detail, rather than one universal process diagram or a copy of BIAN reference interactions.
+- **Context:** Chapter 34 must cover every major business area while remaining useful to beginners and preserving ownership, controls, measures, exceptions and change impact.
+- **Alternatives considered:** Draw one full-bank BPMN model; organise processes only by departments; adopt BIAN Business Scenarios or Service Domains as the local process inventory.
+- **Reason:** Catalogue coverage provides enterprise navigation while focused models preserve readable sequence and exception detail. Qualified traceability relates unlike architecture elements without making them equivalent.
+- **Consequences:** `FIG-34-01` shows one onboarding decomposition and traceability thread. Service Domains are never process steps or automatic microservices. The figure remains at `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 15 and 33 to 36, `GLOSSARY.md`, `DIAGRAM_REGISTER.md`, Horizon Bank examples and `FIG-34-01` assets.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-043: Map BIAN to value streams through a separate qualified responsibility band
+
+- **Status:** Proposed
+- **Date:** 2026-07-12
+- **Decision:** Define Horizon Bank value streams from stakeholder needs and outcomes first, map controlled capabilities to stages second, and assess candidate BIAN responsibilities in a separate versioned band.
+- **Context:** Chapter 35 must show how BIAN informs banking value analysis without turning Service Domains into value stages, process steps or implementation units.
+- **Alternatives considered:** Use Service Domains as stage names; combine value, capability, process and application content in one flow; omit BIAN until detailed solution design.
+- **Reason:** Separate qualified bands preserve the question answered by each model while making responsibility analysis traceable and reviewable.
+- **Consequences:** `FIG-35-01` uses distinct row-aligned value-stage, local-capability and candidate BIAN reference bands. Candidate assessment cells replace unverified Service Domain names, and textual relationship markers avoid implying process sequence. Mappings may be partial and many-to-many, and implementation remains a local design choice. The figure remains at `Review`, not `Approved`.
+- **Related chapters/files:** Chapters 14 and 33 to 36, `GLOSSARY.md`, `DIAGRAM_REGISTER.md`, Horizon Bank capabilities and `FIG-35-01` assets.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending explicit author approval.
+
+## DEC-044: Create BIAN Business Scenarios event-first with complementary local views
+
+- **Status:** Proposed
+- **Date:** 2026-07-12
+- **Decision:** Frame a local business event and outcomes before selecting candidate BIAN responsibilities, then keep the logical interaction view separate from human, BPMN, decision and implementation views.
+- **Context:** Chapter 36 must make Business Scenarios practical without presenting reference interactions as prescribed Horizon Bank workflow or deployment.
+- **Alternatives considered:** Start with Service Domain labels; use Service Domains as BPMN lanes; combine logical and technical interactions in one diagram.
+- **Reason:** Event-first framing exposes business purpose, while complementary views retain the semantics and evidence each stakeholder needs.
+- **Consequences:** `FIG-36-01` shows a governed feedback method. Candidate mappings are versioned and many-to-many; no Service Domain automatically becomes a process step, application or microservice.
+- **Related chapters/files:** Chapters 34 to 42, BIAN research notes and `FIG-36-01` assets.
+- **Supersedes / superseded by:** Not superseded. Remains `Proposed` pending author approval.
 
 ## Decision template
 

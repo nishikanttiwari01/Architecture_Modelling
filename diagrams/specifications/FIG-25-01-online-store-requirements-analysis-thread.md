@@ -7,7 +7,7 @@
 
 ## Purpose
 
-Show a beginner-readable trace from stakeholder need through requirements and analysis models to design response, assessment and evidence, with feedback that makes refinement iterative.
+Show a beginner-readable trace from stakeholder need through requirements and analysis models to design response, verification evidence and stakeholder validation, with feedback that makes refinement iterative. The author instruction dated 2026-07-11 authorises this specification revision and subsequent source generation without a separate approval pause.
 
 ## Audience
 
@@ -23,7 +23,7 @@ Original PlantUML traceability teaching view.
 
 ## Required elements
 
-Stable identifiers for one need, one functional requirement, one quality requirement, a use case, conceptual model, design response, verification case and evidence.
+Stable identifiers for one need, one functional requirement, one quality requirement, a use case, conceptual model, design response, verification case, verification evidence and stakeholder validation.
 
 ## Required relationships
 
@@ -31,7 +31,7 @@ Label every relationship. Show forward trace links and feedback from evidence to
 
 ## Main flow or structure
 
-Need to requirements, analysis models, design response, verification case and evidence.
+Need to requirements, analysis models, design response, verification case, then verification evidence and stakeholder validation.
 
 ## Alternative and exception flows
 
@@ -47,7 +47,7 @@ Detailed implementation, complete requirement catalogues, formal SysML syntax an
 
 ## Accessibility requirements
 
-Use a left-to-right page-width layout, short labels, sufficient contrast and relationship labels. Colour supports grouping but is not the sole carrier of meaning. Avoid overlaps, clipping, small type and excessive crossings.
+Use a portrait, top-to-bottom layout designed for approximately 700 to 750 pixels of page width, short labels, sufficient contrast and relationship labels. Colour supports grouping but is not the sole carrier of meaning. Avoid overlaps, clipping, small type and excessive crossings.
 
 ## Source references
 
@@ -55,4 +55,4 @@ Original figure informed by ISO-IEC-IEEE-29148-2018, SEI-QAS-2013 and NIST-REQ-T
 
 ## Review criteria
 
-Source renders to SVG and PNG; both are visually inspected at book-page width; identifiers and relationship directions agree with Chapter 25; the register status is Review.
+Source renders to SVG and PNG in the specified portrait layout; both are visually inspected at book-page width; identifiers and relationship directions agree with Chapter 25; the register status is Review.

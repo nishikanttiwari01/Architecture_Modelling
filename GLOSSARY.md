@@ -4,6 +4,14 @@ This file controls terminology across the manuscript. Add a term when it first b
 
 | Term | Working definition | Preferred usage / caution |
 |---|---|---|
+| Banking Industry Architecture Network (BIAN) | Industry association and name commonly used for its banking reference architecture and semantic standard. | Define the acronym at first use in each standalone chapter. |
+| Business Area | Broad grouping used to organise the BIAN Service Landscape. | Do not assume it is an organisational division. |
+| Business Domain | Focused grouping within a BIAN Business Area. | Use as a navigation grouping, not an application boundary. |
+| Service Operation | Logical business service exposed by a Service Domain. | Do not equate it automatically with a physical endpoint or topic. |
+| BIAN Business Scenario | An archetypal example of selected Service Domains interacting in response to a business event. | Not a prescribed bank process, customer journey or technical sequence; record BIAN version and local adaptation. |
+| Semantic API | Interface reference whose operations and information have consistent banking meaning. | Physical protocol and operational design remain implementation choices. |
+| Operating model | A governed set of connected models explaining how an organisation creates outcomes through capabilities, processes, responsibilities, people, information, technology, controls and measures. | Do not present one organisation chart or architecture diagram as the complete operating model. |
+| Traceability register | A governed record of qualified links between model elements, including scope, owner, version, rationale and evidence. | Prefer precise relationship verbs; do not imply unlike elements are equal. |
 | Architecture | The fundamental concepts, structures, relationships and principles that shape a system or enterprise. | Do not use as a synonym for one diagram. |
 | Model | A purposeful abstraction of part of reality. | A model may be represented by several diagrams or views. |
 | Diagram | A visual representation of selected model content. | A diagram is not automatically the complete model. |
@@ -17,10 +25,15 @@ This file controls terminology across the manuscript. Add a term when it first b
 | Concern | An interest or question that an architecture description should address for a stakeholder. | Use concrete concerns such as security, cost, resilience or usability. |
 | Capability | An ability an organisation possesses to achieve an outcome. | Avoid describing a sequence of tasks as a capability. |
 | Value stream | A sequence of value-creating stages that delivers an outcome to a stakeholder. | Distinguish from detailed process flow. |
+| Value-stream owner | The role that stewards a value stream's stakeholder outcome, definition and cross-boundary improvement. | Distinguish from process owners accountable for work and capability owners responsible for enduring abilities. |
+| Capability contribution | A qualified relationship stating that a capability enables a value-stream stage, commonly as a primary or supporting contributor. | Contribution is not capability decomposition, stage ownership or equivalence. |
 | Capability levelling | The decomposition of a capability into lower-level capabilities, recording level and parent so scope is explicit. | Do not double count a parent capability together with its children; distinguish decomposition from contribution and dependency. |
 | Value stream to capability cross-map | A matrix that maps each value-stream stage to the capabilities that enable it, often marking primary and supporting enablers. | Keep it at value-stage level; it is not a process model, customer journey map or Lean value-stream map. |
 | Business process | An ordered set of activities that produces a business outcome. | BPMN is commonly used to model it. |
 | Process architecture | A high-level view or catalogue of the major business processes, their triggers, outcomes, owners and relationships. | Use to select process scope before drawing detailed BPMN; do not confuse it with a capability map. |
+| Process hierarchy | A controlled decomposition from enterprise process landscape through process families and end-to-end processes to selected subprocess or procedure detail. | Define each level and parent scope; do not mix unrelated abstraction levels in one flow. |
+| Process owner | The role accountable for a defined process outcome, boundary, performance and governed improvement across contributing teams. | Accountability does not mean performing every activity or owning every contributing application or control. |
+| Control process | A process that sets constraints, monitors adherence, tests evidence or responds to risk. | A control may also operate within a customer-facing or support process, so use classification as an attribute rather than an exclusive inventory. |
 | Process level | The chosen degree of process detail, from landscape-level process selection through operational flow to procedure or automation detail. | Keep one level of abstraction in a diagram unless the viewpoint explains the mix. |
 | Swimlane | A visual responsibility partition used to show who performs or owns work in a process-style view. | In BPMN use the formal terms pool and lane; do not turn swimlanes into a software structure diagram. |
 | Process metric | A measure used to evaluate process performance, control evidence or outcome quality. | Define the metric, owner and scope; do not add metrics as decoration. |
@@ -103,13 +116,13 @@ This file controls terminology across the manuscript. Add a term when it first b
 | Command Query Responsibility Segregation (CQRS) | A design approach that separates write models from read models. | It can be used with or without Event Sourcing. |
 | CloudEvents | A specification for common event envelope and context metadata across services, platforms and transports. | It standardises metadata such as `id`, `source`, `specversion` and `type`, not the business meaning of the payload. |
 | Idempotent consumer | An event consumer that can process the same event more than once without applying the business effect twice. | Important when delivery is at least once or retries are possible. |
-| Service Domain (BIAN) | A logical, discrete banking capability partition defined by BIAN. | Do not map automatically to one microservice. |
-| Business Scenario (BIAN) | A representation of Service Domain interactions in response to a business event or objective. | Complement with BPMN when human and process detail is needed. |
+| Service Domain (BIAN) | A logical, discrete banking responsibility defined by BIAN. | Do not map automatically to one microservice or application. |
+| Business Scenario (BIAN) | An archetypal representation of Service Domain interactions in response to a business event or objective. | Do not present it as a mandatory bank process; complement it with BPMN when human and process detail is needed. |
 | Semantic API (BIAN) | An API specification aligned to BIAN service semantics. | Adaptation and governance are still required. |
-| Business Object Model (BIAN) | A semantic reference model for banking information concepts. | Do not treat it as a ready-made physical database schema. |
+| Business Object Model (BIAN) | BIAN's conceptual semantic reference model for shared banking vocabulary used in exchanges. | Do not treat it as a ready-made physical database schema. |
+| Qualified mapping | A recorded relationship between model elements that states the relationship, scope, rationale, owner, version and evidence. | Prefer precise relationships such as `supports in part`; do not use `equals` for unlike model elements. |
 | Current state | The architecture as it exists now. | Also called as-is or baseline architecture. |
 | Target state | The intended future architecture. | Also called to-be architecture. |
-| Transition architecture | A coherent intermediate state between current and target architectures. | State its duration and purpose. |
 | Architecture Decision Record (ADR) | A concise record of an important architecture decision, context and consequences. | Use stable identifiers and retain superseded records. |
 | Trust boundary | A boundary across which the basis for trust changes, such as administrative authority, identity authority, security policy, data custody, execution environment, network enforcement or organisational responsibility. | Do not use external, internal and trusted as synonyms. Make the boundary basis explicit in security diagrams. |
 | Conceptual data model | A data model that describes important business information concepts and their relationships without implementation detail. | Use before logical or physical design when meaning is still being agreed. |
@@ -123,6 +136,12 @@ This file controls terminology across the manuscript. Add a term when it first b
 | Data flow diagram (DFD) | A diagram that shows data movement and transformation between external entities, processes and data stores. | Do not use as a database schema or BPMN process model. |
 | Data lineage | Traceability of data from origin through movement and transformation to use. | Distinguish from a general data-flow diagram. |
 | Data lifecycle | The sequence of states and governance responsibilities data passes through from capture to retention, archive or disposal. | Use for ownership, authoritative status, retention and disposal concerns, not detailed process sequence. |
+| Data owner | The accountable business role for decisions about the meaning and acceptable use of a defined data area. | Distinguish from application ownership and technical custody. Exact authority is organisation-specific. |
+| Data steward | A role that helps maintain data definitions, quality rules, issue handling and appropriate use on behalf of governance arrangements. | Do not imply that the title or authority is universal across organisations. |
+| Master data | Shared data describing relatively stable business subjects, such as Party or Product, that requires controlled meaning and governance. | Classification depends on scope; it does not require one physical master database. |
+| Reference data | Controlled values used to classify or constrain other data, such as currency or status codes. | Record the authoritative source, version and change control where relevant. |
+| Transaction data | Data recording a business activity or event, such as an Order, Payment or Payment Instruction. | Distinguish from master and reference data according to the modelled scope. |
+| Data catalogue | A governed record of data definitions, classifications, ownership, sources, quality expectations and related metadata. | A catalogue complements diagrams; it is not automatically an authoritative data store. |
 | Authoritative status | The status value treated as the trusted source for a particular purpose at a particular point in the lifecycle. | State which system or owner establishes it; do not assume one system is authoritative for every status. |
 | Canonical data model | A shared model that defines common meaning for data exchanged or interpreted across several systems or domains. | Useful for shared meaning, but it should not become too broad to change. |
 | Local data model | A model used within one application, system or bounded area for its internal responsibilities. | Keep mapped to shared terms where cross-system meaning matters. |
@@ -213,11 +232,20 @@ This file controls terminology across the manuscript. Add a term when it first b
 | Privacy modelling | Modelling data processing, purpose, access, sharing, retention and minimisation concerns that may create privacy risk. | Do not reduce privacy review to data classification alone. |
 | Systems Modeling Language (SysML) | An OMG general-purpose modelling language for systems engineering and model-based systems engineering. | Use for requirements, structure, behaviour, analysis and verification traceability when that rigour is needed; do not use it merely to make a simple software diagram look formal. |
 | Requirement traceability | The relationship between a requirement and the design, implementation or verification evidence that addresses it. | Keep the link reviewable; do not claim a requirement is satisfied without evidence. |
+| Quality attribute scenario | A measurable account of how a system should respond to a stimulus in a stated environment. | Record the source, stimulus, environment, affected artefact, response and response measure. |
+| Stakeholder need | An outcome or concern expressed from a stakeholder's perspective. | Refine it into testable requirements without disguising a preferred solution as the need. |
+| Verification | Assessment of whether a specified requirement has been implemented correctly. | Distinguish it from validation, which asks whether the result meets stakeholder needs in context. |
 | Verification case | A defined check, test, analysis or review used to evaluate whether a requirement has been addressed. | Keep distinct from the evidence produced by running the check. |
 | Verification evidence | The result, record or artefact produced by a verification case. | Treat evidence as review support, not automatic proof. |
 | Application landscape | A view of the major applications or software systems in an estate and their high-level relationships. | Use for estate understanding and rationalisation, not detailed process flow or interface catalogues. |
 | Integration landscape | A view of how systems exchange information through APIs, events, files, messages, adapters or integration platforms. | Label the integration style where it matters; avoid vague "integrates with" arrows. |
 | Architecture roadmap | A model of intended architecture change across current, transition and target states. | Treat it as an assumption-based planning view unless governance makes it a delivery commitment. |
+| Current-state baseline | A dated, evidence-based view of the architecture relevant to a change decision. | State scope, ownership, constraints and assumptions; do not use `legacy` as a substitute for analysis. |
+| Target architecture | An intended future architecture that supports stated outcomes under recorded assumptions. | Treat it as direction for review, not a guaranteed delivery commitment. |
+| Transition architecture | A coherent intermediate architecture that can operate while change is incomplete. | Show coexistence, authority, temporary controls, support ownership and exit criteria. |
+| Migration wave | A governed grouping of users, products, data, locations or capabilities intended to move together. | Record entry, exit, evidence, support and fallback criteria; a wave is not merely a calendar period. |
+| Cutover | The controlled transfer of service, data or operational responsibility from one arrangement to another. | Show proceed or stop authority, verification, recoverable boundary and fallback where relevant. |
+| Decommissioning | The governed retirement of an architecture element and its remaining data, interface, access, support and contractual obligations. | Removing a box from a target view is not evidence that retirement is complete. |
 | Heat map | A view that overlays a rating such as risk, maturity, cost, pain or priority onto a stable structure. | State the scoring basis, date, owner and meaning of ratings; do not rely on colour alone. |
 | Wardley map | A strategic map that relates user need, value-chain components, dependencies and component evolution. | Treat component positions as assumptions for discussion, not objective facts. |
 

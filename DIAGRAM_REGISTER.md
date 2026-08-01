@@ -69,7 +69,18 @@ Add a row before creating a new figure. Do not reuse an ID.
 | FIG-16-01 | 16 | Choosing the Right Software Structure View | Help beginner architects choose a software-structure view based on the boundary, audience and level of detail needed | Beginner and practising architects, technical leads and reviewers | Mermaid decision guide | diagrams/source/mermaid/FIG-16-01-choosing-the-right-software-structure-view.mmd | diagrams/exported/svg/FIG-16-01-choosing-the-right-software-structure-view.svg | Review | Codex |
 | FIG-17-01 | 17 | Choosing the Right User and System Interaction View | Help beginner architects choose an interaction view based on the actor, boundary, sequence, channel and level of detail needed | Beginner and practising architects, product owners, analysts, developers and reviewers | PlantUML decision guide | diagrams/source/plantuml/FIG-17-01-choosing-the-right-user-and-system-interaction-view.puml | diagrams/exported/svg/FIG-17-01-choosing-the-right-user-and-system-interaction-view.svg | Review | Codex |
 | FIG-18-01 | 18 | Choosing the Right Integration and Runtime Behaviour View | Help beginner architects choose an integration or runtime behaviour view based on dependency, API, message, event, queue, failure, catalogue or data-movement questions | Beginner and practising architects, integration architects, solution architects, developers, testers, application owners, platform teams, operations teams and risk reviewers | PlantUML decision guide | Pending author approval | Pending author approval | Planned | Codex |
+| FIG-19-01 | 19 | Choosing the Right Data Architecture View | Help beginner architects choose a data architecture view for meaning, structure, implementation, movement, lineage, ownership, lifecycle or governed shared data | Beginner and practising architects, data architects, business analysts, developers, data owners, data stewards, integration teams, security and privacy reviewers, reporting teams and risk reviewers | PlantUML decision guide | diagrams/source/plantuml/FIG-19-01-choosing-the-right-data-architecture-view.puml | diagrams/exported/svg/FIG-19-01-choosing-the-right-data-architecture-view.svg | Review | Codex |
+| FIG-20-01 | 20 | Choosing the Right Infrastructure and Deployment View | Help beginner architects choose an infrastructure or deployment view for runtime placement, network paths, cloud services, Kubernetes, environments, availability, recovery or ownership | Beginner and practising architects, developers, platform and cloud teams, network and operations teams, service owners, continuity specialists and risk reviewers | PlantUML decision guide | diagrams/source/plantuml/FIG-20-01-choosing-the-right-infrastructure-deployment-view.puml | diagrams/exported/svg/FIG-20-01-choosing-the-right-infrastructure-deployment-view.svg | Review | Codex |
+| FIG-21-01 | 21 | Choosing the Right Security Architecture View | Help beginner architects choose a first security architecture view from the question they need to answer | Architects, developers, identity, security, privacy, operations, risk and audit teams | PlantUML decision guide | diagrams/source/plantuml/FIG-21-01-choosing-the-right-security-architecture-view.puml | diagrams/exported/svg/FIG-21-01-choosing-the-right-security-architecture-view.svg | Review | Codex |
+| FIG-22-01 | 22 | Choosing the Right Transformation and Migration View | Help beginner architects choose a first transformation or migration view from the question they need to answer | Architects, transformation leads, sponsors, delivery, operations, data, security, risk and service owners | PlantUML decision guide | diagrams/source/plantuml/FIG-22-01-choosing-the-right-transformation-migration-view.puml | diagrams/exported/svg/FIG-22-01-choosing-the-right-transformation-migration-view.svg | Review | Codex |
+| FIG-23-01 | 23 | Choosing the Right Decision and Business-Rule Artefact | Help beginner architects choose a first decision or business-rule artefact from the question they need to answer | Architects, business analysts, process designers, product and policy owners, developers, risk and operations reviewers | PlantUML decision guide | diagrams/source/plantuml/FIG-23-01-choosing-the-right-decision-business-rule-artefact.puml | diagrams/exported/svg/FIG-23-01-choosing-the-right-decision-business-rule-artefact.svg | Review | Codex |
+| FIG-24-01 | 24 | Discovery Evidence and Recommended Model Set | Show how focused discovery views turn evidence into a governed readiness decision | Beginner architects, analysts, sponsors and reviewers | PlantUML activity-style flow | diagrams/source/plantuml/FIG-24-01-discovery-evidence-recommended-model-set.puml | diagrams/exported/svg/FIG-24-01-discovery-evidence-recommended-model-set.svg | Review | Codex |
 | FIG-25-01 | 25 | Online Store Requirements Analysis Thread | Show how a stakeholder need traces through requirements and analysis models to a design response, verification and evidence, with iterative feedback | Beginner architects, analysts, product owners, engineers and testers | PlantUML traceability teaching view | diagrams/source/plantuml/FIG-25-01-online-store-requirements-analysis-thread.puml | diagrams/exported/svg/FIG-25-01-online-store-requirements-analysis-thread.svg | Review | Codex |
+| FIG-26-01 | 26 | Online Store Solution Design Thread | Show how drivers lead through option assessment and an ADR to coherent design views, planned evidence and iterative feedback | Beginner architects, analysts, engineers, security practitioners, operators and reviewers | PlantUML traceability teaching view | diagrams/source/plantuml/FIG-26-01-online-store-solution-design-thread.puml | diagrams/exported/svg/FIG-26-01-online-store-solution-design-thread.svg | Review | Codex |
+| FIG-27-01 | 27 | Online Store Implementation Evidence Thread | Show how solution-design intent is refined into detailed-design artefacts, repository evidence, verification and iterative feedback | Beginner architects, developers, testers, security practitioners, platform engineers, operators and reviewers | PlantUML traceability teaching view | diagrams/source/plantuml/FIG-27-01-online-store-implementation-evidence-thread.puml | diagrams/exported/svg/FIG-27-01-online-store-implementation-evidence-thread.svg | Review | Codex |
+| FIG-28-01 | 28 | Online Store Architecture Review Thread | Show how a scoped review uses questions and evidence to reach an outcome and owned follow-up | Beginner architects, delivery leads, engineers, specialists, operators, business representatives and reviewers | PlantUML review-flow teaching view | diagrams/source/plantuml/FIG-28-01-online-store-architecture-review-thread.puml | diagrams/exported/svg/FIG-28-01-online-store-architecture-review-thread.svg | Review | Codex |
+| FIG-29-01 | 29 | Online Store Operational Feedback Loop | Show how runtime signals and support experience lead through owned response and learning to governed architecture change | Beginner architects, service owners, engineers, operators, support, security and data practitioners | PlantUML operational-flow teaching view | diagrams/source/plantuml/FIG-29-01-online-store-operational-feedback-loop.puml | diagrams/exported/svg/FIG-29-01-online-store-operational-feedback-loop.svg | Review | Codex |
+| FIG-30-01 | 30 | Horizon Bank Migration Control Thread | Show how a bounded migration wave moves from intake through readiness, cutover, fallback, reconciliation, retirement and feedback | Beginner architects, change leads, delivery teams, service and data owners, operations, risk reviewers and sponsors | PlantUML migration-flow teaching view | diagrams/source/plantuml/FIG-30-01-horizon-bank-migration-control-thread.puml | diagrams/exported/svg/FIG-30-01-horizon-bank-migration-control-thread.svg | Review | Codex |
 | FIG-31-01 | 31 | Part V navigation and traceability | Trace a banking outcome through BIAN reference and bank-owned implementation without implying equivalence | Architects and bankers | Conceptual PlantUML | diagrams/source/plantuml/FIG-31-01-part-v-navigation-and-traceability.puml | diagrams/exported/svg/FIG-31-01-part-v-navigation-and-traceability.svg | Review | Codex |
 | FIG-31-02 | 31 | BIAN concepts and modelling boundaries | Distinguish Service Domains, Business Scenarios, Service Operations and Control Records | Banking practitioners and architects | PlantUML conceptual view | diagrams/source/plantuml/FIG-31-02-bian-concepts-and-modelling-boundaries.puml | diagrams/exported/svg/FIG-31-02-bian-concepts-and-modelling-boundaries.svg | Review | Codex |
 | FIG-32-01 | 32 | Full-service bank operating model | Explain front-to-back banking responsibilities, controls and accounting | Banking beginners and architects | Layered Draw.io explanatory view | diagrams/source/drawio/FIG-32-01-full-service-bank-operating-model.drawio | diagrams/exported/svg/FIG-32-01-full-service-bank-operating-model.svg | Review | Codex |
@@ -127,7 +138,6 @@ Add a row before creating a new figure. Do not reuse an ID.
 | FIG-55-02 | 55 | Full-bank coverage audit flow | Show reproducible catalogue and scenario coverage checks and governed exceptions | Architecture, assurance and audit stakeholders | PlantUML audit flow | diagrams/source/plantuml/FIG-55-02-full-bank-coverage-audit-flow.puml | diagrams/exported/svg/FIG-55-02-full-bank-coverage-audit-flow.svg | Review | Codex |
 | FIG-56-01 | 56 | Integrated scenario navigation map | Show how representative banking scenarios traverse the complete modelling stack | Part V readers and practising architects | Draw.io navigation map | diagrams/source/drawio/FIG-56-01-integrated-scenario-navigation-map.drawio | diagrams/exported/svg/FIG-56-01-integrated-scenario-navigation-map.svg | Review | Codex |
 | FIG-56-02 | 56 | Practitioner modelling decision tree | Guide viewpoint and notation selection for an architecture question | Part V readers and practising architects | PlantUML decision tree | diagrams/source/plantuml/FIG-56-02-practitioner-modelling-decision-tree.puml | diagrams/exported/svg/FIG-56-02-practitioner-modelling-decision-tree.svg | Review | Codex |
-
 All 57 Part V rows declare the exact editable-source and SVG-export paths from
 their completed specifications. `Planned` means source and export production has
 not begun. It does not authorise source creation or imply figure approval.
@@ -191,6 +201,78 @@ not begun. It does not authorise source creation or imply figure approval.
 | `FIG-13-04` | `diagrams/specifications/FIG-13-04-horizon-bank-platform-evolution-roadmap.md` | `diagrams/source/drawio/FIG-13-04-horizon-bank-platform-evolution-roadmap.drawio` | `diagrams/exported/svg/FIG-13-04-horizon-bank-platform-evolution-roadmap.svg` | `diagrams/exported/png/FIG-13-04-horizon-bank-platform-evolution-roadmap.png` |
 | `FIG-13-05` | `diagrams/specifications/FIG-13-05-horizon-bank-capability-heat-map.md` | `diagrams/source/drawio/FIG-13-05-horizon-bank-capability-heat-map.drawio` | `diagrams/exported/svg/FIG-13-05-horizon-bank-capability-heat-map.svg` | `diagrams/exported/png/FIG-13-05-horizon-bank-capability-heat-map.png` |
 | `FIG-13-06` | `diagrams/specifications/FIG-13-06-horizon-bank-payment-modernisation-wardley-map.md` | `diagrams/source/drawio/FIG-13-06-horizon-bank-payment-modernisation-wardley-map.drawio` | `diagrams/exported/svg/FIG-13-06-horizon-bank-payment-modernisation-wardley-map.svg` | `diagrams/exported/png/FIG-13-06-horizon-bank-payment-modernisation-wardley-map.png` |
+
+## Chapter 21 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-21-01` | `diagrams/specifications/FIG-21-01-choosing-the-right-security-architecture-view.md` | `diagrams/source/plantuml/FIG-21-01-choosing-the-right-security-architecture-view.puml` | `diagrams/exported/svg/FIG-21-01-choosing-the-right-security-architecture-view.svg` | `diagrams/exported/png/FIG-21-01-choosing-the-right-security-architecture-view.png` |
+
+## Chapter 22 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-22-01` | `diagrams/specifications/FIG-22-01-choosing-the-right-transformation-migration-view.md` | `diagrams/source/plantuml/FIG-22-01-choosing-the-right-transformation-migration-view.puml` | `diagrams/exported/svg/FIG-22-01-choosing-the-right-transformation-migration-view.svg` | `diagrams/exported/png/FIG-22-01-choosing-the-right-transformation-migration-view.png` |
+
+## Chapter 23 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-23-01` | `diagrams/specifications/FIG-23-01-choosing-the-right-decision-business-rule-artefact.md` | `diagrams/source/plantuml/FIG-23-01-choosing-the-right-decision-business-rule-artefact.puml` | `diagrams/exported/svg/FIG-23-01-choosing-the-right-decision-business-rule-artefact.svg` | `diagrams/exported/png/FIG-23-01-choosing-the-right-decision-business-rule-artefact.png` |
+
+## Chapter 27 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-27-01` | `diagrams/specifications/FIG-27-01-online-store-implementation-evidence-thread.md` | `diagrams/source/plantuml/FIG-27-01-online-store-implementation-evidence-thread.puml` | `diagrams/exported/svg/FIG-27-01-online-store-implementation-evidence-thread.svg` | `diagrams/exported/png/FIG-27-01-online-store-implementation-evidence-thread.png` |
+
+## Chapter 28 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-28-01` | `diagrams/specifications/FIG-28-01-online-store-architecture-review-thread.md` | `diagrams/source/plantuml/FIG-28-01-online-store-architecture-review-thread.puml` | `diagrams/exported/svg/FIG-28-01-online-store-architecture-review-thread.svg` | `diagrams/exported/png/FIG-28-01-online-store-architecture-review-thread.png` |
+
+## Chapter 29 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-29-01` | `diagrams/specifications/FIG-29-01-online-store-operational-feedback-loop.md` | `diagrams/source/plantuml/FIG-29-01-online-store-operational-feedback-loop.puml` | `diagrams/exported/svg/FIG-29-01-online-store-operational-feedback-loop.svg` | `diagrams/exported/png/FIG-29-01-online-store-operational-feedback-loop.png` |
+
+## Chapter 30 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-30-01` | `diagrams/specifications/FIG-30-01-horizon-bank-migration-control-thread.md` | `diagrams/source/plantuml/FIG-30-01-horizon-bank-migration-control-thread.puml` | `diagrams/exported/svg/FIG-30-01-horizon-bank-migration-control-thread.svg` | `diagrams/exported/png/FIG-30-01-horizon-bank-migration-control-thread.png` |
+
+## Chapter 31 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-31-01` | `diagrams/specifications/FIG-31-01-bian-reference-to-implementation-choices.md` | `diagrams/source/plantuml/FIG-31-01-bian-reference-to-implementation-choices.puml` | `diagrams/exported/svg/FIG-31-01-bian-reference-to-implementation-choices.svg` | `diagrams/exported/png/FIG-31-01-bian-reference-to-implementation-choices.png` |
+
+## Chapter 32 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-32-01` | `diagrams/specifications/FIG-32-01-bian-multi-technique-traceability-view.md` | `diagrams/source/plantuml/FIG-32-01-bian-multi-technique-traceability-view.puml` | `diagrams/exported/svg/FIG-32-01-bian-multi-technique-traceability-view.svg` | `diagrams/exported/png/FIG-32-01-bian-multi-technique-traceability-view.png` |
+
+## Chapter 33 figure asset details
+
+| Figure ID | Specification | Source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-33-01` | `diagrams/specifications/FIG-33-01-horizon-bank-operating-model-traceability.md` | `diagrams/source/plantuml/FIG-33-01-horizon-bank-operating-model-traceability.puml` | `diagrams/exported/svg/FIG-33-01-horizon-bank-operating-model-traceability.svg` | `diagrams/exported/png/FIG-33-01-horizon-bank-operating-model-traceability.png` |
+
+## Chapter 34 figure asset details
+
+| Figure | Specification | Editable source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-34-01` | `diagrams/specifications/FIG-34-01-horizon-bank-process-architecture-traceability.md` | `diagrams/source/plantuml/FIG-34-01-horizon-bank-process-architecture-traceability.puml` | `diagrams/exported/svg/FIG-34-01-horizon-bank-process-architecture-traceability.svg` | `diagrams/exported/png/FIG-34-01-horizon-bank-process-architecture-traceability.png` |
+
+## Chapter 35 figure asset details
+
+| Figure | Specification | Editable source | SVG export | PNG preview |
+|---|---|---|---|---|
+| `FIG-35-01` | `diagrams/specifications/FIG-35-01-horizon-bank-value-stream-bian-cross-map.md` | `diagrams/source/plantuml/FIG-35-01-horizon-bank-value-stream-bian-cross-map.puml` | `diagrams/exported/svg/FIG-35-01-horizon-bank-value-stream-bian-cross-map.svg` | `diagrams/exported/png/FIG-35-01-horizon-bank-value-stream-bian-cross-map.png` |
 
 ## Status values
 

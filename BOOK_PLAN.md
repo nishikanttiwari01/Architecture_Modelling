@@ -939,7 +939,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 #### 28. Architecture Review
 
 - Manuscript file: `manuscript/part-04-architecture-lifecycle/28-architecture-review.md`
-- Scope: Cover review viewpoints for functionality, security, data, integration, performance, availability, operations and compliance, plus minimum review diagram sets.
+- Scope: Explain architecture review as an evidence-led, iterative decision practice. Cover purpose, timing, review types, preparation, stakeholder concerns, quality attributes, findings, outcomes, exceptions and owned follow-up without turning review into ceremony or design-by-committee. Target 2,000 to 4,000 words.
 - Subsections:
   - Chapter purpose
   - Reader outcomes
@@ -947,22 +947,28 @@ The subsection structure below records the approved 63-chapter plan currently re
   - Required models and artefacts
   - Worked examples
   - Source requirements
-  - Planned chapter structure
-  - Review preparation
-  - Functional review
-  - Security review
-  - Data review
-  - Integration review
-  - Performance and resilience
-  - Operability
-  - Decision and action tracking
+  - Review for a decision, not for ceremony
+  - Choose the review type and timing
+  - Define scope and prepare the review package
+  - Ask from stakeholder concerns
+    - Functional fit
+    - Security and privacy
+    - Data
+    - Integration
+    - Performance and resilience
+    - Operability
+    - Business and governance fit
+  - Assess evidence and uncertainty
+  - Record risks, decisions, actions and exceptions
+  - Reach a proportionate outcome
   - Recommended model set
-  - Worked example
+  - Worked example: Online Store checkout
   - Stage-gate checklist
+  - Common mistakes
   - Key takeaways
   - Practical exercise
   - Review checklist
-  - Drafting notes
+  - References and further reading
 
 #### 29. Operations and Support
 
@@ -975,21 +981,26 @@ The subsection structure below records the approved 63-chapter plan currently re
   - Required models and artefacts
   - Worked examples
   - Source requirements
-  - Planned chapter structure
-  - Operational context
-  - Monitoring and observability
-  - Incident flows
-  - Problem management
-  - Runbooks
-  - Continuity and recovery
-  - Operational metrics
-  - Recommended model set
-  - Worked example
-  - Stage-gate checklist
+  - Operations is part of architecture
+  - Establish operational readiness
+  - Make service ownership visible
+  - Observe behaviour, not merely components
+  - Use indicators and objectives carefully
+  - Design actionable alerts
+  - Write runbooks for decisions
+  - Model incidents, problems and changes separately
+  - Plan capacity and resilience
+  - Model disaster recovery and reconciliation
+  - Protect operations and support paths
+  - Close the support feedback loop
+  - Recommended operational model set
+  - Worked example: Online Store checkout
+  - Operational-readiness stage gate
+  - Common mistakes
   - Key takeaways
   - Practical exercise
   - Review checklist
-  - Drafting notes
+  - References and further reading
 
 #### 30. Change and Migration
 
@@ -1092,8 +1103,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 #### 33. Enterprise Business Architecture of Horizon Bank
 
 - Manuscript file: `manuscript/part-05-bian-case-study/33-full-banking-operating-model.md`
-- Scope: Establish the governed business architecture baseline that later domain chapters will refine. The Banking Industry Architecture Network (BIAN) provides the industry reference used for qualified mappings in this chapter.
-- Subsections:
+- Scope: Establish the governed business architecture baseline that later domain chapters will refine. The Banking Industry Architecture Network (BIAN) provides the industry reference used for qualified mappings in this chapter.- Subsections:
   - Chapter purpose
   - Reader outcomes
   - Prerequisites and dependencies
@@ -1114,8 +1124,7 @@ The subsection structure below records the approved 63-chapter plan currently re
   - Worked thread 1: establish and manage a customer relationship
   - Worked thread 2: execute and settle a transaction
   - Heat maps, measures and evidence
-  - When to use each business view
-  - Common mistakes
+  - When to use each business view  - Common mistakes
   - Chapter summary
   - Completion checklist
   - Key takeaways
@@ -1123,7 +1132,6 @@ The subsection structure below records the approved 63-chapter plan currently re
   - Review checklist
   - References and further reading
   - Drafting notes
-
 #### 34. Full Bank Application and Integration Landscape
 
 - Manuscript file: `manuscript/part-05-bian-case-study/34-bank-business-process-architecture.md`

@@ -1,5 +1,158 @@
 # Changelog
 
+- Completed Chapter 36, *Creating BIAN-Aligned Business Scenarios*, with an event-first scenario method, interaction levels, human work, decisions, technical exchanges, events, controls, governance and reusable template.
+- Added and visually reviewed `FIG-36-01` at native 566 by 712 pixels; added four reviews, the quality gate, glossary definition and proposed `DEC-044`. Existing registered official BIAN and OMG sources were sufficient.
+- Completed Chapter 35, *Modelling Bank Value Streams with BIAN*, with a value-stream definition method, full-bank portfolio, six banking examples, capability and candidate BIAN mapping guidance, governance, measures, exercise and review checklist.
+- Added, rendered and visually inspected corrected `FIG-35-01` at native 690 by 814 pixels after its separate specification checkpoint; distinct row-aligned bands separate stages, capabilities and candidate BIAN analysis, and the figure remains at `Review`.
+- Added four Chapter 35 review passes, its quality gate, value-stream glossary terms and proposed decision `DEC-043`. Existing official Open Group and BIAN sources were sufficient, so no new source note was required.
+- Fixed the remaining `FIG-34-01` ownership-label overlap by placing the owner above the process with a vertical `is accountable for` relationship. Native 711 by 861 pixel output remains within the page-readability limits with 12-pixel node and 11-pixel relationship text.
+- Corrected `FIG-34-01` trace semantics so every outcome, control, measure, capability, BIAN and detail relationship originates independently at the end-to-end process. Hidden links now constrain layout only; native output is 617 by 789 pixels with 12-pixel node and 11-pixel relationship text.
+- Improved `FIG-34-01` page readability by regenerating it natively at 610 by 938 pixels without post-render scaling. Confirmed 12-pixel node text, 11-pixel relationship text and the semantically directed `is accountable for` owner-to-process relationship.
+- Completed Chapter 34, *Complete Bank Business Process Architecture*, with a full-bank process catalogue, hierarchy, classifications, ownership, controls, measures, exceptions, BIAN relationship guidance, governance and worked onboarding example.
+- Added, rendered and visually inspected `FIG-34-01` after its separate 2026-07-12 specification checkpoint; the figure remains at `Review`.
+- Added official BIAN portal research and source registration, four review passes, the Chapter 34 quality gate, process-governance glossary terms and proposed decision `DEC-042`.
+
+## 2026-07-11
+
+- Improved `FIG-33-01` page readability by regenerating it natively at 695 by 899 pixels without post-render scaling. Confirmed 12-pixel node and relationship text and a 14-pixel title at intended book-page width.
+- Completed Chapter 33, *Defining the Full Banking Operating Model*, with a governed model set, qualified cross-layer traceability, Horizon Bank onboarding example, exercise, mistakes and review checklist.
+- Added, rendered and visually inspected `FIG-33-01` as SVG and PNG after its separate author-authorised specification checkpoint; the figure remains at `Review`.
+- Added four review passes, the Chapter 33 quality gate, operating-model glossary terms and proposed decision `DEC-041`. Reused registered official BIAN sources, so no new source note was required.
+
+- Regenerated `FIG-32-01` at native 699 by 468 pixels without post-render scaling. Confirmed 11-pixel node and relationship text, a 14-pixel title, and the corrected Payments runtime to `PaymentInstructionAccepted` direction labelled `consumes or produces`.
+- Corrected `FIG-32-01` after the 720 by 442 version failed to implement the specified three-band Horizon Bank worked thread. Recorded the author-authorised correction before regeneration, then produced a compact three-band relationship view using only the controlled relationship labels.
+- Completed Chapter 32, *How BIAN Relates to Other Modelling Techniques*, with qualified mappings, selection limits, a Horizon Bank payment trace, practical exercise and review checklist.
+- Added `FIG-32-01` through a separate specification checkpoint, then rendered and inspected page-readable SVG and PNG exports at `Review`.
+- Added four review passes, the Chapter 32 quality gate, controlled term `Qualified mapping` and proposed decision `DEC-040`. Reused the verified official source set, so no new source was added.
+- Completed Chapter 31, *Introduction to BIAN*, using verified official BIAN sources.
+- Added and reviewed `FIG-31-01`, three BIAN source notes, four review passes, the chapter quality gate and `DEC-039`.
+- Recorded an author-authorised correction after the initial 1656 by 1009 `FIG-31-01` render proved wider than the compact book-page target. Regenerated it as a 700 by 581 compact landscape with four explicitly labelled evidence relationships, inspected it at native and intended width, and passed all six repository checks plus `git diff --check`.
+
+## 2026-07-11: Reviewed Part IV consistency
+
+- Audited Chapters 24 to 30 as one iterative lifecycle thread, including artefact flow, terminology, acronyms, examples, transitions, cross-references, figures, evidence and status records.
+- Made `FIG-28-01` explicitly carry the Online Store checkout identifiers, evidence and payment-timeout finding from Chapters 25 to 27.
+- Corrected `FIG-29-01` so architecture records `inform approved change` rather than implying that records hold change authority.
+- Committed both specification corrections before regenerating and visually reviewing the diagram assets. Both figures remain at `Review`.
+
+## 2026-07-11: Compacted Chapter 30 migration figure
+
+- Reworked `FIG-30-01` into a `441 × 721` page-readable portrait while preserving required migration nodes, labelled decisions, fallback and feedback.
+- Regenerated SVG and PNG exports, inspected native and intended book-width rendering, and updated production and review evidence. The figure remains at `Review`.
+
+## 2026-07-11: Completed Chapter 30, Change and Migration
+
+- Replaced the outline with beginner-first guidance on triggers, impact, transition architectures, dependencies, waves, migration patterns, data reconciliation, cutover, fallback, decommissioning, readiness, governance, benefits and post-change feedback.
+- Added and visually reviewed `FIG-30-01` at `Review`, plus the source note, four review records and quality gate.
+- Recorded proposed governance decision `DEC-038` and synchronised chapter and diagram registers without marking any item `Approved`.
+
+- Completed Chapter 29 on operational readiness, ownership, observability, service objectives, response, recovery, reconciliation and support feedback.
+- Added `FIG-29-01` through a separate specification commit, then rendered SVG and PNG exports and retained the figure at Review.
+- Added primary-source notes, review records, governance decision `DEC-037`, and synchronised status, plan and registers.
+
+- Clarified that `FIG-28-01` intentionally uses compact vertically staggered outcome choices, then regenerated both exports byte-identically and re-inspected the 759 by 603 pixel page-readable result.
+- Corrected Chapter 28 governance by removing its duplicate status row, synchronising its detailed book plan and adding its standard quality-gate record.
+- Re-specified and regenerated `FIG-28-01` as a compact 759 by 603 pixel portrait figure after recording the earlier page-height mismatch; native-size inspection confirmed accessibility and page readability.
+- Completed Chapter 28 on evidence-led architecture review, including review purpose, timing, types, preparation, stakeholder questions, quality attributes, findings, outcomes, exceptions and follow-up.
+- Added `FIG-28-01` through separate initial and corrected specification checkpoints, then rendered and visually inspected its SVG and PNG exports at `Review`, not `Approved`.
+- Added primary-source interpretation notes, four chapter review records, the governance decision `DEC-036`, status and diagram-register updates.
+
+- Connected Chapter 27 responsibility design explicitly to repository evidence in `FIG-27-01`, regenerated both exports, and revalidated the compact page-width layout.
+
+- Corrected Chapter 27 governance and production evidence before final figure regeneration: synchronised its master status row, expanded HTTP and BIAN at first use, corrected the official AsyncAPI 3.1.0 link, and revised the authorised figure specification from its initial portrait layout to a page-readable landscape layout.
+- Regenerated `FIG-27-01` from the final landscape specification and recorded separate SVG and PNG dimensions, native-size inspection, and fresh results for all six required repository checks.
+
+## 2026-07-11
+
+- Completed Chapter 27 on detailed design and implementation, including contracts, physical design, controls, runtime configuration, observability, traceability and implementation feedback.
+- Added and reviewed `FIG-27-01`, an original implementation evidence thread, plus OpenAPI 3.1.1 source evidence and `DEC-035`.
+
+## 2026-07-11: Correct and regenerate Chapter 26 diagram
+
+- Added an independently auditable corrected specification checkpoint for `FIG-26-01`, then regenerated its source and exports.
+- Reworked the figure into a 730 by 731 pixel top-to-bottom layout with five separate views, labelled trace links and iterative feedback.
+- Reinspected the native PNG and restored the figure to `Review` and Chapter 26 to `Ready for Author Approval`.
+
+## 2026-07-11: Complete Chapter 26 solution design
+
+- Completed the beginner solution-design lifecycle chapter with drivers, options, trade-offs, responsibilities, interactions, information, security, deployment, ADRs and traceability.
+- Added four review passes, a quality gate and proposed `DEC-034`.
+- Added authorised `FIG-26-01` specification and PlantUML source; the rendered figure remains at `Review`, not `Approved`.
+- Moved Chapter 26 to `Ready for Author Approval`, not `Approved`.
+
+## 2026-07-11: Complete Chapter 25 requirements analysis
+
+- Completed the requirements-analysis lifecycle chapter with a 2,000 to 4,000 word beginner treatment of requirement types, scenarios, quality attributes, traceability, prioritisation and assessment.
+- Added three primary-source notes, four review passes, a quality gate and proposed `DEC-033`.
+- Recorded the author's 2026-07-11 specification-revision and production authority for portrait `FIG-25-01`; source is recovered before regenerated exports and the figure remains at `Review`.
+- Moved Chapter 25 to `Ready for Author Approval`, not `Approved`.
+
+## 2026-07-11: Label Chapter 24 discovery relationships
+
+- Labelled all five evidence-to-view arrows `informs` and all five view-to-synthesis arrows `contributes` in `FIG-24-01`.
+- Rerendered and inspected the 735 by 656 pixel page-width PNG and corresponding SVG, and aligned the accessibility and review evidence.
+
+## 2026-07-11: Restore separate Chapter 24 discovery view nodes
+
+- Replaced the aggregated `FIG-24-01` discovery panel with five separate labelled nodes and explicit evidence-to-view and view-to-synthesis arrows.
+- Preserved the feedback loop in a 724 by 711 pixel page-width PNG and corresponding SVG, then updated review and gate evidence.
+
+## 2026-07-11: Correct Chapter 24 figure page fit
+
+- Replaced the 1520-pixel-wide `FIG-24-01` layout with a 717 by 564 pixel portrait PNG and corresponding SVG while preserving its model mappings and iterative feedback.
+- Reinspected the figure at intended book width and updated its specification, reviews, gate and status evidence.
+
+## 2026-07-11: Complete Chapter 24 discovery and problem definition
+
+- Completed the chapter, Horizon Bank worked example, Simple Online Store exercise, four reviews and quality gate.
+- Added `FIG-24-01` specification, PlantUML source, SVG and PNG exports under the author's 2026-07-11 production authorisation.
+
+## 2026-07-11 - Part III consistency pass
+
+- Reviewed Chapters 14 to 23 together for selection advice, terminology, acronym use,
+  example naming, transitions, cross-references, figure conventions and status evidence.
+- Added the Part III review record under `reviews/consistency-review/`.
+- Registered recurring Simple Online Store systems and internal elements in the
+  controlled example file.
+- Preserved all chapter and diagram approval states and documented the author-gated
+  Chapter 14 and Chapter 18 figure work as deferred.
+- Verification passed: structure, links, terminology, diagram validation, diagram
+  register and word-count checks, plus `git diff --check`.
+
+## 2026-07-11
+
+### Completed Chapter 23 decisions and business rules
+
+- Drafted Chapter 23 to `Ready for Author Approval` as a question-led decision-artefact selection chapter.
+- Added the primary ADR source note and reused official DMN 1.5 and BPMN 2.0.2 research.
+- Recorded the author's 2026-07-11 production authorisation before creating `FIG-23-01` source and exports.
+- Rendered and visually inspected SVG and PNG exports; the figure remains at `Review`, not `Approved`.
+- Added four review passes, quality-gate evidence, `DEC-031` and repository tracking updates.
+- Clarified the worked table's `Unique` hit policy and missing-input rule, expanded the exercise answer, corrected the canonical BPMN source key and recorded Chapter 23 use in reused source notes.
+
+## 2026-07-11
+
+### Completed Chapter 22 transformation and migration
+
+- Drafted Chapter 22 to `Ready for Author Approval` as a question-led transformation-view selection chapter.
+- Added a focused ArchiMate transformation research note and reused `[OPEN-GROUP-ARCHIMATE-4]`.
+- Recorded the author's 2026-07-11 production authorisation in the `FIG-22-01` specification before creating its PlantUML source.
+- Rendered and visually inspected the SVG and PNG exports; the figure remains at `Review`, not `Approved`.
+- Added technical, beginner, consistency, final and quality-gate review evidence.
+- Recorded proposed `DEC-030` and updated chapter and diagram tracking.
+
+## 2026-07-11
+
+### Completed Chapter 21 security architecture
+
+- Drafted Chapter 21 as a beginner-first security-view selection chapter with Horizon Bank worked example and a distinct Online Store exercise.
+- Added, rendered and visually reviewed `FIG-21-01` in PlantUML, SVG and PNG; registered it at `Review`.
+- Reused the verified Chapter 12 security research and recorded `DEC-029` as proposed.
+- Added four review passes and the Chapter 21 quality gate.
+- Corrected the payment-release example so identity establishment remains outside its
+  stated scope and the Payments Platform validates received identity context before
+  access authorisation.
+
 All notable repository and manuscript changes are recorded here. This is a project history, not a replacement for Git commits.
 
 ## 2026-08-01
@@ -84,6 +237,51 @@ All notable repository and manuscript changes are recorded here. This is a proje
 - Added, rendered and visually inspected `FIG-25-01`; recorded the author's 2026-07-11 authorisation to proceed without a separate diagram approval pause and kept the figure at `Review`.
 - Added four review records, a chapter quality gate and proposed `DEC-027`.
 - Moved Chapter 25 to `Ready for Author Approval`, not `Approved`.
+
+## 2026-07-11
+
+### Completed Chapter 20 infrastructure and deployment modelling
+
+- Expanded Chapter 20 into a complete selection chapter for runtime placement, network
+  topology, cloud services, Kubernetes, environments, availability, recovery and
+  operational ownership.
+- Added, specified, rendered, visually reviewed and integrated `FIG-20-01`; its register
+  status is `Review`, not `Approved`.
+- Added four review records and the Chapter 20 quality gate.
+- Reused registered infrastructure sources, recorded `DEC-028` as `Proposed`, and moved
+  the chapter to `Ready for Author Approval`.
+- Corrected standalone first-use expansions and dated Chapter 20 review evidence to the
+  2026-07-11 authorisation and figure-production review.
+
+### Produced Chapter 19 data architecture selection guide
+
+- Recorded the author's 2026-07-11 production authorisation for `FIG-19-01` without
+  marking the specification or figure `Approved`.
+- Added the PlantUML source, SVG publication export and PNG review preview for
+  `FIG-19-01`, visually inspected the render and moved it to `Review`.
+- Integrated the figure, accessible explanation and caption into Chapter 19, then
+  updated its status and review evidence.
+
+## 2026-07-10
+
+### Completed Chapter 19 data architecture modelling
+
+- Expanded Chapter 19, **Modelling Data Architecture**, from scaffold to a complete Part
+  III selection chapter covering conceptual, logical and physical data views, ERDs,
+  DFDs, lineage, ownership and stewardship, master and reference data, lifecycle,
+  privacy, retention and data quality.
+- Added `FIG-19-01`, "Choosing the Right Data Architecture View", to the diagram register
+  and created its specification, with source/export deferred pending author approval.
+- Created Chapter 19 technical, beginner, consistency and final review records, plus
+  `reviews/chapter-gates/CH-19-quality-gate.md`.
+- Updated `STATUS.md` so Chapter 19 is `Ready for Author Approval`, not `Approved`.
+- Recorded `DEC-027` as `Proposed` and added controlled glossary terms for data
+  ownership, stewardship, catalogues, master, reference and transaction data.
+- Reused five registered data-modelling source notes; no new source was required.
+- Added the explicit Horizon Bank payment-status worked example required by the approved
+  Chapter 19 structure and defined SVG at first use.
+- Replaced the overlapping payment-status exercise with a distinct Simple Online Store
+  product-data governance transfer task.
 
 ## 2026-07-08
 
