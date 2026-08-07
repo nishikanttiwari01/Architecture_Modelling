@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="962" viewBox="0 0 1360 962" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-58-01. The shared core, and what each context adds to it</title>
+  <desc id="dsc">FIG-58-01. The shared core, and what each context adds to it</desc>
+  <rect x="0" y="0" width="1360" height="962" fill="#FFFFFF"/>
+  <text x="700.0" y="46.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#111827">FIG-58-01. The shared core, and what each context adds to it</text>
+  <rect x="60.0" y="90.0" width="1280.0" height="135.0" rx="0" ry="0" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="66.0" y="111.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">SHARED CORE</text>
+  <text x="66.0" y="130.5" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Every context in this chapter starts here</text>
+  <rect x="90.0" y="138.0" width="395.0" height="75.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="287.5" y="162.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">A context view</text>
+  <text x="287.5" y="180.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">What is inside the scope,</text>
+  <text x="287.5" y="198.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">and who is outside it</text>
+  <rect x="505.0" y="138.0" width="395.0" height="75.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="702.5" y="162.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">A structure view</text>
+  <text x="702.5" y="180.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">The moving parts and</text>
+  <text x="702.5" y="198.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">what each is responsible for</text>
+  <rect x="920.0" y="138.0" width="390.0" height="75.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1F4E79" stroke-width="1"/>
+  <text x="1115.0" y="162.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">A decision record</text>
+  <text x="1115.0" y="180.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Why it is this way,</text>
+  <text x="1115.0" y="198.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">and what was rejected</text>
+  <text x="66.0" y="261.2" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">WHAT EACH CONTEXT ADDS</text>
+  <rect x="60.0" y="280.0" width="310.0" height="105.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="66.0" y="300.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Small application</text>
+  <text x="66.0" y="318.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adds: one sequence view for the</text>
+  <text x="66.0" y="336.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">riskiest interaction</text>
+  <rect x="385.0" y="280.0" width="310.0" height="105.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="391.0" y="300.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Microservices solution</text>
+  <text x="391.0" y="318.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adds: interaction-style view and</text>
+  <text x="391.0" y="336.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">a published contract per service</text>
+  <rect x="710.0" y="280.0" width="310.0" height="105.0" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="1"/>
+  <text x="716.0" y="300.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Enterprise transformation</text>
+  <text x="716.0" y="318.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adds: capability map and a</text>
+  <text x="716.0" y="336.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">current-to-target transition view</text>
+  <rect x="1035.0" y="280.0" width="305.0" height="105.0" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="1"/>
+  <text x="1041.0" y="300.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Business-process transformation</text>
+  <text x="1041.0" y="318.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adds: as-is and to-be process</text>
+  <text x="1041.0" y="336.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">views, plus the decision logic</text>
+  <rect x="60.0" y="400.0" width="310.0" height="105.0" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="1"/>
+  <text x="66.0" y="420.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Data platform</text>
+  <text x="66.0" y="438.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adds: data-domain ownership and</text>
+  <text x="66.0" y="456.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">a lineage view from source to report</text>
+  <rect x="385.0" y="400.0" width="310.0" height="105.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="391.0" y="420.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Integration programme</text>
+  <text x="391.0" y="438.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adds: interface catalogue and one</text>
+  <text x="391.0" y="456.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">end-to-end trace across the estate</text>
+  <rect x="710.0" y="400.0" width="310.0" height="105.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1"/>
+  <text x="716.0" y="420.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Cloud migration</text>
+  <text x="716.0" y="438.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adds: deployment view and an</text>
+  <text x="716.0" y="456.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">explicit cutover and rollback path</text>
+  <rect x="1035.0" y="400.0" width="305.0" height="105.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="1041.0" y="420.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Regulated banking change</text>
+  <text x="1041.0" y="438.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adds: control view, evidence trail</text>
+  <text x="1041.0" y="456.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">and named accountable owners</text>
+  <rect x="60.0" y="530.0" width="1280.0" height="150.0" rx="0" ry="0" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="66.0" y="551.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">THE RULE THAT KEEPS A SET MINIMUM</text>
+  <rect x="90.0" y="578.0" width="395.0" height="88.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B36B00" stroke-width="1"/>
+  <text x="287.5" y="608.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Every figure in the set must be</text>
+  <text x="287.5" y="626.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">traceable to a decision someone</text>
+  <text x="287.5" y="645.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">actually has to make.</text>
+  <rect x="505.0" y="578.0" width="395.0" height="88.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B36B00" stroke-width="1"/>
+  <text x="702.5" y="608.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">If two figures answer the same</text>
+  <text x="702.5" y="626.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">question, delete one. Duplication is</text>
+  <text x="702.5" y="645.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">where drift starts.</text>
+  <rect x="920.0" y="578.0" width="390.0" height="88.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B36B00" stroke-width="1"/>
+  <text x="1115.0" y="608.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Adding a figure is cheap. Keeping</text>
+  <text x="1115.0" y="626.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">it true for three years is not.</text>
+  <text x="1115.0" y="645.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Budget for the second cost.</text>
+  <rect x="60.0" y="700.0" width="1280.0" height="150.0" rx="0" ry="0" fill="#F8DDDA" stroke="#B3261E" stroke-width="2"/>
+  <text x="66.0" y="721.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">DELIBERATELY EXCLUDED FROM EVERY MINIMUM SET</text>
+  <rect x="90.0" y="748.0" width="395.0" height="88.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B3261E" stroke-width="1"/>
+  <text x="287.5" y="778.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Class-level detail</text>
+  <text x="287.5" y="796.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">The code is the better record,</text>
+  <text x="287.5" y="815.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">and it stays current for free.</text>
+  <rect x="505.0" y="748.0" width="395.0" height="88.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B3261E" stroke-width="1"/>
+  <text x="702.5" y="778.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">A full estate landscape</text>
+  <text x="702.5" y="796.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Nobody reads it, and it is wrong</text>
+  <text x="702.5" y="815.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">within a quarter.</text>
+  <rect x="920.0" y="748.0" width="390.0" height="88.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B3261E" stroke-width="1"/>
+  <text x="1115.0" y="778.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">Vendor product topology</text>
+  <text x="1115.0" y="796.9" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">It belongs to the supplier and</text>
+  <text x="1115.0" y="815.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">changes without asking you.</text>
+  <rect x="60.0" y="870.0" width="1280.0" height="72.0" rx="0" ry="0" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="66.0" y="889.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">How to read this figure: take the shared core at the top, then add only the row that matches your context. The additions are cumulative within a context, not across contexts. Every band states its meaning in its heading,</text>
+  <text x="66.0" y="905.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">so the figure survives greyscale printing and colour carries no meaning by itself.</text>
+</svg>

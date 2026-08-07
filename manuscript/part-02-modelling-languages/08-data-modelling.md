@@ -27,7 +27,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 7: ArchiMate
+Chapter 2 is enough preparation. Data modelling is where many readers arrive with existing habits from database design, so the more useful preparation is a willingness to separate the conceptual question, what things exist and how do they relate, from the physical one, how is that stored.
 
 ## Required models and artefacts
 

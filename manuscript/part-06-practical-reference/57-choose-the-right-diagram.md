@@ -118,6 +118,12 @@ Finally, colour must not be the only visual means of conveying information, indi
 
 ## Decision tree
 
+![The five ordered steps that turn an architecture question into one diagram, with the stop condition at step one](../../diagrams/exported/svg/FIG-57-01-diagram-selection-decision-path.svg)
+
+Figure FIG-57-01. Question-first diagram selection path. It runs the same five steps described above, in order, and marks the two places where the method tells you to stop: when no decision is blocked, and when a second question tempts you to overload the first figure.
+
+Work down the figure once for each diagram you intend to draw. Most unreadable figures come from skipping a step rather than from choosing the wrong notation at the end of it.
+
 Follow this in order. Step 0 is not optional.
 
 - **Step 0. Name the decision.** Write the question, the person who must act and the date. If you cannot, stop and run discovery instead of drawing.

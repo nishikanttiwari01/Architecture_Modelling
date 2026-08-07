@@ -26,12 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 11: Infrastructure and Deployment Modelling
-- Chapter 12: Security Modelling
-- Chapter 29: Operations and Support
-- Chapter 34: Full Bank Application and Integration Landscape
-- Chapter 50: BIAN-Aligned Application, Software-Service and Team Boundaries
-- Chapter 51: APIs, Events, Commands, Batch, Files, Workflow and External Networks
+This chapter is where logical design meets a running estate, so it draws on more of the book than most. Chapter 50 supplies the boundary reasoning and Chapter 51 the contracts. Chapters 11 and 12 supply deployment and security modelling, and Chapter 29 supplies the operational view. Read Chapter 50 first if you read only one, because deployment questions are unanswerable until responsibility is settled.
 
 ## Required models and artefacts
 

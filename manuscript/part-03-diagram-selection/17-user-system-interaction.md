@@ -34,11 +34,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 4: UML: Unified Modeling Language
-- Chapter 5: The C4 Model
-- Chapter 6: BPMN: Business Process Model and Notation
-- Chapter 15: Modelling Business Processes
-- Chapter 16: Modelling Software Structure
+Chapter 4 supplies the sequence and use case diagrams this chapter selects between. Chapter 6 is worth having if the interaction you are modelling crosses an organisational boundary, because the choice between a process view and an interaction view is often the real question.
 
 ## Required models and artefacts
 

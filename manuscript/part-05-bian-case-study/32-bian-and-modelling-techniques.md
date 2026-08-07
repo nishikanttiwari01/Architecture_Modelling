@@ -25,7 +25,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 31: BIAN Essentials and the Case-Study Method
+This chapter assumes no banking background at all, which is the point of putting it here. Chapter 31 explains why the case study exists and how to read it. If you already work in a bank, treat this chapter as a shared vocabulary rather than as instruction, because later chapters lean on the specific words it fixes.
 
 ## Required models and artefacts
 

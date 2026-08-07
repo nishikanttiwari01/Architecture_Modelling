@@ -26,7 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 4: UML: Unified Modeling Language
+Read Chapter 2 for the idea of an abstraction level, which C4 turns into its whole structure. You do not need Chapter 4 first: C4 is not a UML profile and does not depend on it. Reading them together is useful mainly for the contrast, because the two answer different questions.
 
 ## Required models and artefacts
 

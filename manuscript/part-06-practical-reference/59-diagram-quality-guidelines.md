@@ -205,6 +205,12 @@ Two criteria stay put, and saying so is the point. Placed text size stays at 1, 
 
 ## Quick-reference summary
 
+![Four ordered quality gates, with each marked as needing human judgement or open to automation](../../diagrams/exported/svg/FIG-59-01-diagram-quality-gate.svg)
+
+Figure FIG-59-01. What a figure must survive before it is published. The gates run in order because a beautifully legible figure that answers no question still fails, and the right-hand column says which gates you can hand to a script.
+
+The ordering matters for cost. Gate 1 failures need the figure rethought; Gate 3 failures usually need only a redraw at a larger size or a shorter label.
+
 | Rule | Check | Threshold |
 |---|---|---|
 | One purpose per diagram | Reverse read; deletion test | Reviewer's question matches the specification |

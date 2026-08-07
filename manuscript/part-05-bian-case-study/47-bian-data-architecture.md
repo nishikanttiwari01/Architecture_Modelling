@@ -26,9 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 35: Horizon Bank Information and Data Architecture
-- Chapter 36: Horizon Bank Technology, Security, Resilience and Operations Architecture
-- Chapter 46: Finance, Accounting, General Ledger, Reconciliation, Tax and Reporting
+Risk and financial crime cut across every domain, so this chapter is best read after at least two of Chapters 37 to 46, whichever match your work. Chapter 36 supplies the control architecture and Chapter 12 supplies the security modelling vocabulary. The three-lines material assumes no prior audit background.
 
 ## Required models and artefacts
 

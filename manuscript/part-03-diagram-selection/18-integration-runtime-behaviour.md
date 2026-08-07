@@ -32,13 +32,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 4: UML: Unified Modeling Language
-- Chapter 5: The C4 Model
-- Chapter 6: BPMN: Business Process Model and Notation
-- Chapter 8: Data Modelling
-- Chapter 10: Domain and Event Modelling
-- Chapter 16: Modelling Software Structure
-- Chapter 17: Modelling User and System Interaction
+Chapter 4 supplies sequence diagrams and Chapter 10 supplies the event vocabulary, and both earn their place here. Chapter 5 helps if you are working at container level. Integration is the subject where mixing abstraction levels does the most damage, so Chapter 2 is worth a second look.
 
 ## Required models and artefacts
 

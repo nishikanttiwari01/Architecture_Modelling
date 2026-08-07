@@ -28,7 +28,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 9: Decision Modelling and DMN
+Chapter 8 is worth reading first, because domain and event modelling both concern themselves with meaning rather than storage, and the contrast makes each clearer. Beyond that, the only real prerequisite is a domain you know well enough to argue about.
 
 ## Required models and artefacts
 

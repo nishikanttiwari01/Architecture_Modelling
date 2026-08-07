@@ -25,10 +25,7 @@ By the end of this chapter, you should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 33: Enterprise Business Architecture of Horizon Bank
-- Chapter 34: Full Bank Application and Integration Landscape
-- Chapter 35: Enterprise Information and Data Architecture
-- Chapter 36: Technology, Security, Resilience and Operating Architecture
+This is the first domain chapter, so it leans on the enterprise baseline more than any that follow. Chapters 33 to 36 build that baseline: the business architecture, the application landscape, the information and data architecture, and the technology and control architecture. You do not need all four in detail. What you do need is the habit of reading a responsibility from the catalogues under `examples/horizon-bank/` rather than assuming it.
 
 ## Required models and artefacts
 

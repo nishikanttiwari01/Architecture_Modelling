@@ -26,7 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 1: What Is Architecture Modelling?
+You need only Chapter 1, and only its central idea: a model is a deliberate simplification kept for a purpose. Everything else here is built from scratch. If the words view, viewpoint and model already feel interchangeable to you, that is the confusion this chapter exists to clear up.
 
 ## Required models and artefacts
 

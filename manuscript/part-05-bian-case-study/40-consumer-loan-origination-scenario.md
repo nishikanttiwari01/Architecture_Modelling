@@ -25,10 +25,7 @@ By the end of this chapter, you should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 39: Lending and Credit: Consumer, Mortgage, SME and Corporate
-- Chapter 35: Enterprise Information and Data Architecture
-- Chapter 36: Technology, Security, Resilience and Operating Architecture
-- Chapter 41: Payments, Clearing, Settlement, Correspondent Banking and Foreign Exchange
+Chapter 39 is the direct prerequisite, because collateral, limits and exposure only make sense once origination has been modelled. The enterprise baseline in Chapters 33 to 36 supplies the landscape. This chapter also depends more heavily than most on accounting consequence, which Chapter 35 sets up.
 
 ## Required models and artefacts
 

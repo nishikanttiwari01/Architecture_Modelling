@@ -26,9 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 4: UML: Unified Modeling Language
-- Chapter 5: The C4 Model
-- Chapter 15: Modelling Business Processes
+Chapter 5 is the one that matters, because C4 provides most of the vocabulary used here. Chapter 4 is useful when you need the finer-grained UML views this chapter recommends sparingly. You do not need both before starting.
 
 ## Required models and artefacts
 

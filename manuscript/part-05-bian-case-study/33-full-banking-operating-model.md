@@ -21,7 +21,7 @@ By the end of this chapter, the reader should be able to distinguish stakeholder
 
 ## Prerequisites and dependencies
 
-- Chapter 32: How a Full-Service Bank Works
+Chapter 32 supplies the banking vocabulary this chapter arranges into an architecture, so read it first if the terms are new. Chapter 14 supplies capability and value-stream modelling. The Horizon Bank catalogues under `examples/horizon-bank/` are the reference throughout, and it is worth opening them alongside this chapter.
 
 ## Required models and artefacts
 

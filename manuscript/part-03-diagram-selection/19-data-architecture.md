@@ -29,9 +29,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 8: Data Modelling
-- Chapter 10: Domain and Event Modelling
-- Chapter 18: Modelling Integration and Runtime Behaviour
+Chapter 8 is the real prerequisite, since this chapter selects between the data views it teaches. Chapter 10 helps when ownership of meaning is contested, and Chapter 18 helps when data moves between systems rather than sitting still. Take the first, and the others as you need them.
 
 ## Required models and artefacts
 

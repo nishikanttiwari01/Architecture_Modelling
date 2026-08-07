@@ -26,7 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 5: The C4 Model
+Chapter 2 supplies view and viewpoint, and Chapter 3 supplies the reading habit. No prior process-modelling experience is assumed. If you have drawn flowcharts, you already have most of the intuition; what BPMN adds is precision about who performs each step and what happens when one fails.
 
 ## Required models and artefacts
 

@@ -26,11 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 4: UML: Unified Modeling Language
-- Chapter 6: BPMN: Business Process Model and Notation
-- Chapter 9: Decision Modelling and DMN
-- Chapter 13: Other Useful Modelling Approaches
-- Chapter 14: Modelling Business Strategy and Capabilities
+Chapter 6 teaches the notation this chapter selects between, so read it first if BPMN is new to you. Chapter 9 helps when the process you are modelling turns on a decision. This chapter is about choosing, not about syntax, so a working familiarity is enough.
 
 ## Required models and artefacts
 

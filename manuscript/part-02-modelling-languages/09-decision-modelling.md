@@ -29,7 +29,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 8: Data Modelling
+Chapter 6 helps, because a decision usually sits inside a process and this chapter explains why pulling it out is worth the effort. That is a helpful sequence rather than a hard requirement. If decisions in your organisation currently live in code comments and email threads, you can start here.
 
 ## Required models and artefacts
 

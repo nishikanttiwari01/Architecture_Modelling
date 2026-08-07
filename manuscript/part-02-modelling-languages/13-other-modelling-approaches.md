@@ -26,12 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 2: Model, View and Viewpoint
-- Chapter 3: How to Read Architecture Diagrams
-- Chapter 5: The C4 Model
-- Chapter 7: ArchiMate
-- Chapter 10: Domain and Event Modelling
-- Chapter 12: Security Modelling
+Read Chapters 2 and 3 first. Beyond that, this chapter is deliberately samplable: each approach stands on its own, and you can jump to the one you need. C4, ArchiMate, domain and event modelling and security modelling each get a fuller treatment elsewhere in Part II, and this chapter points to those rather than repeating them.
 
 ## Required models and artefacts
 

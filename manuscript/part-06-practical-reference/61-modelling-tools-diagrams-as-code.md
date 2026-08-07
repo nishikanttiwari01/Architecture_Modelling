@@ -167,6 +167,12 @@ Three practices make any of these reviewable. Keep one figure per file with a st
 
 ## Generation and publishing
 
+![Five pipeline stages from text source to committed export, each paired with the failure that appears without it](../../diagrams/exported/svg/FIG-61-01-diagrams-as-code-pipeline.svg)
+
+Figure FIG-61-01. A diagrams-as-code pipeline, and what fails without each stage. The row beneath the pipeline is the argument for building each stage: it names the observable state of a team that skipped it.
+
+The lower band is the choice you make once and then live with. None of the three families is better than the others, and the trade-off that matters most is usually whether you need to control layout.
+
 A pipeline is trustworthy when four things hold: the source of truth is text, the render is deterministic, the export is committed, and a check fails the build when export and source disagree. A fifth property, a review a human actually performs, stops the other four becoming theatre. This repository is one implementation of that shape, not the only correct one.
 
 **A register lists every figure.** `DIAGRAM_REGISTER.md` holds a row per figure with identifier, chapter, title, purpose, audience, notation, source path, export path, status and owner, added before the source file exists. `scripts/check-diagram-register.py` fails on a malformed row, a duplicate identifier, a chapter column disagreeing with the identifier, an invalid status, or a figure claiming `Review` or `Exported` status whose source or export file is missing.

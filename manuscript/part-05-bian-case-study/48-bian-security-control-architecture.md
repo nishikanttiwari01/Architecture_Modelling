@@ -26,9 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 33: Horizon Bank Enterprise Business Architecture
-- Chapter 34: Horizon Bank Application and Integration Landscape
-- Chapter 47: Risk, Compliance, Financial Crime, Fraud, Audit and Legal
+Channels and shared services touch every domain, so read this after any two of the domain chapters rather than before them. Chapter 34 supplies the application landscape and Chapter 37 supplies the party foundation. The recurring theme, that a shared capability must not quietly acquire domain authority, is easier to see once you have watched a domain claim it.
 
 ## Required models and artefacts
 

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="24.7.17"><diagram id="FIG-60-01" name="Page-1"><mxGraphModel page="1" pageWidth="1400" pageHeight="1150"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="t" value="FIG-60-01. From symptom on the page to the decision it damages" style="text;html=1;figtitle=1;align=center;fontSize=24;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="150" y="16" width="1100" height="40" as="geometry"/></mxCell>
+
+<mxCell id="h1" value="WHAT YOU SEE" style="text;html=1;align=left;fontSize=15;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="80" width="380" height="26" as="geometry"/></mxCell>
+<mxCell id="h2" value="WHAT IT COSTS A REAL DECISION" style="text;html=1;align=left;fontSize=15;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="500" y="80" width="440" height="26" as="geometry"/></mxCell>
+<mxCell id="h3" value="SMALLEST FIX" style="text;html=1;align=left;fontSize=15;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1000" y="80" width="340" height="26" as="geometry"/></mxCell>
+
+<mxCell id="s1" value="Everything on one page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="115" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d1" value="Nobody can find the one thing they came for,&#xa;so the figure is never opened twice" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="115" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f1" value="Split by question, not by size" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="115" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="s2" value="Unlabelled arrows" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="190" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d2" value="Two teams read the same line as a call and&#xa;as a nightly file, and both build to it" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="190" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f2" value="Add a verb and a direction" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="190" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="s3" value="Mixed abstraction levels" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="265" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d3" value="A business reader and an engineer disagree&#xa;about scope while both point at the figure" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="265" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f3" value="Promote or demote the odd element" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="265" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="s4" value="Colour is the only cue" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="340" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d4" value="The figure loses its meaning in a printed pack&#xa;and for readers with colour-vision deficiency" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="340" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f4" value="Repeat the meaning in a word" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="340" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="s5" value="Boxes without responsibilities" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="415" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d5" value="Two systems both claim to own the customer&#xa;record, and the conflict surfaces in testing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="415" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f5" value="Name one owner per box" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="415" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="s6" value="No protocol or mechanism shown" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="490" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d6" value="Failure, retry and ordering behaviour cannot&#xa;be designed, so it is discovered in production" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="490" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f6" value="State the interaction style" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="490" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="s7" value="No single source of truth" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="565" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d7" value="Three versions circulate and the meeting&#xa;argues about which one is current" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="565" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f7" value="Register it and link to the source" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="565" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="s8" value="Stale diagram, no owner" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="640" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d8" value="A decision is taken on an estate that has not&#xa;existed for a year" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="640" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f8" value="Give it an owner and a review date" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="640" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="s9" value="The tool chose the notation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8DDDA;strokeColor=#B3261E;strokeWidth=2;fontSize=14;" vertex="1" parent="1"><mxGeometry x="60" y="715" width="380" height="60" as="geometry"/></mxCell>
+<mxCell id="d9" value="The figure answers the question the template&#xa;could draw, not the one that was asked" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="715" width="440" height="60" as="geometry"/></mxCell>
+<mxCell id="f9" value="Restate the question, then redraw" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F0F0;strokeColor=#007C83;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1000" y="715" width="340" height="60" as="geometry"/></mxCell>
+
+<mxCell id="fair" value="EVERY ONE OF THESE IS SOMETIMES CORRECT. A single dense page is right for a wall poster nobody must read alone. An unlabelled arrow is fine when the caption defines every line. Judge the symptom against the decision the figure exists to support, never against a rule.&#xa;&#xa;The one-minute test that catches most of them: hand the figure to someone who did not draw it and ask what decision it lets them make. If they hesitate, the row above tells you where to look." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF0CC;strokeColor=#B36B00;strokeWidth=2;fontSize=14;align=left;verticalAlign=top;" vertex="1" parent="1"><mxGeometry x="60" y="800" width="1280" height="130" as="geometry"/></mxCell>
+
+<mxCell id="legend" value="How to read this figure: read left to right along one row. The left column is what a reviewer notices, the middle column is the cost that makes it worth raising, and the right column is the smallest change that removes it. Heavy red borders mark symptoms and teal borders mark fixes, and both repeat that meaning in the column headings, so the figure works in greyscale." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5F6368;fontSize=13;align=left;verticalAlign=top;" vertex="1" parent="1"><mxGeometry x="60" y="950" width="1280" height="80" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>

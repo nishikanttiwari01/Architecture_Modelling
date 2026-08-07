@@ -189,6 +189,12 @@ The outcome is *revise and return* on the authority question, then *proceed with
 
 ## Quick-reference summary
 
+![Nine review types mapped to the delivery stage by which each must be complete, with a four-level severity split](../../diagrams/exported/svg/FIG-62-01-review-coverage-across-lifecycle.svg)
+
+Figure FIG-62-01. Which review must have happened by which stage. Read a column as everything due by the end of that stage, or a row as one review type.
+
+The severity band is the part most review processes lack. A review that returns forty undifferentiated comments has failed, because the author cannot tell what stops delivery from what is a preference.
+
 | Review | Cannot proceed without | Primary evidence | Most common blocking trigger |
 |---|---|---|---|
 | General diagram | A reviewer who did not draw it | Versioned model and caption | Unlabelled dependency hiding risk |

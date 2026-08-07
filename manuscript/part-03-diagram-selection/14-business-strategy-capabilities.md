@@ -27,10 +27,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 2: Model, View and Viewpoint
-- Chapter 3: How to Read Architecture Diagrams
-- Chapter 7: ArchiMate
-- Chapter 13: Other Useful Modelling Approaches
+Chapter 2 supplies view and viewpoint, and Chapter 13 introduces capability and value-stream thinking in outline. If you have never had to explain to an executive why a capability is not a department or a system, start with Chapter 13. ArchiMate in Chapter 7 gives one formal way to express these ideas, but it is an option here rather than a requirement.
 
 ## Required models and artefacts
 

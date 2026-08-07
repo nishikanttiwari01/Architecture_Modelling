@@ -26,9 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 10: Domain and Event Modelling
-- Chapter 34: Full Bank Application and Integration Landscape
-- Chapter 49: BIAN Mapping Method and Full-Stack Traceability
+Chapter 49 establishes how a candidate BIAN mapping is evidenced, and this chapter depends on that discipline rather than on its conclusions. Chapter 16 supplies the software-structure vocabulary. The distinction this chapter turns on, between a logical application, a deployable service and a team, is introduced in Chapter 34 and is worth revisiting.
 
 ## Required models and artefacts
 

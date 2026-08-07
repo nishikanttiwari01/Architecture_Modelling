@@ -25,9 +25,7 @@ By the end of this chapter, you should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 37: Customer, Party, CRM, Sales, Onboarding, KYC and Customer Servicing
-- Chapter 35: Enterprise Information and Data Architecture
-- Chapter 36: Technology, Security, Resilience and Operating Architecture
+Chapter 37 establishes the party and customer foundation that every account sits on, so read it first. The enterprise baseline in Chapters 33 to 36 supplies the landscape, and the Horizon Bank catalogues supply the identifiers. Deposits are where accounting consequences first become unavoidable, so Chapter 35 on information and authority repays a second look.
 
 ## Required models and artefacts
 

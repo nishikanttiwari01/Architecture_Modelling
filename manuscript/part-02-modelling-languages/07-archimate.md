@@ -26,7 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 6: BPMN: Business Process Model and Notation
+Chapter 2 matters here, because ArchiMate is organised by layer and you need the idea of an abstraction level to see why. Chapter 4 and Chapter 5 are useful contrast rather than prerequisite. ArchiMate answers a question neither of them does, which is how business, application and technology concerns connect.
 
 ## Required models and artefacts
 

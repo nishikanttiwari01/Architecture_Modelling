@@ -26,11 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 3: How to Read Architecture Diagrams
-- Chapter 4: Unified Modeling Language (UML)
-- Chapter 6: Business Process Model and Notation (BPMN)
-- Chapter 8: Data Modelling
-- Chapter 11: Infrastructure and Deployment Modelling
+Chapter 2 supplies the vocabulary. Chapter 11 is useful but not required, since security concerns cut across every layer rather than sitting on top of infrastructure. What this chapter does assume is that you are willing to model what an attacker can do, not only what a user is supposed to do.
 
 ## Required models and artefacts
 

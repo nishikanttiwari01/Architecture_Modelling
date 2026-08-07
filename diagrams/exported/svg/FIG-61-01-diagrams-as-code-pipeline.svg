@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="890" viewBox="0 0 1360 890" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-61-01. A diagrams-as-code pipeline, and what fails without each stage</title>
+  <desc id="dsc">FIG-61-01. A diagrams-as-code pipeline, and what fails without each stage</desc>
+  <rect x="0" y="0" width="1360" height="890" fill="#FFFFFF"/>
+  <text x="700.0" y="46.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#111827">FIG-61-01. A diagrams-as-code pipeline, and what fails without each stage</text>
+  <rect x="60.0" y="100.0" width="235.0" height="150.0" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="66.0" y="121.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">1. SOURCE</text>
+  <text x="66.0" y="140.5" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Text, in the repository</text>
+  <text x="82.0" y="169.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">PlantUML, Mermaid,</text>
+  <text x="82.0" y="185.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Structurizr DSL, BPMN XML</text>
+  <text x="82.0" y="202.8" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">or Draw.io XML</text>
+  <text x="82.0" y="236.6" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Reviewable in a pull request</text>
+  <rect x="325.0" y="100.0" width="235.0" height="150.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="2"/>
+  <text x="331.0" y="121.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">2. RENDER</text>
+  <text x="331.0" y="140.5" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Deterministic</text>
+  <text x="347.0" y="169.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">One command regenerates</text>
+  <text x="347.0" y="185.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">every export from source</text>
+  <text x="347.0" y="219.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Same input always gives</text>
+  <text x="347.0" y="236.6" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">the same output</text>
+  <rect x="590.0" y="100.0" width="235.0" height="150.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="596.0" y="121.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">3. VALIDATE</text>
+  <text x="596.0" y="140.5" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Fails the build</text>
+  <text x="612.0" y="169.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Every figure is registered</text>
+  <text x="612.0" y="185.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Every export exists</text>
+  <text x="612.0" y="202.8" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">No export is stale</text>
+  <text x="612.0" y="219.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Quality is measured,</text>
+  <text x="612.0" y="236.6" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">not asserted</text>
+  <rect x="855.0" y="100.0" width="235.0" height="150.0" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="2"/>
+  <text x="861.0" y="121.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">4. REVIEW</text>
+  <text x="861.0" y="140.5" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Human judgement</text>
+  <text x="877.0" y="169.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Does it answer its question?</text>
+  <text x="877.0" y="202.8" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">The only stage a script</text>
+  <text x="877.0" y="219.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">cannot do for you</text>
+  <rect x="1120.0" y="100.0" width="220.0" height="150.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="2"/>
+  <text x="1126.0" y="121.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">5. PUBLISH</text>
+  <text x="1126.0" y="140.5" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Committed export</text>
+  <text x="1142.0" y="169.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Scalable Vector Graphics</text>
+  <text x="1142.0" y="185.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">in version control</text>
+  <text x="1142.0" y="219.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Readers never render</text>
+  <text x="1142.0" y="236.6" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">anything themselves</text>
+  <rect x="60.0" y="300.0" width="235.0" height="140.0" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="1"/>
+  <text x="66.0" y="319.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Without stage 1</text>
+  <text x="66.0" y="335.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">The diagram lives in one person&#x27;s</text>
+  <text x="66.0" y="352.8" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">desktop tool, and a review comment</text>
+  <text x="66.0" y="369.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">cannot be attached to a line of it.</text>
+  <rect x="325.0" y="300.0" width="235.0" height="140.0" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="1"/>
+  <text x="331.0" y="319.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Without stage 2</text>
+  <text x="331.0" y="335.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Exports drift from sources, and</text>
+  <text x="331.0" y="352.8" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">nobody can tell which of the two is</text>
+  <text x="331.0" y="369.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">currently true.</text>
+  <rect x="590.0" y="300.0" width="235.0" height="140.0" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="1"/>
+  <text x="596.0" y="319.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Without stage 3</text>
+  <text x="596.0" y="335.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">A rule nobody checks is a rule nobody</text>
+  <text x="596.0" y="352.8" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">follows, and clipped or missing figures</text>
+  <text x="596.0" y="369.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">reach the reader.</text>
+  <rect x="855.0" y="300.0" width="235.0" height="140.0" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="1"/>
+  <text x="861.0" y="319.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Without stage 4</text>
+  <text x="861.0" y="335.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">You ship figures that pass every</text>
+  <text x="861.0" y="352.8" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">automated check and still answer no</text>
+  <text x="861.0" y="369.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">useful question.</text>
+  <rect x="1120.0" y="300.0" width="220.0" height="140.0" rx="8" ry="8" fill="#F8DDDA" stroke="#B3261E" stroke-width="1"/>
+  <text x="1126.0" y="319.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Without stage 5</text>
+  <text x="1126.0" y="335.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">Every reader needs your toolchain</text>
+  <text x="1126.0" y="352.8" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">installed, so most of them simply</text>
+  <text x="1126.0" y="369.7" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">do not look.</text>
+  <rect x="60.0" y="475.0" width="1280.0" height="215.0" rx="0" ry="0" fill="#D9F0F0" stroke="#007C83" stroke-width="2"/>
+  <text x="66.0" y="496.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">CHOOSING A SOURCE FORMAT</text>
+  <rect x="90.0" y="522.0" width="395.0" height="145.0" rx="8" ry="8" fill="#FFFFFF" stroke="#007C83" stroke-width="1"/>
+  <text x="96.0" y="542.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Diagrams as code</text>
+  <text x="96.0" y="560.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">PlantUML, Mermaid</text>
+  <text x="96.0" y="596.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Diffs well, renders anywhere,</text>
+  <text x="96.0" y="614.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">you do not control layout</text>
+  <rect x="505.0" y="522.0" width="395.0" height="145.0" rx="8" ry="8" fill="#FFFFFF" stroke="#007C83" stroke-width="1"/>
+  <text x="511.0" y="542.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Model as code</text>
+  <text x="511.0" y="560.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Structurizr DSL</text>
+  <text x="511.0" y="596.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">One model, many views,</text>
+  <text x="511.0" y="614.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">steepest learning curve</text>
+  <rect x="920.0" y="522.0" width="390.0" height="145.0" rx="8" ry="8" fill="#FFFFFF" stroke="#007C83" stroke-width="1"/>
+  <text x="926.0" y="542.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Structured file, visual editor</text>
+  <text x="926.0" y="560.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Draw.io, Camunda Modeler, Archi</text>
+  <text x="926.0" y="596.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">You control layout, diffs are</text>
+  <text x="926.0" y="614.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">noisy, needs a real editor</text>
+  <rect x="60.0" y="710.0" width="1280.0" height="60.0" rx="0" ry="0" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="66.0" y="730.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Tool names and versions age quickly. Treat any version number in this chapter as a worked example of recording an access date, not as current fact, and check the official site before you depend on it.</text>
+  <rect x="60.0" y="790.0" width="1280.0" height="80.0" rx="0" ry="0" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="66.0" y="809.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">How to read this figure: the top row is the pipeline in order. The row beneath each stage states the failure that appears when that stage is missing, which is the argument for building it. The lower band is the choice you</text>
+  <text x="66.0" y="825.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">make once, at stage 1, and then live with. Red borders mark failures and repeat the word in their heading text, so the figure reads correctly in greyscale.</text>
+  <path d="M295.0 175.0 L325.0 175.0" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="325.0,175.0 316.0,179.3 316.0,170.7" fill="#374151"/>
+  <path d="M560.0 175.0 L590.0 175.0" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="590.0,175.0 581.0,179.3 581.0,170.7" fill="#374151"/>
+  <path d="M825.0 175.0 L855.0 175.0" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="855.0,175.0 846.0,179.3 846.0,170.7" fill="#374151"/>
+  <path d="M1090.0 175.0 L1120.0 175.0" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="1120.0,175.0 1111.0,179.3 1111.0,170.7" fill="#374151"/>
+</svg>

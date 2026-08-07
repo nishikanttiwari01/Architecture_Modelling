@@ -26,7 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 3: How to Read Architecture Diagrams
+Chapters 2 and 3 give you the vocabulary of views and the habit of reading a diagram before judging it, and both pay off here. You do not need any prior UML. If you have met UML before and disliked it, start at the section on which diagram families are actually worth your time, because the usual complaint is about the ones this book leaves out.
 
 ## Required models and artefacts
 

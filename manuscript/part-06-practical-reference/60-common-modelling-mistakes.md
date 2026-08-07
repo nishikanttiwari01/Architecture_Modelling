@@ -192,6 +192,12 @@ The corrected package is three narrow diagrams: a container-level view titled "W
 
 ## Quick-reference summary
 
+![Nine symptoms, the decision each one damages, and the smallest change that removes it](../../diagrams/exported/svg/FIG-60-01-mistake-triage-map.svg)
+
+Figure FIG-60-01. From symptom on the page to the decision it damages. Each row moves left to right from what a reviewer can see, through the cost that makes it worth raising, to the least change that fixes it.
+
+The closing band matters as much as the rows. Every symptom here is correct in some situation, so judge each against the decision the figure exists to support rather than against the row itself.
+
 Read the symptom column first, because a symptom is what a reviewer actually notices.
 
 | Symptom on the page | Likely mistake | One-minute check | Smallest fix |

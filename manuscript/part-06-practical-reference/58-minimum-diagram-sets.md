@@ -222,6 +222,12 @@ The same method on the Simple Online Store yields four artefacts, because it has
 
 ## Quick-reference summary
 
+![A shared core of three artefact kinds, the addition each of eight contexts makes to it, and what every context excludes](../../diagrams/exported/svg/FIG-58-01-shared-core-and-context-additions.svg)
+
+Figure FIG-58-01. The shared core, and what each context adds to it. It shows the argument of this chapter in one view: the eight contexts differ far less than they appear to, because each one starts from the same small core.
+
+Read the core, then the single card matching your context. The rules band and the exclusion band apply everywhere, and the exclusions are decisions rather than oversights.
+
 | Context | Primary decisions | Minimum set | First addition | Common over-modelling trap |
 |---|---|---|---|---|
 | Small application | Scope, structure, nouns, riskiest flow | C4 context; C4 container; class model; one sequence diagram; ADRs | Deployment diagram, then an `Order` state machine | A component diagram per container |

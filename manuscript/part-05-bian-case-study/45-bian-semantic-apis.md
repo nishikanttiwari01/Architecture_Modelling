@@ -26,9 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 36: Horizon Bank Technology, Security, Resilience and Operations Architecture
-- Chapter 41: Payments, Clearing, Settlement, Correspondent Banking and Foreign Exchange
-- Chapter 46: Finance, Accounting, General Ledger, Reconciliation, Tax and Reporting
+Treasury sits between the domains, so this chapter assumes you have met the payments and settlement material in Chapter 41 and the accounting material in Chapter 46, at least in outline. Chapter 36 supplies the technology and control baseline. If you read only one of those first, make it Chapter 46, because the accounting consequence is what makes treasury modelling concrete.
 
 ## Required models and artefacts
 

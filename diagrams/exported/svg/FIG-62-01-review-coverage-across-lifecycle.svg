@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="910" viewBox="0 0 1360 910" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">FIG-62-01. Which review must have happened by which stage</title>
+  <desc id="dsc">FIG-62-01. Which review must have happened by which stage</desc>
+  <rect x="0" y="0" width="1360" height="910" fill="#FFFFFF"/>
+  <text x="700.0" y="46.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#111827">FIG-62-01. Which review must have happened by which stage</text>
+  <rect x="60.0" y="95.0" width="300.0" height="46.0" rx="0" ry="0" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="210.0" y="123.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">DISCOVERY</text>
+  <rect x="390.0" y="95.0" width="300.0" height="46.0" rx="0" ry="0" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="540.0" y="123.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">DESIGN</text>
+  <rect x="720.0" y="95.0" width="300.0" height="46.0" rx="0" ry="0" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="870.0" y="123.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">BUILD</text>
+  <rect x="1050.0" y="95.0" width="290.0" height="46.0" rx="0" ry="0" fill="#D9E7F5" stroke="#1F4E79" stroke-width="2"/>
+  <text x="1195.0" y="123.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">RUN AND CHANGE</text>
+  <rect x="60.0" y="160.0" width="300.0" height="90.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="66.0" y="180.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">General diagram review</text>
+  <text x="66.0" y="198.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Does each figure answer</text>
+  <text x="66.0" y="216.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">one stated question?</text>
+  <rect x="60.0" y="265.0" width="300.0" height="90.0" rx="8" ry="8" fill="#D9E7F5" stroke="#1F4E79" stroke-width="1"/>
+  <text x="66.0" y="285.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Business architecture review</text>
+  <text x="66.0" y="303.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Are outcomes, capabilities</text>
+  <text x="66.0" y="321.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">and owners named?</text>
+  <rect x="390.0" y="160.0" width="300.0" height="90.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="396.0" y="180.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Application review</text>
+  <text x="396.0" y="198.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Does every component have</text>
+  <text x="396.0" y="216.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">one responsibility and owner?</text>
+  <rect x="390.0" y="265.0" width="300.0" height="90.0" rx="8" ry="8" fill="#ECE4F4" stroke="#6B4C9A" stroke-width="1"/>
+  <text x="396.0" y="285.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Data review</text>
+  <text x="396.0" y="303.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Who owns each store, and</text>
+  <text x="396.0" y="321.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">what is the retention rule?</text>
+  <rect x="390.0" y="370.0" width="300.0" height="90.0" rx="8" ry="8" fill="#D9F0F0" stroke="#007C83" stroke-width="1"/>
+  <text x="396.0" y="390.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Integration review</text>
+  <text x="396.0" y="408.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Is every interface contracted,</text>
+  <text x="396.0" y="426.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">versioned and failure-handled?</text>
+  <rect x="390.0" y="475.0" width="300.0" height="90.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="396.0" y="495.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Security review</text>
+  <text x="396.0" y="513.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Threats identified, trust</text>
+  <text x="396.0" y="531.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">boundaries drawn, controls named</text>
+  <rect x="720.0" y="160.0" width="300.0" height="90.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1"/>
+  <text x="726.0" y="180.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Infrastructure review</text>
+  <text x="726.0" y="198.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Placement, capacity, recovery</text>
+  <text x="726.0" y="216.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">objectives and dependencies</text>
+  <rect x="720.0" y="265.0" width="300.0" height="90.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1"/>
+  <text x="726.0" y="285.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Operational review</text>
+  <text x="726.0" y="303.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Can it be observed, alerted on,</text>
+  <text x="726.0" y="321.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">and recovered by someone on call?</text>
+  <rect x="1050.0" y="160.0" width="290.0" height="90.0" rx="8" ry="8" fill="#FFF0CC" stroke="#B36B00" stroke-width="2"/>
+  <text x="1056.0" y="180.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Migration review</text>
+  <text x="1056.0" y="198.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Cutover, reconciliation, rollback</text>
+  <text x="1056.0" y="216.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">and decommissioning are explicit</text>
+  <rect x="1050.0" y="265.0" width="290.0" height="90.0" rx="8" ry="8" fill="#ECEFF1" stroke="#5F6368" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="1056.0" y="285.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Re-review on change</text>
+  <text x="1056.0" y="303.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Any change to a boundary,</text>
+  <text x="1056.0" y="321.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">owner or contract reopens the</text>
+  <text x="1056.0" y="339.6" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">review that covered it</text>
+  <rect x="60.0" y="600.0" width="1280.0" height="185.0" rx="0" ry="0" fill="#F8DDDA" stroke="#B3261E" stroke-width="2"/>
+  <text x="66.0" y="621.0" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">TRIAGE EVERY FINDING, OR THE REVIEW FAILS</text>
+  <rect x="90.0" y="648.0" width="290.0" height="115.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B3261E" stroke-width="2"/>
+  <text x="96.0" y="668.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">S1 Blocking</text>
+  <text x="96.0" y="686.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">A named person is accountable</text>
+  <text x="96.0" y="704.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">for a risk they have not accepted</text>
+  <rect x="410.0" y="648.0" width="290.0" height="115.0" rx="8" ry="8" fill="#FFFFFF" stroke="#B36B00" stroke-width="1"/>
+  <text x="416.0" y="668.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">S2 Must fix before build</text>
+  <text x="416.0" y="686.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">The design is workable but a</text>
+  <text x="416.0" y="704.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">decision is missing or unrecorded</text>
+  <rect x="730.0" y="648.0" width="290.0" height="115.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="736.0" y="668.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">S3 Fix when convenient</text>
+  <text x="736.0" y="686.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Clarity or consistency, with no</text>
+  <text x="736.0" y="704.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">decision at stake</text>
+  <rect x="1050.0" y="648.0" width="260.0" height="115.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5F6368" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="1056.0" y="668.0" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">S4 Note only</text>
+  <text x="1056.0" y="686.2" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">Preference. Say so plainly and</text>
+  <text x="1056.0" y="704.4" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#111827">do not make the author argue</text>
+  <rect x="60.0" y="805.0" width="1280.0" height="85.0" rx="0" ry="0" fill="#FFFFFF" stroke="#5F6368" stroke-width="1"/>
+  <text x="66.0" y="824.0" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">How to read this figure: read a column as everything that must be complete by the end of that stage, and a row as one review type. A review that returns forty undifferentiated comments has failed, because the author</text>
+  <text x="66.0" y="840.9" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#111827">cannot tell what stops delivery from what is a preference. The severity band gives the four-way split, and every severity states its rule in words rather than relying on its border weight.</text>
+  <path d="M360.0 118.0 L390.0 118.0" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="390.0,118.0 381.0,122.3 381.0,113.7" fill="#374151"/>
+  <path d="M690.0 118.0 L720.0 118.0" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="720.0,118.0 711.0,122.3 711.0,113.7" fill="#374151"/>
+  <path d="M1020.0 118.0 L1050.0 118.0" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="1050.0,118.0 1041.0,122.3 1041.0,113.7" fill="#374151"/>
+</svg>

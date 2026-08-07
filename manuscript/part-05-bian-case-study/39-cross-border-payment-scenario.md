@@ -25,9 +25,7 @@ By the end of this chapter, you should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 37: Customer, Party, CRM, Sales, Onboarding, KYC and Customer Servicing
-- Chapter 38: Deposits, Accounts, Term Deposits, Interest, Fees, Statements and Correspondence
-- Chapter 40: Collateral, Limits, Exposure, Collections, Recovery and the Credit-Risk Lifecycle
+Chapter 37 supplies the customer and party foundation, and Chapter 38 supplies the account and servicing pattern that lending reuses. The enterprise baseline in Chapters 33 to 36 remains the reference. Credit is the first domain where a decision, rather than a transaction, is the thing being modelled, so Chapter 9 on decision modelling is worth revisiting.
 
 ## Required models and artefacts
 

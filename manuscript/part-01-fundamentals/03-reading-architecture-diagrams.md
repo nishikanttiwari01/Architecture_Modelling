@@ -26,7 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 2: Model, View and Viewpoint
+Chapter 2 is the only thing you need, and mainly for one distinction: a view answers a question for somebody. This chapter is about the reader's side of that bargain, so bring a diagram you have been handed and never fully understood.
 
 ## Required models and artefacts
 

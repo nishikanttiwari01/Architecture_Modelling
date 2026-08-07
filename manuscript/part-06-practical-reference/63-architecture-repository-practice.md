@@ -96,7 +96,7 @@ Five rules keep identifiers stable.
 
 **Allocate before the artefact exists.** `DIAGRAM_REGISTER.md` tells contributors to add a row before creating a figure. Allocating on creation is what makes duplicates possible.
 
-That last risk is not hypothetical. At the time of writing, `DECISIONS.md` holds two records numbered `DEC-027`, two numbered `DEC-028`, and further collisions at `DEC-029`, `DEC-030` and `DEC-031`, each pair covering a different subject. Across 78 diagram-register rows, not one figure identifier is duplicated. The difference is not care. It is that `scripts/check-diagram-register.py` fails the build on a duplicate figure identifier, and nothing checks the decision log.
+That last risk is not hypothetical. At the time of writing, `DECISIONS.md` holds two records numbered `DEC-027`, two numbered `DEC-028`, and further collisions at `DEC-029`, `DEC-030` and `DEC-031`, each pair covering a different subject. Across every row of its diagram register, by then more than 140, not one figure identifier is duplicated. The difference is not care. It is that `scripts/check-diagram-register.py` fails the build on a duplicate figure identifier, and nothing checks the decision log.
 
 ## Traceability
 
@@ -250,6 +250,12 @@ A reviewer asks whether `HB-APP-034` is a microservice. That is not a matter of 
 A quarter later the older direct interface is replaced. It is not deleted. Its record moves to `Retired`, names `HB-INT-036` as successor, keeps its identifier allocated for ever, and leaves the current landscape figure while staying retrievable for anyone reconciling last quarter's payments.
 
 ## Quick-reference summary
+
+![Four dependent layers of repository practice, from stable identity through to automation, and the rule for superseded artefacts](../../diagrams/exported/svg/FIG-63-01-repository-maintenance-loop.svg)
+
+Figure FIG-63-01. What keeps an architecture repository true over years. The four layers build on each other, which is why automation added before stable identity has nothing dependable to check.
+
+The closing band answers the question most repositories get wrong. A superseded artefact is neither deleted nor left looking current: it is marked superseded and points at whatever replaced it.
 
 If you are starting on Monday, do not begin by drawing. Begin by deciding where things live and what is checked.
 

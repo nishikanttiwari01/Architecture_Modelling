@@ -26,11 +26,7 @@ By the end of this chapter, the reader should be able to:
 
 ## Prerequisites and dependencies
 
-- Chapter 18: Modelling Integration and Runtime Behaviour
-- Chapter 34: Full Bank Application and Integration Landscape
-- Chapter 46: Finance, Accounting, General Ledger, Reconciliation, Tax and Reporting
-- Chapter 49: BIAN Mapping Method and Full-Stack Traceability
-- Chapter 50: BIAN-Aligned Application, Software-Service and Team Boundaries
+Chapter 50 establishes where a responsibility boundary should fall, and this chapter is about the contracts that cross it, so read them in that order. Chapter 18 supplies the integration vocabulary and Chapter 34 supplies the interface catalogue. If you are choosing between an interaction style and a delivery mechanism, the distinction is made in Chapter 18.
 
 ## Required models and artefacts
 
