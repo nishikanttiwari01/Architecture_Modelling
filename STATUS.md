@@ -75,13 +75,13 @@
 | 54 | Governance, Ownership and the Architecture Repository | Under Review | 100 | 100 | 100 | 80 | 100 | Author review; all figures produced, rendered and integrated; register status `Review`; see `reviews/part-05/part-v-diagram-review.md` |
 | 55 | Measures, Quality Gates and the Full-Bank Coverage Audit | Under Review | 100 | 100 | 100 | 80 | 100 | Author review; all figures produced, rendered and integrated; register status `Review`; see `reviews/part-05/part-v-diagram-review.md` |
 | 56 | Integrated End-to-End Scenarios and Practitioner Reference | Under Review | 100 | 100 | 100 | 80 | 100 | Author review; all figures produced, rendered and integrated; register status `Review`; see `reviews/part-05/part-v-diagram-review.md` |
-| 57 | How to Choose the Right Diagram | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 58 | Minimum Diagram Sets | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 59 | Diagram Quality Guidelines | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 60 | Common Modelling Mistakes | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 61 | Modelling Tools and Diagrams as Code | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 62 | Architecture Review Checklists | Planned | 0 | 0 | 0 | 0 | 0 | — |
-| 63 | Building and Maintaining an Architecture Repository | Planned | 0 | 0 | 0 | 0 | 0 | — |
+| 57 | How to Choose the Right Diagram | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; question-first selection method with decision tree and selection matrix; no figures required |
+| 58 | Minimum Diagram Sets | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; minimum sets defined for eight delivery contexts with explicit exclusions; no figures required |
+| 59 | Diagram Quality Guidelines | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; measurable quality rules including verified WCAG 2.2 contrast thresholds; no figures required |
+| 60 | Common Modelling Mistakes | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; nine mistakes with detection, minimal fix and stated exceptions; no figures required |
+| 61 | Modelling Tools and Diagrams as Code | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; tool facts verified against official sites on 2026-08-06 and flagged as volatile; recheck versions before publication |
+| 62 | Architecture Review Checklists | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; nine domain checklists with severity convention; standard attributions verified; no figures required |
+| 63 | Building and Maintaining an Architecture Repository | Ready for Author Approval | 100 | 100 | 100 | 100 | 100 | Author review; repository practice grounded in this repository's own registers and validators; closes the book |
 
 ## Front matter
 

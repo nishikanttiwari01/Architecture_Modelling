@@ -155,6 +155,18 @@
 
 All notable repository and manuscript changes are recorded here. This is a project history, not a replacement for Git commits.
 
+## 2026-08-06
+
+### Completed Part VI, the practical architecture reference guide
+
+- Drafted Chapters 57 to 63 in full, taking the last seven stubs to `Ready for Author Approval`. Part VI now runs to roughly 29,500 words: diagram selection, minimum diagram sets for eight delivery contexts, measurable quality guidelines, common mistakes, tooling and diagrams as code, nine review checklists, and architecture repository practice. Every numbered chapter of the book is now drafted.
+- Registered 17 new sources with research notes under `research/*/part-vi-*/`, taking `SOURCE_REGISTER.md` to 102 entries. Every source key cited in Part VI resolves to a register row, and every register row points at a note file that exists.
+- Verified the accessibility material in Chapter 59 against the published WCAG 2.2 success criteria rather than restating common approximations, and grounded the colour guidance in the National Eye Institute's prevalence data and the Okabe and Ito colour-universal-design palette.
+- Verified every tool claim in Chapter 61 against the official project sites on 2026-08-06, recorded the access date with each version, and marked versions and licence terms as volatile facts to recheck before publication rather than freezing numbers that will age badly.
+- Attributed each control-style checklist item in Chapter 62 to the standard it comes from, and labelled author recommendations as such where no standard requires them. Added the SEI ATAM risk, non-risk, sensitivity point and tradeoff point vocabulary as the basis for triaging review findings.
+- Part VI adds no figures. `BOOK_PLAN.md` scopes these chapters to reference tables and checklists, so `DIAGRAM_REGISTER.md` is unchanged at 134 entries.
+- Reworded one paragraph in Chapter 63 that described the terminology checker's banned claims and thereby tripped the checker itself. The chapter now uses the incident to make a point about the limits of regular-expression rules.
+
 ## 2026-08-01
 
 ### Produced, repaired and reviewed the Part V full-bank diagram atlas
