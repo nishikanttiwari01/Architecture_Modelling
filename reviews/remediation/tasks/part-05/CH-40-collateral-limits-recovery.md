@@ -1,0 +1,99 @@
+---
+task_id: "CH-40-collateral-limits-recovery"
+file: "manuscript/part-05-bian-case-study/40-collateral-limits-recovery.md"
+part: "V"
+phase: 2
+current_words: 3348
+target_words: 3800
+grade: "B-"
+passes: "Pass A, Pass B, Pass C, Rule 2, Rule 6, Rule 7"
+claimed_by: ""
+claimed_at: ""
+status: "open"
+---
+
+# CH-40-collateral-limits-recovery: Collateral, Limits, Exposure, Collections, Recovery and the Credit-Risk Lifecycle
+
+**File:** `manuscript/part-05-bian-case-study/40-collateral-limits-recovery.md`
+**Now:** 3348 words, grade B-. **Target:** 3800 words.
+**Run:** Pass A, Pass B, Pass C, Rule 2, Rule 6, Rule 7
+**Part's exclusive job:** One bank, worked, with real BIAN Service Domains named and mapped.
+
+## Verdict from the review
+
+**Decision on record: BIAN stays in the title and the mappings get completed.** That makes this the highest-effort part of the remediation and the one that decides whether the book keeps its subtitle.
+
+## The category failure
+
+Part V is 90,828 words, 36% of the book, and BIAN is in the subtitle.
+
+| BIAN artefact | Occurrences in Part V |
+|---|---|
+| A named, real BIAN Service Domain | **0** |
+| Behaviour Qualifier | 1, in a bullet, undefined |
+| Control Record | 4, all in Ch 31, all definitional |
+| Functional Pattern | **0** |
+| BIAN action terms (Initiate, Update, Retrieve, Execute, Request) | **0** |
+| A BIAN Business Scenario walked end to end | **0** |
+
+`examples/horizon-bank/bian-mapping-register.md` is four rows, all `Confidence: Pending | Verification Status: Unverified`. That is the entire BIAN content of a 26-chapter BIAN case study.
+
+Chapter 31 calls this *"honest incompleteness."* It is not. `SOURCE_REGISTER.md` records that BIAN Service Landscape 14.0 and the Semantic API Practitioner Guide v8.1 were both accessed and marked "Checked". The work was possible and was not done.
+
+## What every Part V chapter must now do
+
+1. **Name real Service Domains.** Open the BIAN Service Landscape and use the actual names: `Current Account`, `Payment Order`, `Payment Execution`, `Party Reference Data Directory`, `Customer Offer`, `Consumer Loan`, `Card Authorization`, `Card Billing`, `Correspondent Bank Operations`, `Corporate Treasury`, `Custody Administration`, `Fraud Evaluation`, `Trade Finance Services`, and the rest.
+2. **Map them to the `HB-APP-` catalogue** with a stated confidence and a stated rationale, not `Pending / Unverified`.
+3. **Apply Rule 6.** Horizon Bank is fictional. It cannot have a fabricated RTO because every number about it is chosen. Choose one, label it `Illustrative`, and show what follows from it.
+4. **Delete the "no diagram source is created in this pass" statement** (`GLOBAL-03`). All 26 sources exist on disk.
+5. **Strip the 20-slot template.** Chapters 45 to 52 are structurally identical: 20 headings in the same order. Roughly 35 to 40% of each domain chapter is scaffolding.
+6. **Stop narrating catalogue defects.** Passages like *"Although `HB-APP-024` lists `HB-INT-030` among its related interfaces, the interface record says that the mortgage consumer split is pending"* appear at least six times across Chapters 39, 40, 42 and 43. Fix the catalogue; do not narrate it to the reader.
+
+## Horizon Bank's friction is the product, not clean-up
+
+Published reviews of the competing architecture titles converge on one complaint: no running, connected case study that is actually worked through. This manuscript has one. Horizon Bank, with 90 applications, 106 interfaces, controlled identifiers, a decision log, a coverage matrix and traceability from need to verification, is the thing no competitor offers. **That is the book's competitive position, not a defect to tidy up.** See `reviews/POSITIONING-RESEARCH-2026-08-09.md` sections 2 and 5.
+
+The asset is unusable while the bank has no friction. There is one number with a unit in the 47,953 words of Chapters 31 to 43, and it is used to argue that numbers are meaningless. No headcount, cost, volume, revenue, incident, deadline, regulator conversation, failed programme, vendor, budget, date or person. Ninety applications, 106 interfaces, 20 critical operations, 38 reconciliations, 43 controls, and not one of them has ever failed.
+
+**Give Horizon Bank friction.** Every chapter needs at least one of: a number with a unit, a deadline, a constraint that hurts, a decision that went the other way, or a thing that broke. Horizon Bank is fictional, so under Rule 6 you choose the number, label it `Illustrative`, and then show the reader what follows from the choice. That is the entire point of a case study.
+
+**Do this first, not last.** A chapter that gains its Service Domain names and keeps its frictionlessness has not been fixed. Rank this above every other edit in the chapter except naming the Service Domains themselves.
+
+---
+
+## This chapter
+
+**Technically the most knowledgeable domain chapter.** Limit versus utilisation versus exposure; collateral versus valuation versus security interest; delinquency versus default versus write-off, all precise. Three points are genuinely expert:
+
+> A current valuation does not prove a valid security interest.
+> `HB-REC-009`... needs allocation and double-use rules **so the same collateral is not unknowingly counted more than permitted**.
+> Ending the recovery lifecycle at write-off and losing later proceeds.
+
+Post-write-off recovery traceability, collateral double-pledging and haircut kept separate from source value are what actually go wrong in credit-risk estates.
+
+**IFRS 9 is handled at arm's length.** ECL is correctly defined and then: *"Horizon Bank's `HB-ACC-11` therefore keeps accounting basis, model governance, **staging** and legal-entity policy as explicit gaps."*
+
+Staging *is* the architecture problem in IFRS 9: Stage 1/2/3 transfer criteria, the 30-day and 90-day rebuttable presumptions, SICR assessment, the 12-month versus lifetime ECL data requirement, retention of stage history. Naming staging as a gap removes the only reason to mention IFRS 9.
+
+## What to fix
+
+1. **Do IFRS 9 staging properly.** The three stages, the transfer criteria, the two rebuttable presumptions, SICR, the data the model needs and why stage history must be retained. This is the chapter's biggest gap and it is squarely an architecture problem.
+2. **Add illustrative numbers:** haircut percentages by collateral type, LTV thresholds, arrears buckets with day counts, a write-off policy trigger.
+3. **Map to real Service Domains:** `Collateral Asset Administration`, `Credit Facility`, `Collections`, `Credit Risk Models`, `Customer Exposure`.
+4. Remove the defect-log passage about `HB-APP-076` and the missing event-platform subscription. Fix the catalogue instead.
+5. Rule 12: first-person passage. Hook: collateral pledged twice.
+
+## Definition of done
+
+- [ ] The chapter carries Horizon Bank friction: at least one number with a unit, deadline, constraint that hurts, decision that went the other way, or thing that broke, labelled `Illustrative` where chosen, with its consequence shown.
+- [ ] IFRS 9 staging is taught with transfer criteria and presumptions.
+- [ ] Illustrative haircuts, thresholds and arrears buckets exist.
+- [ ] Real Service Domains named.
+- [ ] Zero defect-log passages.
+
+## Do not
+
+- Do not touch the collateral double-use rule or the post-write-off recovery point.
+- Do not invent BIAN Service Domain names. Use the published Service Landscape. If you cannot access it, stop and log in `BLOCKED.md`.
+- Do not replace a deleted 'pending' with a different hedge (Rule 6).
+- Do not narrate defects in the Horizon Bank catalogue. Fix the catalogue file.

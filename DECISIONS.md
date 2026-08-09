@@ -561,3 +561,56 @@ Use the format below for all material decisions. Do not delete superseded decisi
 - **Consequences:** The baseline contains 90 logical applications, 106 typed interfaces and 17 external-network classes, connected to business, information, control and resilience catalogues through stable identifiers. Physical products, deployment units, network memberships, recovery objectives and jurisdiction variants remain explicit gaps.
 - **Related chapters/files:** Chapters 34 and 37 to 56; `examples/horizon-bank/applications.md`; `interfaces.md`; `external-networks.md`; `technology-resilience.md`; `coverage-matrix.csv`.
 - **Supersedes / superseded by:** Not superseded.
+
+## DEC-045: Publish as one volume at 217,500 words
+
+- **Status:** Approved
+- **Date:** 2026-08-09
+- **Decision owner:** Author
+- **Context:** `reviews/POSITIONING-RESEARCH-2026-08-09.md` section 6 argued that 217,500 words, roughly 700 pages, is the wrong length for the stated audience, and that the remediation plan's target does not change the shelf the book sits on. Technical nonfiction typically runs 60,000 to 120,000 words. The research recommended splitting the manuscript into two titles.
+- **Decision:** Publish one volume at 217,500 words, as the remediation plan already targets. Do not split, and do not cut to 150,000.
+- **Alternatives considered:** (a) Two books, *Architecture Modelling* at roughly 130,000 words and *BIAN in Practice* at roughly 60,000 aimed at the BIAN Practitioner certification audience, which the research recommended as the strongest commercial answer. (b) One book hard-cut to 150,000 words, with Part III and Part VI cut far harder than the plan requires and all reference material moved to appendices.
+- **Reason:** Author decision. The completeness of a single connected volume, in which one bank is worked across every notation and every lifecycle stage, is the point of the book; splitting it separates the case study from the notation teaching that makes it readable.
+- **Counter-argument on record:** A 700-page volume titled *A Practical Beginner's Handbook* is hard to place on a shelf and works better as a reference or course text than as a handbook. The BIAN Practitioner certification creates a defined, paying audience for a standalone banking title with no incumbent above Bloom Level 2. If the book is later repositioned as a reference or a course text, or if a second edition is planned, revisit this decision first.
+- **Consequences:** The word budget in `reviews/remediation/00-MASTER-PLAN.md` section 7 stands at 217,500. Chapter 64 is funded from inside that total, not added to it. Task files must not reopen the question. The main title's word "Beginner's" is now the weakest element of the positioning and is raised separately in `FM-04`.
+- **Related chapters/files:** `reviews/POSITIONING-RESEARCH-2026-08-09.md`; `reviews/remediation/00-MASTER-PLAN.md`; `reviews/remediation/README.md`; `manuscript/00-front-matter/title.md`.
+- **Supersedes / superseded by:** Not superseded.
+
+## DEC-046: Reposition the subtitle on the case study and the selection method
+
+- **Status:** Approved
+- **Date:** 2026-08-09
+- **Decision owner:** Author
+- **Context:** The subtitle is a notation list: *UML, C4, BPMN, ArchiMate, Data Models, BIAN and Essential Architecture Techniques*. `reviews/POSITIONING-RESEARCH-2026-08-09.md` section 5 found that breadth of notation coverage is a commodity claim which produces length rather than preference, and that the manuscript's real differentiators are the governed connected case study, cross-artefact traceability, the method for deciding what not to draw, and banking depth. Reader reviews of the competing titles name the absence of a worked running case study as the category's most common complaint.
+- **Decision:** Replace the subtitle so that it sells the worked case study and the diagram selection method rather than enumerating notations. Keep the word BIAN, because the Practitioner certification audience searches for it. The final wording is the author's, chosen from candidates drafted against the criteria in `FM-04`.
+- **Alternatives considered:** Keep the notation list, which was the earlier instruction in `FM-04`; drop BIAN from the subtitle, which would lose the certification audience.
+- **Reason:** A reader who wants C4 buys Brown, and a reader who wants ArchiMate buys Wierda. Listing both beats neither. The connected case study is the one claim no competitor can make.
+- **Consequences:** `FM-04` reopens and its instruction *"do not change the subtitle"* is withdrawn. The subtitle can only be finalised after `CH-49` closes with zero `Pending` mappings, because until then the case-study claim is not delivered. The main title is unchanged by this decision.
+- **Related chapters/files:** `manuscript/00-front-matter/title.md`; `reviews/remediation/tasks/front-matter/FM-04-title-page.md`; `reviews/remediation/tasks/part-05/CH-49-bian-mapping-method.md`.
+- **Supersedes / superseded by:** Supersedes item 4 of the original `FM-04` task instruction.
+
+## DEC-047: Add Chapter 64 on modelling AI-augmented systems
+
+- **Status:** Approved
+- **Date:** 2026-08-09
+- **Decision owner:** Author
+- **Context:** The manuscript, the editorial review and the remediation plan are all silent on AI. `reviews/POSITIONING-RESEARCH-2026-08-09.md` section 4 identified two developments that make this a chapter rather than a paragraph: RAD-AI (arXiv 2603.28735), which proposes backward-compatible arc42 and C4 extensions for AI-augmented systems framed as new ISO 42010 viewpoints, and the emergence of `AGENTS.md` as a rival to the ADR. Both land on ground the book already occupies in Chapters 2, 5, 26 and 63.
+- **Decision:** Add Chapter 64, *Modelling AI-Augmented Systems and Governing AI-Drafted Models*, at 5,000 words, closing Part VI. Treat the book's own AI-assisted production as a worked case inside it, including its documented failures.
+- **Alternatives considered:** A section inside Chapter 63; a paragraph in the preface; omitting the topic and dating the book on arrival.
+- **Reason:** It is the highest-value single addition available, it is first to the topic, and it converts the production-method disclosure from an awkwardness into content only this author can write.
+- **Consequences:** The book has 64 chapters. `BOOK_PLAN.md` and the table of contents must list it. The 5,000 words are funded from Part III (3,000) and Chapters 57 to 63 (2,000), holding the total at 217,500 per DEC-045; explicitly not from Part V. RAD-AI must be labelled a proposal, not a standard.
+- **Related chapters/files:** `reviews/remediation/tasks/part-06/CH-64-modelling-ai-augmented-systems.md`; Chapters 2, 5, 26, 62, 63; `BOOK_PLAN.md`; `manuscript/00-front-matter/table-of-contents.md`; `AGENTS.md`; `DIAGRAM_REGISTER.md`.
+- **Supersedes / superseded by:** Not superseded.
+
+## DEC-048: Target Chapter 7 at ArchiMate 4 and Part V at the BIAN Practitioner syllabus
+
+- **Status:** Approved
+- **Date:** 2026-08-09
+- **Decision owner:** Author
+- **Context:** Two time-limited market windows, found in `reviews/POSITIONING-RESEARCH-2026-08-09.md` sections 3.1 to 3.3. The Open Group published ArchiMate 4 in April 2026 and Wierda's *Mastering ArchiMate*, the standard reference, is still at Edition 3.2, so no book teaches the release. Separately, BIAN launched a Practitioner certification mid-2026 whose exam is tested at Bloom Levels 1 and 2 only, whose official text is a conceptual framework summary, and which forbids self-study, leaving Bloom Level 3 unoccupied.
+- **Decision:** Treat `CH-07` as urgent and rewrite it against C260 rather than editing it, so that it is among the first published teaching material on ArchiMate 4. Adopt the published Practitioner syllabus key-terms list as `CH-49`'s completion checklist, match the syllabus topic weighting across Part V, and give 'BIAN and TOGAF' an owning chapter.
+- **Alternatives considered:** Leaving both chapters in the general remediation queue by grade order, which would have placed `CH-07` behind lower-value work and left `CH-49` with no external, checkable definition of complete.
+- **Reason:** Both windows close. The ArchiMate window closes when Wierda ships Edition 4. The BIAN window closes when a competitor writes the applied text the certification audience needs.
+- **Consequences:** `CH-07`, `CH-49` and `CH-64` are taken first in Phase 2. Part V must define and use every syllabus key term, most of which currently appear zero times. The chapter must state plainly that Archi 5.9 implements 3.2, so the reader cannot yet practise what Chapter 7 teaches, and say what to do in the meantime, once, without hedging.
+- **Related chapters/files:** Chapters 7, 22, 31 to 56, 57 to 60, 63; `reviews/remediation/tasks/part-02/CH-07-archimate.md`; `reviews/remediation/tasks/part-05/CH-49-bian-mapping-method.md`; `APX-D`; `APX-G`; `SOURCE_REGISTER.md`.
+- **Supersedes / superseded by:** Not superseded.

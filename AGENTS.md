@@ -4,9 +4,29 @@
 
 Help create and maintain **Architecture Modelling: A Practical Beginner’s Handbook** as a reliable, beginner-friendly and technically accurate book. The repository, not the conversation, is the source of truth.
 
+## CURRENT MODE: remediation
+
+The manuscript is under editorial remediation following a full review on 8 August 2026. **Until that work is complete, remediation instructions take precedence over normal drafting work.**
+
+Before doing anything else:
+
+1. Read `reviews/remediation/README.md` for the entry point and phase order.
+2. Read `reviews/remediation/00-MASTER-PLAN.md` in full. It defines Pass A, Pass B, Pass C and Rules 1 to 12, which every task file refers to by name.
+3. Read `reviews/POSITIONING-RESEARCH-2026-08-09.md`. It promotes Chapter 7 and Chapter 49 to urgent, adds Chapter 64, and reframes Horizon Bank's friction as the book's competitive position rather than clean-up.
+4. Pick one task file from `reviews/remediation/tasks/`, set `claimed_by` and `claimed_at` in its front matter, commit that alone, then work.
+
+**Do not start a chapter without its task file.** Every manuscript file has one. The task file tells you which passes to run, what to fix, what "done" means, and what must not be damaged.
+
+**Four positioning questions are settled. Do not reopen them in a task file.** `DEC-045` one volume at 217,500 words, not two books and not a cut to 150,000. `DEC-046` the subtitle sells the worked case study and the selection method, not the notation list, and the final wording is the author's. `DEC-047` Chapter 64 exists and is funded from Part III and Chapters 57 to 63, never from Part V. `DEC-048` Chapter 7 is rewritten against ArchiMate 4 (C260) and Part V is targeted at the published BIAN Practitioner syllabus. The reasoning, including the counter-argument on length, is in `DECISIONS.md`.
+
+**Do not skip the verifier.** `python scripts/verify-remediation.py <file>` must pass before a task is closed. Run `python scripts/verify-remediation.py --report` for the whole-book baseline.
+
+Background, if you need the reasoning behind an instruction: `reviews/EDITORIAL-REVIEW-2026-08-08.md`.
+
 ## Mandatory reading order before any task
 
-1. `BOOK_PLAN.md`
+1. `reviews/remediation/00-MASTER-PLAN.md` and the task file for your target chapter
+2. `BOOK_PLAN.md`
 2. `STATUS.md`
 3. `WORKFLOW.md`
 4. `STYLE_GUIDE.md`
