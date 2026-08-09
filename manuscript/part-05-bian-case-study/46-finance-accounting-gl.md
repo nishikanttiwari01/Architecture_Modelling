@@ -9,40 +9,9 @@ last_updated: "2026-07-20"
 
 # 46. Finance, Accounting, General Ledger, Reconciliation, Tax and Reporting
 
-## Chapter purpose
+*Assumes Chapters 35 and 45.*
 
-Explain how a full-service bank turns product and transaction activity into controlled accounting records, reconciled books, tax positions and approved reports. The chapter makes the boundaries between business events, accounting events, subledgers, the General Ledger and reporting datasets explicit.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish a business occurrence, an accounting event, a subledger entry and a General Ledger journal;
-- explain why subledgers, the General Ledger, reconciliation, tax and reporting need different authorities;
-- trace finance processing through Horizon Bank's applications, interfaces, controls and reconciliations;
-- model correction, close and attestation without losing the original evidence;
-- review reporting lineage from a reported value back to governed sources; and
-- identify finance-related BIAN mapping work that remains unverified.
-
-## Prerequisites and dependencies
-
-- Chapter 35: Horizon Bank Information and Data Architecture
-- Chapter 45: Treasury, Markets, Funding, Liquidity, ALM and Capital
-- Familiarity with events, interfaces and systems of record
-
-## Required models and artefacts
-
-- Governed finance domain, capability, process, organisation and application records
-- Accounting-event chain, reconciliation specifications and report-lineage trace
-- Scenario trace for `HB-SCN-16 Close the Books and Submit a Regulatory Return`
-
-## Worked examples
-
-- Horizon Bank financial-close and regulatory-return scenario
-
-## Source requirements
-
-Accounting, risk-data and BIAN claims use official primary sources. The chapter separates official principles from Horizon Bank design recommendations and does not infer jurisdictional applicability.
+This chapter explains how a full-service bank turns product and transaction activity into controlled accounting records, reconciled books, tax positions and approved reports. The chapter makes the boundaries between business events, accounting events, subledgers, the General Ledger and reporting datasets explicit.
 
 ## The question this architecture answers
 
@@ -237,6 +206,11 @@ A later mapping exercise should compare each finance responsibility with version
 - Hard-coding tax or reporting rules without jurisdiction and effective date.
 - Claiming BIAN alignment from similar names alone.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a reconciliation break that took weeks to explain.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Finance architecture provides an explainable chain from business activity to accounting events, subledgers, the General Ledger, reconciliations, close, tax and reporting. Horizon Bank uses separate applications and authorities because these responsibilities have different owners, records and controls. The scenario and reconciliation catalogues turn the chain into something reviewers can test. BIAN mapping and jurisdiction-specific obligations remain governed future work.
@@ -279,7 +253,3 @@ A strong answer identifies `HB-APP-059`, `HB-APP-060`, `HB-APP-082` and `HB-APP-
 - [IFRS-IAS-12-INCOME-TAXES]
 - [BCBS-239]
 - [BIAN-SERVICE-LANDSCAPE-14-PV45-48]
-
-## Deferred work
-
-No diagram source is created in this pass. Horizon Bank still needs a product-accounting rule catalogue, complete subledger inventory, legal-entity close calendar, report inventory, jurisdiction-specific tax and regulatory applicability, verified finance BIAN candidates and owner-approved resilience objectives.

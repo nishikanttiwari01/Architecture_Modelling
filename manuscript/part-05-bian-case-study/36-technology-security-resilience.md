@@ -9,50 +9,9 @@ last_updated: "2026-07-20"
 
 # 36. Technology, Security, Resilience and Operating Architecture
 
-## Chapter purpose
+*Assumes Chapter 35.*
 
-Explain how Horizon Bank's application and information estate runs securely, reliably and accountably across hybrid technology and third-party services. The chapter starts with critical operations and traces the technology, identity, control, observability, recovery and operating responsibilities needed to sustain them.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- distinguish logical application, technology classification, physical deployment and operating views;
-- navigate all 30 technology and resilience classifications and 20 critical operations;
-- classify placement and trust boundaries without assuming that an internal network is trusted;
-- separate customer, workforce, service and privileged identity responsibilities;
-- connect security controls, observability and incident response to business outcomes;
-- distinguish availability, recovery, data-loss tolerance and impact tolerance;
-- map a critical operation through people, applications, data, interfaces, external networks and recovery evidence;
-- avoid inventing quantitative service targets or treating a BIAN Service Domain as a runtime unit.
-
-## Prerequisites and dependencies
-
-- Chapter 35: Enterprise Information and Data Architecture
-- The governed Horizon Bank technology, application, interface, external-network, control and critical-operation catalogues
-
-## Required models and artefacts
-
-This chapter uses `technology-resilience.md`, `critical-operations.md`, `applications.md`, `interfaces.md`, `external-networks.md`, `controls.md`, `reconciliations.md` and `scenario-catalogue.md`.
-
-`FIG-36-01 Horizon Bank critical-operation dependency map` now implements its author-approved specification as editable source and an SVG export.
-
-## Worked examples
-
-- Delivery of `HB-CRIT-02 Make a Time-Critical Payment`
-- Recovery of payment service after a material cyber disruption using `HB-SCN-19`
-
-## Source requirements
-
-Basel Committee guidance supports critical-operation dependency mapping, third-party management, business continuity, incident management and resilient information and communication technology. Horizon Bank's classes and dependencies remain an author model. [BCBS-OPERATIONAL-RESILIENCE-2021]
-
-National Institute of Standards and Technology (NIST) sources support cybersecurity risk-management, zero-trust and historical contingency-planning concepts. They are not presented as jurisdiction-neutral banking obligations. [NIST-CSF-2.0] [NIST-SP-800-207] [NIST-SP-800-34R1]
-
-OpenTelemetry documentation supplies current terminology for traces, metrics, logs and telemetry pipelines. Horizon Bank's platform choice remains fictional. [OPENTELEMETRY-DOCS-2026]
-
-## Planned chapter structure
-
-The chapter moves from operating outcomes to technology classes, trust and identity, secure change, observability, critical-operation mapping and dependency-aware recovery.
+This chapter explains how Horizon Bank's application and information estate runs securely, reliably and accountably across hybrid technology and third-party services. The chapter starts with critical operations and traces the technology, identity, control, observability, recovery and operating responsibilities needed to sustain them.
 
 ## Start with the operation, not the platform
 
@@ -356,21 +315,14 @@ Modernisation must not centralise every dependency. A shared integration, identi
 - Assuming rollback can reverse a settled transaction or posted accounting event.
 - Mapping one BIAN Service Domain to one runtime, team or database.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a resilience claim that did not survive its first real test.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Horizon Bank's operating architecture joins 30 technology and resilience classifications to 20 critical operations. Security follows identities, resources, trust boundaries and evidence. Observability connects telemetry to action. Resilience starts with an outcome and includes people, data, applications, interfaces, external networks, recovery, reconciliation and failback. Physical choices and numerical targets remain deliberately pending until evidence supports them.
-
-## Completion checklist
-
-- [x] All 30 governed technology and resilience classifications are represented.
-- [x] All 20 critical operations are represented.
-- [x] Logical application, classification, deployment and operating views are distinguished.
-- [x] Customer, workforce, service and privileged identities are separated.
-- [x] Security, delivery, observability, batch and third-party concerns are covered.
-- [x] A time-critical payment is traced through business, technology and control dependencies.
-- [x] Cyber recovery includes containment, degraded mode, replay, reconciliation and failback.
-- [x] No quantitative target or physical topology is fabricated.
-- [x] Diagram production is deferred under the specification-first workflow.
 
 ## Key takeaways
 
@@ -406,8 +358,3 @@ Model `HB-CRIT-11 Issue and Honour Trade-Finance Instruments` during loss of `HB
 - [NIST-SP-800-34R1](../../research/infrastructure/nist-sp-800-34r1-contingency-planning.md)
 - [OPENTELEMETRY-DOCS-2026](../../research/infrastructure/opentelemetry-docs-2026.md)
 - [BIAN-SERVICE-LANDSCAPE-14](../../research/bian/bian-service-landscape-14.0.md)
-
-## Drafting notes
-
-- `FIG-36-01` has editable source and an SVG export; final diagram approval remains with the author.
-- Physical deployment, quantitative impact tolerances, RTOs, RPOs and verified supplier arrangements remain governed gaps.

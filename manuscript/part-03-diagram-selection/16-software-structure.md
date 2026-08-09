@@ -9,45 +9,9 @@ last_updated: "2026-07-07"
 
 # 16. Modelling Software Structure
 
-## Chapter purpose
+*Assumes Chapters 4 and 5.*
 
-Help beginner and practising architects choose the right software-structure view for the architecture question in front of them. The chapter focuses on selection across system landscape, system context, container, component, package, class, dependency and deployment views.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain why software structure needs several views rather than one all-purpose diagram.
-- Choose between system landscape, system context, container, component, package, class, dependency and deployment views.
-- Distinguish a business capability, business process, software system, container, component, package, class and deployment node.
-- Separate logical software responsibility from physical runtime placement.
-- Use the Simple Online Store and Horizon Bank examples to select a useful first view.
-- Review a software-structure view for audience, boundary, abstraction, dependencies, source support and common misuse.
-
-## Prerequisites and dependencies
-
-Chapter 5 is the one that matters, because C4 provides most of the vocabulary used here. Chapter 4 is useful when you need the finer-grained UML views this chapter recommends sparingly. You do not need both before starting.
-
-## Required models and artefacts
-
-This chapter uses one original selection-guide figure and one manuscript selection table:
-
-- FIG-16-01: Choosing the Right Software Structure View.
-- Software-structure view selection table.
-
-The chapter also refers to earlier C4 and Unified Modeling Language (UML) material, but it does not re-teach those notations.
-
-## Worked examples
-
-- Simple Online Store software-structure choices.
-- Horizon Bank software-structure choices for digital onboarding and payments.
-
-## Source requirements
-
-- `[C4-OFFICIAL]` supports the C4 software-structure hierarchy and the system landscape, system context, container, component and code-level framing reused from Chapter 5.
-- `[OMG-UML]` supports UML package, class, component and deployment terminology reused from Chapter 4.
-- Chapter guidance distinguishes source-supported notation concepts from the author's practical recommendations about when to choose each view.
-- Existing source notes are sufficient for this chapter; no new source note is required.
+This chapter helps you choose the right software-structure view for the architecture question in front of them. The chapter focuses on selection across system landscape, system context, container, component, package, class, dependency and deployment views.
 
 ## From process flow to software structure
 
@@ -268,7 +232,11 @@ The eighth mistake is failing to connect code-level views back to architecture c
 - [ ] Dependency views state the dependency type or concern being reviewed.
 - [ ] FIG-16-01 and the selection table are used as guides, not as substitutes for judgement.
 - [ ] The Simple Online Store and Horizon Bank examples use controlled names from the repository.
-- [ ] Source keys are registered and no unsupported standard wording is copied.
+
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a component diagram that hid the dependency that later caused the outage.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
 
 ## Key takeaways
 
@@ -308,8 +276,6 @@ Suggested answer:
 Good review criteria are: each selected view answers the stated question; no single view mixes process sequence, code packages and infrastructure placement; dependencies have direction; and the deployment view does not hide unresolved responsibility questions.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/c4/` and `research/uml/`, and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index.
 
 - `[C4-OFFICIAL]`: Official C4 model documentation.
 - `[OMG-UML]`: Object Management Group, Unified Modeling Language specification, version 2.5.1.

@@ -9,56 +9,15 @@ last_updated: "2026-07-20"
 
 # 53. Legacy Modernisation, Data Migration and Transition Architecture
 
-## Chapter purpose
+*Assumes Chapters 49, 50, 51 and 52.*
 
 Modernisation is the controlled movement of business responsibilities, data and operations from one architecture state to another. It is not a mass renaming of old systems and it is rarely a single cutover.
 
 This chapter answers: **How can a bank change a live estate without losing financial integrity, customer service, control evidence or a credible route back?** It provides a practical transition method for Horizon Bank, using its governed catalogues as an author model rather than claiming one universal migration sequence.
 
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish current, transition and target architecture states;
-- select a modernisation seam using business responsibility and dependency evidence;
-- design data migration as reconciliation-backed state transfer;
-- explain coexistence, cutover, rollback and decommissioning decisions;
-- build a transition work package from governed Horizon Bank records; and
-- review a migration without inventing performance or recovery targets.
-
-## Prerequisites and dependencies
-
-- Chapter 49, for traceability and BIAN mapping;
-- Chapter 50, for application, software-service and team boundaries;
-- Chapter 51, for interaction styles and external networks; and
-- Chapter 52, for deployment, security, resilience and operational ownership.
-
-## Required models and artefacts
-
-A credible transition needs more than a roadmap. The minimum set is:
-
-- current, transition and target responsibility views;
-- application and interface catalogues with architecture state;
-- authoritative-data assignments and lineage;
-- a migration inventory with record counts, states and exceptions;
-- a dependency and critical-operation view;
-- reconciliation, cutover, rollback and decommissioning plans;
-- an architecture decision record for each material trade-off; and
-- evidence that every temporary component has an owner and an exit condition.
-
-The governed sources are the Horizon Bank application, interface, system-of-record, reconciliation, control, critical-operation, technology-resilience and scenario catalogues.
-
-## Worked examples
-
-The main example modernises payment execution around current applications `HB-APP-033 Payment Initiation Service`, `HB-APP-035 Payment Routing and Clearing` and `HB-APP-036 Settlement and Nostro Management`, while introducing target application `HB-APP-034 Payment Orchestration`. This is a fictional design choice. It does not imply that a real bank should use the same boundary.
-
-## Source requirements
-
-The chapter uses Basel Committee guidance to establish that material technology change belongs inside operational-risk and resilience governance [BCBS-OP-RISK-2021] [BCBS-OPERATIONAL-RESILIENCE-2021]. The transition method, wave structure and Horizon Bank decisions are author recommendations. Banking Industry Architecture Network (BIAN) mappings remain candidates under version 14.0 and do not prescribe deployment units [BIAN-SERVICE-LANDSCAPE-14].
-
 ## Start with business continuity, not replacement technology
 
-The modernisation question is often phrased as, “What replaces the legacy platform?” That is too narrow. A bank must first ask which customer or business outcome must continue, which records prove that outcome, and which controls make it safe.
+The modernisation question is often phrased as, "What replaces the legacy platform?" That is too narrow. A bank must first ask which customer or business outcome must continue, which records prove that outcome, and which controls make it safe.
 
 For a time-critical payment, `HB-CRIT-02 Make a Time-Critical Payment` is the outcome boundary. It depends on identity, entitlement, funds control, screening, routing, clearing, settlement, accounting, reconciliation and investigation. Replacing only a routing engine does not modernise that operation if the surrounding responsibilities remain opaque.
 
@@ -78,7 +37,7 @@ The answers define a migration seam. A seam is a boundary across which responsib
 
 **Target state** records the intended allocation of responsibility after the change. It should state the target owner, authoritative data, interfaces, controls and operational classification, not only new application names.
 
-**Transition architecture** is a coherent intermediate operating state. It contains temporary responsibilities and controls required while current and target elements coexist. “Partly migrated” is not an adequate definition. A transition must state which population follows which route, which record is authoritative, how exceptions are handled and how the bank exits that state.
+**Transition architecture** is a coherent intermediate operating state. It contains temporary responsibilities and controls required while current and target elements coexist. "Partly migrated" is not an adequate definition. A transition must state which population follows which route, which record is authoritative, how exceptions are handled and how the bank exits that state.
 
 | Concern | Current | Transition | Target |
 |---|---|---|---|
@@ -238,22 +197,14 @@ Rollback and forward recovery affect data authority and contract design. They mu
 
 Every temporary adapter, copy and manual control needs an owner, measure and retirement condition.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: the rollback paragraph in this chapter suggests you already have one.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Modernisation is a controlled transfer of responsibility. The architecture must describe current, transition and target states, choose a defensible seam, govern data authority, reconcile outcomes and prepare operations for coexistence and recovery. A roadmap becomes credible only when its work packages link to applications, interfaces, records, controls and critical operations.
-
-## Completion checklist
-
-- [ ] The business outcome and migration seam are explicit.
-- [ ] Current, transition and target responsibilities are distinguishable.
-- [ ] Every affected application, interface and external network has an owner.
-- [ ] Data authority is defined before, during and after transition.
-- [ ] In-flight, exceptional, dormant and historical records are covered.
-- [ ] Accounting and reconciliation evidence is specified.
-- [ ] Coexistence, cutover, rollback and forward-recovery paths are rehearsable.
-- [ ] Temporary elements have exit conditions.
-- [ ] Decommissioning covers records, consumers, access, operations and obligations.
-- [ ] Remaining gaps are explicit and governed.
 
 ## Key takeaways
 

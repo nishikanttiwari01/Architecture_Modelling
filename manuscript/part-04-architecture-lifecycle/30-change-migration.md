@@ -9,38 +9,9 @@ last_updated: "2026-07-11"
 
 # 30. Change and Migration
 
-## Chapter purpose
+*Assumes Chapters 22 and 24.*
 
-Turn an intended architecture change into a controlled, learnable migration. This chapter explains how architects connect evidence, intermediate states, delivery waves, cutover decisions and retirement obligations without pretending that a roadmap guarantees delivery.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- turn a change trigger into a scoped migration intake;
-- relate current, transition and target architecture;
-- group dependencies into migration waves with entry and exit criteria;
-- plan data movement, reconciliation, cutover, fallback and decommissioning;
-- assess readiness across technology, people, operations and governance; and
-- use post-change evidence to revise models, risks and expected benefits.
-
-## Prerequisites and dependencies
-
-Chapter 22 explains how to choose transformation and migration views. This chapter uses those views to govern real change. Chapters 24 to 29 provide the evidence thread from discovery, requirements and design through implementation, review and operations. Change may revisit any of those activities. It is not necessarily the final step in a waterfall.
-
-## Required models and artefacts
-
-A useful migration package normally includes a dated current-state baseline, target architecture, one or more transition architectures, dependency map, wave plan, data migration and reconciliation plan, cutover runbook, fallback plan, readiness evidence, communication and training plan, risk and benefit records, and decommissioning checklist.
-
-The package should be proportionate. A configuration change may need only a short decision record and runbook. A bank-platform migration needs several linked views and named authorities.
-
-## Worked examples
-
-The main worked example follows one Horizon Bank payment-platform migration wave. A separate Online Store identity-service exercise asks you to transfer the method to different constraints.
-
-## Source requirements
-
-Official ArchiMate, National Institute of Standards and Technology (NIST) contingency-planning and risk-governance sources establish the factual boundaries. The chapter's intake fields, stage gates, wave template and model-set recommendations are author guidance, not requirements from those sources.
+This chapter turns an intended architecture change into a controlled, learnable migration. This chapter explains how architects connect evidence, intermediate states, delivery waves, cutover decisions and retirement obligations without pretending that a roadmap guarantees delivery.
 
 ## Change drivers, triggers and intake
 
@@ -178,6 +149,11 @@ Before authorising a wave, confirm:
 - Declaring success at cutover and ignoring stabilisation or benefits.
 - Removing a system from a diagram while leaving data, access and contracts active.
 - Freezing architecture models while runtime evidence changes.
+
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a cutover that was rolled back, or one that could not be.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
 
 ## Key takeaways
 

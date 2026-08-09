@@ -9,47 +9,11 @@ last_updated: "2026-07-20"
 
 # 54. Governance, Ownership and the Architecture Repository
 
-## Chapter purpose
+*Assumes Chapters 49, 50, 52 and 53.*
 
 Architecture governance makes design information usable for decisions. It assigns authority, records evidence, controls change and makes exceptions visible. A repository supports that work, but a folder or modelling tool cannot govern itself.
 
 This chapter answers: **Who is accountable for the full-bank architecture model, how do records change, and what makes the repository trustworthy?** It applies those questions to Horizon Bank's controlled catalogues.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish accountability, stewardship, service ownership and control ownership;
-- assign decision rights across group, legal-entity, jurisdiction and product scopes;
-- operate a governed change and exception workflow;
-- explain how stable identifiers, typed relationships and validation support trust;
-- recognise recurring BIAN and repository governance mistakes; and
-- design a practical review cadence without confusing approval with file editing.
-
-## Prerequisites and dependencies
-
-- Chapter 49, for full-stack traceability and mapping confidence;
-- Chapter 50, for implementation-boundary decisions;
-- Chapter 52, for operational ownership; and
-- Chapter 53, for transition and migration governance.
-
-## Required models and artefacts
-
-- ownership and decision-rights matrix;
-- controlled vocabularies and catalogue schemas;
-- change, review, exception and retirement workflow;
-- relationship and coverage rules;
-- architecture decision records;
-- source, status and diagram registers; and
-- automated validation plus human review evidence.
-
-## Worked examples
-
-The chapter uses a proposed change to `HB-APP-034 Payment Orchestration` and an update to candidate mapping `HB-BIAN-02 Payment Responsibility Candidate`. It also uses the product-and-price scenario `HB-SCN-20 Change a Product and Price Safely` to show that repository governance must connect business approval and technology adoption.
-
-## Source requirements
-
-Basel Committee guidance supports clear governance responsibilities, board and senior-management oversight, risk governance and independent control functions [BCBS-CORPORATE-GOVERNANCE-2015]. The exact Horizon Bank roles, forums, record types and workflow are fictional author-model choices. Banking Industry Architecture Network (BIAN) Service Landscape 14.0 is the version baseline for candidate mappings [BIAN-SERVICE-LANDSCAPE-14].
 
 ## Governance is a decision system
 
@@ -75,7 +39,7 @@ Horizon Bank's controlled vocabulary separates four ownership types:
 | Service owner | Who answers for an application's service health and controlled change? | Owner of `HB-APP-034 Payment Orchestration` |
 | Control owner | Who answers for control design, operation and evidence? | `HB-ORG-124 Control Owner Role` for `HB-CTRL-15 Payment Duplicate and Idempotency Control` |
 
-One person may perform several roles in a small unit, but the responsibilities remain different. “Technology owns it” is not a sufficient owner value because it does not name a decision role.
+One person may perform several roles in a small unit, but the responsibilities remain different. "Technology owns it" is not a sufficient owner value because it does not name a decision role.
 
 Ownership must also state scope. A group definition may be implemented by several legal entities, and a country rule may differ by jurisdiction. The separate fields for organisational scope, legal-entity scope, jurisdiction scope and customer-segment scope prevent one vague `Scope` field from hiding those differences.
 
@@ -260,21 +224,14 @@ Stale records create false confidence. Assign review triggers, validation and re
 
 Counts of diagrams, APIs or mappings do not prove coverage or correctness. Chapter 55 defines evidence-based measures and gates.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a governance forum that approved everything and decided nothing.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Governance links authority, evidence and change. The repository makes those relationships durable through stable identifiers, controlled fields, explicit references and version history. It remains trustworthy only when owners review meaning, exceptions expire, source versions stay visible and automation checks the rules it can actually prove.
-
-## Completion checklist
-
-- [ ] Every governed record has a definition, owner, status, state and scope.
-- [ ] Decision rights distinguish business, data, service, control and assurance roles.
-- [ ] Changes identify affected IDs and relationship impact.
-- [ ] Material trade-offs have decision records.
-- [ ] Exceptions have scope, compensating controls, approver and expiry conditions.
-- [ ] BIAN mappings record source version, confidence and verification.
-- [ ] Derived views do not compete with authoritative catalogues.
-- [ ] Automated checks and human semantic review are both used.
-- [ ] Superseded records remain traceable.
 
 ## Key takeaways
 

@@ -9,42 +9,9 @@ last_updated: "2026-07-20"
 
 # 32. How a Full-Service Bank Works
 
-## Chapter purpose
+*Assumes Chapter 31.*
 
-Give readers the commercial and operational foundation needed to understand the architecture of Horizon Bank.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- describe the main customer segments, product families and enterprise functions of a full-service bank;
-- explain, at a conceptual level, how interest, fees, capital, liquidity and risk affect architecture;
-- distinguish customer, product, transaction, case, accounting and reporting lifecycles;
-- explain why channels, processors, customer, risk, finance, integration and data platforms have different responsibilities;
-- identify critical operations and their people, technology and third-party dependencies.
-
-## Prerequisites and dependencies
-
-This chapter assumes no banking background at all, which is the point of putting it here. Chapter 31 explains why the case study exists and how to read it. If you already work in a bank, treat this chapter as a shared vocabulary rather than as instruction, because later chapters lean on the specific words it fixes.
-
-## Required models and artefacts
-
-- the Horizon Bank profile, assumptions, legal-entity, segment, product and business-line catalogues
-- the full-service bank operating-model and lifecycle-view specifications
-- the critical-operation, application, interface, control and reconciliation catalogues
-
-## Worked examples
-
-- Horizon Bank deposit-interest posting
-- Horizon Bank time-critical payment
-
-## Source requirements
-
-Official banking, accounting, prudential and resilience sources support the general concepts. Jurisdiction-specific rules remain outside this author model unless a legal entity and jurisdiction are stated. [BCBS-CORE-PRINCIPLES-2024-PV32] [IFRS-CONCEPTUAL-FRAMEWORK-2018] [BCBS-OPERATIONAL-RESILIENCE-2021]
-
-## Planned chapter structure
-
-The chapter moves from customer and commercial purpose through products, financial mechanics, operating responsibilities, lifecycles, applications and critical operations.
+This chapter gives readers the commercial and operational foundation needed to understand the architecture of Horizon Bank.
 
 ## Start with obligations, not applications
 
@@ -286,19 +253,14 @@ Do not put all these concerns on one diagram. A single picture that mixes a cust
 - Describing shared services or outsourcing without retained accountability and exit planning.
 - Inventing ratios, recovery objectives or processing volumes for a fictional bank.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: what surprised you first about how a bank actually works.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 A full-service bank connects customer needs to contracts, positions, transactions, controls and financial records. Its business lines, products, segments and legal entities are different views. Its lifecycles intersect, and its operations depend on specialised application, information and ownership responsibilities.
-
-## Completion checklist
-
-- [x] The governed Horizon Bank scope, segments, products and legal entities are explicit.
-- [x] Interest, fees, capital, liquidity and risk are explained at a conceptual level.
-- [x] Customer, product, agreement, transaction, case, accounting and reporting lifecycles are separated.
-- [x] Application families have distinct responsibilities.
-- [x] Both worked examples use governed IDs and include controls and reconciliation.
-- [x] Critical operations include people, information, technology and third parties.
-- [x] `FIG-32-01` source and SVG export implement the author-approved specification.
 
 ## Key takeaways
 
@@ -328,8 +290,3 @@ Mark the authorisation, presentment, clearing, settlement and account-posting st
 - [BCBS-CORE-PRINCIPLES-2024-PV32]
 - [BCBS-OPERATIONAL-RESILIENCE-2021]
 - [IFRS-CONCEPTUAL-FRAMEWORK-2018]
-
-## Drafting notes
-
-- The chapter uses a qualitative full-bank model. Jurisdiction-specific capital, liquidity, accounting, recovery and service thresholds remain intentionally outside the fictional baseline.
-- `FIG-32-01` now has editable source and an SVG export; final diagram approval remains with the author.

@@ -9,36 +9,9 @@ last_updated: "2026-07-11"
 
 # 25. Requirements and Analysis
 
-## Chapter purpose
+*Assumes Chapters 4, 24 and 26.*
 
 Discovery establishes why change may be worthwhile. Requirements analysis turns that evidence into a shared, testable account of what a solution must achieve and the conditions it must respect. The work is not a single hand-off before design. Analysts, architects, product people, engineers, testers, operators and stakeholders refine requirements and architecture together as they learn.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish stakeholder needs, functional requirements, quality attributes, constraints and assumptions;
-- express behaviour through scenarios, use cases and process models;
-- make quality expectations measurable;
-- trace needs to requirements, models, decisions and verification evidence;
-- prioritise requirements without disguising uncertainty; and
-- assemble a proportionate analysis model set and assess its readiness for solution design.
-
-## Prerequisites and dependencies
-
-Read Chapter 24 first. Chapters 4, 6, 8, 10, 13 and 17 provide deeper guidance on Unified Modeling Language (UML), Business Process Model and Notation (BPMN), data, domain, requirements and interaction models. Chapter 26 uses the outputs created here.
-
-## Required models and artefacts
-
-A useful analysis baseline normally includes a system context, prioritised requirement catalogue, selected scenarios or use cases, process view, conceptual information or domain model, quality attribute scenarios, constraints and assumptions log, and traceability view. The set should remain proportionate to risk.
-
-## Worked examples
-
-The Online Store checkout provides the detailed thread in this chapter. Horizon Bank cross-border payments show how the same reasoning scales to regulated, multi-party change.
-
-## Source requirements
-
-Formal claims use current primary material from ISO, the Object Management Group (OMG), the Software Engineering Institute and the National Institute of Standards and Technology (NIST). Practical model-set and stage-gate guidance is the author's recommendation.
 
 ## From stakeholder need to testable requirement
 
@@ -169,6 +142,11 @@ Use this as a readiness conversation, not as a waterfall sign-off. Uncertainty c
 - Delaying acceptance and verification thinking until implementation.
 - Freezing analysis at a gate instead of refining it when design evidence changes understanding.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a quality attribute nobody quantified until it failed in production.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Requirements analysis translates discovery evidence into testable design inputs.
@@ -191,7 +169,6 @@ Review your work by asking: Are the boundary and actor clear? Is the quality sce
 - [ ] Each model states its question, audience, scope and abstraction level.
 - [ ] Acronyms are defined at first use.
 - [ ] Requirements use stable identifiers and clear required behaviour.
-- [ ] Models agree on actors, boundary, concepts and terminology.
 - [ ] Quality scenarios contain a measurable response.
 - [ ] Constraints and assumptions are separately recorded.
 - [ ] Important requirements have priority, ownership and assessment links.

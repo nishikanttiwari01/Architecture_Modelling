@@ -9,47 +9,9 @@ last_updated: "2026-07-20"
 
 # 37. Customer, Party, CRM, Sales, Onboarding, KYC and Customer Servicing
 
-## Chapter purpose
+*Assumes Chapter 33.*
 
-Explain how a full-service bank establishes and maintains a governed relationship with a person or organisation. The chapter connects customer journeys to party identity, customer relationship management (CRM), sales, onboarding, Know Your Customer (KYC), customer due diligence, servicing, information authority, applications, controls and operations.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- distinguish a party, prospect, customer, relationship and account;
-- model onboarding as a long-running business process rather than a single screen or identity check;
-- assign responsibilities across channels, customer relationship management, party data, onboarding and financial-crime applications;
-- trace decisions, evidence, interfaces, controls and resilience needs through a customer lifecycle;
-- explain why a Banking Industry Architecture Network (BIAN) mapping is not an application decomposition.
-
-## Prerequisites and dependencies
-
-This is the first domain chapter, so it leans on the enterprise baseline more than any that follow. Chapters 33 to 36 build that baseline: the business architecture, the application landscape, the information and data architecture, and the technology and control architecture. You do not need all four in detail. What you do need is the habit of reading a responsibility from the catalogues under `examples/horizon-bank/` rather than assuming it.
-
-## Required models and artefacts
-
-This chapter uses the governed Horizon Bank business-domain, capability, organisation, application, interface, data, system-of-record, control, reconciliation, resilience and scenario catalogues. Its domain records are `HB-DOM-010 Customer, Party, Sales and Service`, `HB-DOM-011 Party and Customer Management`, `HB-DOM-012 Customer Acquisition and Onboarding`, `HB-DOM-013 Sales and Relationship Management` and `HB-DOM-014 Customer Servicing and Exit`.
-
-The capability trace uses `HB-CAP-010 Customer, Party, Sales and Service Management`, `HB-CAP-011 Party Identity Management`, `HB-CAP-012 Customer Relationship Management`, `HB-CAP-013 Customer Onboarding`, `HB-CAP-014 Customer Due-Diligence Coordination`, `HB-CAP-015 Prospect and Lead Management`, `HB-CAP-016 Sales Opportunity Management`, `HB-CAP-017 Relationship Planning`, `HB-CAP-018 Customer Servicing` and `HB-CAP-019 Complaint, Redress and Customer Exit Management`. These records relate to `HB-VS-01`, `HB-PROC-01` and `HB-SCN-01`.
-
-The primary operating trace is to `HB-ORG-07 Customer, Sales, Channels and Service`. `HB-ORG-14 Compliance, Financial Crime and Conduct` provides independent oversight of customer due diligence and screening, while `HB-ORG-15 Banking Operations` performs authorised exceptions and fulfilment work. `HB-ORG-17 Data and Analytics` supports governed party-data ownership and quality. These organisational records identify responsibility; they do not imply that one team owns the whole relationship lifecycle.
-
-No new diagram source is created in this drafting pass. Existing onboarding figures in earlier chapters may be reused during the later integration review; any new Chapter 37 figure requires a registered, author-approved specification first.
-
-## Worked examples
-
-The worked example follows a retail prospect who starts online, supplies identity evidence, is screened and risk assessed, becomes a customer, receives digital access and later requests a change of address. It is a Horizon Bank author model, not a statement of one country's legal procedure.
-
-## Source requirements
-
-The Financial Action Task Force (FATF) Recommendations provide the international customer due-diligence baseline used here. Exact evidence, thresholds, timing, privacy duties and reporting obligations depend on the legal entity and jurisdiction. [FATF-RECOMMENDATIONS-2025]
-
-BIAN 14.0 is used only as a versioned reference vocabulary. Horizon Bank has not yet verified exact customer-domain Service Domain candidates in `bian-mapping-register.md`, so this chapter does not invent them. [BIAN-SERVICE-LANDSCAPE-14]
-
-## Planned chapter structure
-
-The sections move from customer outcome to process, information, applications, interactions, controls and operation.
+This chapter explains how a full-service bank establishes and maintains a governed relationship with a person or organisation. The chapter connects customer journeys to party identity, customer relationship management (CRM), sales, onboarding, Know Your Customer (KYC), customer due diligence, servicing, information authority, applications, controls and operations.
 
 ## Start with the relationship, not the form
 
@@ -277,19 +239,14 @@ The transition view should show coexistence, migration batches, exception capaci
 - Assuming a customer approved by one legal entity is automatically approved for every entity and product.
 - Mapping one BIAN Service Domain to one application or team without analysis.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a customer who existed three times in one bank.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Customer architecture begins with a governed relationship, not a form. Capabilities describe the abilities the bank needs, processes describe coordinated work, applications allocate logical responsibilities, data models preserve meaning and controls make decisions reviewable. Horizon Bank separates party authority, onboarding orchestration, KYC casework, screening, access identity and customer servicing because their ownership and evidence differ.
-
-## Completion checklist
-
-- [x] Party, prospect, customer, relationship and account are distinguished.
-- [x] Lead, opportunity and relationship-planning responsibilities are separated from onboarding and identity authority.
-- [x] The journey includes decisions, exceptions, servicing and ongoing review.
-- [x] Applications, interfaces, data authority, controls, reconciliation and resilience use governed identifiers.
-- [x] BIAN is treated as a candidate reference mapping, not a deployable decomposition.
-- [x] Jurisdiction-specific obligations and numerical targets remain explicit gaps.
-- [x] Diagram production is deferred under the approved specification-first workflow.
 
 ## Key takeaways
 
@@ -316,7 +273,6 @@ A strong answer keeps the parties and roles distinct, separates onboarding from 
 
 - [ ] Does every model state its question, audience, scope and architecture state?
 - [ ] Are party roles and legal-entity relationships explicit?
-- [ ] Are CDD, screening, identity resolution and business approval separated?
 - [ ] Are incomplete, duplicate, referred, declined and abandoned outcomes represented?
 - [ ] Are authoritative data, working copies and evidence stores distinguished?
 - [ ] Are interface direction, information, security and failure behaviour stated?
@@ -327,8 +283,3 @@ A strong answer keeps the parties and roles distinct, separates onboarding from 
 
 - [FATF-RECOMMENDATIONS-2025](../../research/banking/part-v-37-40/fatf-recommendations-2025.md)
 - [BIAN-SERVICE-LANDSCAPE-14](../../research/bian/bian-service-landscape-14.0.md)
-
-## Drafting notes
-
-- A customer and party BIAN mapping record remains a shared-catalogue request.
-- Detailed jurisdiction rules, evidence schedules and quantitative service targets remain deliberately open.

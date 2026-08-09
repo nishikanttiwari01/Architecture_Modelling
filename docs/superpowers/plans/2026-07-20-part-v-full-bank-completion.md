@@ -74,10 +74,10 @@ Parallel chapter agents must not edit shared catalogues or registers. They recor
 ### Task 4: Draft Chapters 37–40
 
 **Files:**
-- Modify: `manuscript/part-05-bian-case-study/37-customer-onboarding-scenario.md`
-- Modify: `manuscript/part-05-bian-case-study/38-current-account-opening-scenario.md`
-- Modify: `manuscript/part-05-bian-case-study/39-cross-border-payment-scenario.md`
-- Modify: `manuscript/part-05-bian-case-study/40-consumer-loan-origination-scenario.md`
+- Modify: `manuscript/part-05-bian-case-study/37-customer-party-onboarding.md`
+- Modify: `manuscript/part-05-bian-case-study/38-deposits-accounts.md`
+- Modify: `manuscript/part-05-bian-case-study/39-lending-credit.md`
+- Modify: `manuscript/part-05-bian-case-study/40-collateral-limits-recovery.md`
 - Create: source notes under `research/banking/part-v-37-40/`
 
 - [ ] Read each target chapter, its immediate neighbours, relevant catalogue records and research notes.
@@ -90,10 +90,10 @@ Parallel chapter agents must not edit shared catalogues or registers. They recor
 ### Task 5: Draft Chapters 41–44
 
 **Files:**
-- Modify: `manuscript/part-05-bian-case-study/41-card-fraud-investigation-scenario.md`
-- Modify: `manuscript/part-05-bian-case-study/42-corporate-cash-management-scenario.md`
-- Modify: `manuscript/part-05-bian-case-study/43-mapping-bian-to-applications.md`
-- Modify: `manuscript/part-05-bian-case-study/44-bian-aligned-software-services.md`
+- Modify: `manuscript/part-05-bian-case-study/41-payments.md`
+- Modify: `manuscript/part-05-bian-case-study/42-cards-acquiring.md`
+- Modify: `manuscript/part-05-bian-case-study/43-corporate-cash-trade.md`
+- Modify: `manuscript/part-05-bian-case-study/44-wealth-securities-custody.md`
 - Create: source notes under `research/banking/part-v-41-44/`
 
 - [ ] Research and draft complete payment, cards/acquiring, corporate/trade and wealth/custody chapters.
@@ -107,10 +107,10 @@ Parallel chapter agents must not edit shared catalogues or registers. They recor
 ### Task 6: Draft Chapters 45–48
 
 **Files:**
-- Modify: `manuscript/part-05-bian-case-study/45-bian-semantic-apis.md`
-- Modify: `manuscript/part-05-bian-case-study/46-bian-events.md`
-- Modify: `manuscript/part-05-bian-case-study/47-bian-data-architecture.md`
-- Modify: `manuscript/part-05-bian-case-study/48-bian-security-control-architecture.md`
+- Modify: `manuscript/part-05-bian-case-study/45-treasury-markets-alm.md`
+- Modify: `manuscript/part-05-bian-case-study/46-finance-accounting-gl.md`
+- Modify: `manuscript/part-05-bian-case-study/47-risk-compliance-financial-crime.md`
+- Modify: `manuscript/part-05-bian-case-study/48-channels-workflow-shared-services.md`
 - Create: source notes under `research/banking/part-v-45-48/`
 
 - [ ] Research and draft complete treasury/markets, finance/accounting, risk/compliance and shared-service chapters.
@@ -135,10 +135,10 @@ Parallel chapter agents must not edit shared catalogues or registers. They recor
 ### Task 8: Draft Chapters 49–52
 
 **Files:**
-- Modify: `manuscript/part-05-bian-case-study/49-bian-deployment-operations.md`
-- Modify: `manuscript/part-05-bian-case-study/50-legacy-to-bian-migration.md`
-- Modify: `manuscript/part-05-bian-case-study/51-bian-adoption-roadmap.md`
-- Modify: `manuscript/part-05-bian-case-study/52-bian-governance.md`
+- Modify: `manuscript/part-05-bian-case-study/49-bian-mapping-method.md`
+- Modify: `manuscript/part-05-bian-case-study/50-application-service-team-boundaries.md`
+- Modify: `manuscript/part-05-bian-case-study/51-apis-events-batch-files.md`
+- Modify: `manuscript/part-05-bian-case-study/52-deployment-security-resilience-ops.md`
 - Create: source notes under `research/bian/part-v-49-52/`
 
 - [ ] Explain a defensible BIAN mapping method with source, confidence and verification status.
@@ -150,10 +150,10 @@ Parallel chapter agents must not edit shared catalogues or registers. They recor
 ### Task 9: Draft Chapters 53–56
 
 **Files:**
-- Modify: `manuscript/part-05-bian-case-study/53-bian-success-measures.md`
-- Modify: `manuscript/part-05-bian-case-study/54-bian-common-mistakes.md`
-- Modify: `manuscript/part-05-bian-case-study/55-bian-review-checklist.md`
-- Modify: `manuscript/part-05-bian-case-study/56-bian-quick-reference.md`
+- Modify: `manuscript/part-05-bian-case-study/53-legacy-modernisation.md`
+- Modify: `manuscript/part-05-bian-case-study/54-governance-ownership-repository.md`
+- Modify: `manuscript/part-05-bian-case-study/55-measures-quality-gates.md`
+- Modify: `manuscript/part-05-bian-case-study/56-integrated-scenarios-reference.md`
 - Create: source notes under `research/banking/part-v-53-56/`
 
 - [ ] Draft modernisation, data migration and transition architecture using current, transition and target states.

@@ -9,50 +9,9 @@ last_updated: "2026-06-30"
 
 # 9. Decision Modelling and DMN
 
-## Chapter purpose
+*Assumes Chapter 6.*
 
-Show how business decisions and rules can be separated from process flow and modelled transparently.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain why repeatable business decisions should often be modelled separately from process flow.
-- Distinguish a policy, business rule, decision, decision logic, decision result and downstream action.
-- Read a simple decision table, decision tree and Decision Model and Notation (DMN) Decision Requirements Diagram (DRD).
-- Distinguish the decision requirements level from the decision logic level.
-- Explain the basic structure of a DMN decision table, including hit policy, input clauses, unary tests, output clauses, rules and annotations.
-- Recognise common DMN hit policies and why they matter.
-- Understand beginner-level Friendly Enough Expression Language (FEEL) examples for comparisons, ranges, lists, strings and dates.
-- Decide when to use DMN with Business Process Model and Notation (BPMN).
-- Avoid common decision modelling mistakes, especially hiding process sequence inside decision logic.
-
-## Prerequisites and dependencies
-
-Chapter 6 helps, because a decision usually sits inside a process and this chapter explains why pulling it out is worth the effort. That is a helpful sequence rather than a hard requirement. If decisions in your organisation currently live in code comments and email threads, you can start here.
-
-## Required models and artefacts
-
-- FIG-09-01: Online Store Delivery Decision Table, specification created, PlantUML source created and rendered for review.
-- FIG-09-02: Online Store Product Eligibility Decision Tree, specification created, PlantUML source created and rendered for review.
-- FIG-09-03: Horizon Bank Payment Routing DRD, specification created, PlantUML source created and rendered for review.
-- FIG-09-04: BPMN and DMN Responsibility Split, specification created, PlantUML source created and rendered for review.
-
-## Worked examples
-
-- Online Store delivery decision.
-- Online Store product eligibility decision tree.
-- Horizon Bank payment routing decision.
-- BPMN and DMN split for payment handling.
-
-## Source requirements
-
-- `[OMG-DMN-1.5]` is the current formal Object Management Group source for DMN terminology and notation.
-- OMG currently lists later beta material, but beta material is informational and not the formal compliance baseline for this chapter.
-- `[CAMUNDA-DMN-1.3-DOCS-2026]` supports the practical tooling caution that current Camunda documentation describes DMN 1.3 modelling.
-- `[TRISOTECH-DMN-DOCS-2026]` supports practical tooling guidance for Trisotech's DMN-oriented modelling environment.
-- Chapter guidance distinguishes official DMN terminology from the author's practical beginner recommendations.
-- Diagrams and examples are original teaching material and do not reproduce OMG, Camunda or Trisotech diagrams.
+This chapter shows how business decisions and rules can be separated from process flow and modelled transparently.
 
 ## Why model decisions separately
 
@@ -411,6 +370,11 @@ The eighth mistake is claiming tool conformance too broadly. A tool that can ope
 | BPMN plus DMN | Where does a process call a decision? | Separating flow from rule logic | Assuming vendor-specific binding is an OMG standard |
 | Decision governance | Who owns, approves and audits the logic? | Controlled change and traceability | Missing reason codes or override rules |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a rule buried in code that nobody could find when the regulator asked.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Decision models explain repeatable decision logic; process models explain flow and responsibility.
@@ -456,12 +420,8 @@ Suggested answer:
 - [ ] BPMN and DMN integration avoids claiming standardised OMG executable binding.
 - [ ] Tool guidance records current Camunda DMN 1.3 documentation and does not claim Camunda proves DMN 1.5 conformance.
 - [ ] The simple and banking examples are consistent with repository example files.
-- [ ] Required sources and diagrams are registered.
-- [ ] Terminology, link, diagram-register and manuscript checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/dmn/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[OMG-DMN-1.5]`: Object Management Group Decision Model and Notation 1.5 formal specification.
 - `[CAMUNDA-DMN-1.3-DOCS-2026]`: Official Camunda DMN modelling documentation, used for current practical tooling guidance and DMN 1.3 version caution.

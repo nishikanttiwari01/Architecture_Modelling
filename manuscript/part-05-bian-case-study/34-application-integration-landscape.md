@@ -9,46 +9,9 @@ last_updated: "2026-07-20"
 
 # 34. Full Bank Application and Integration Landscape
 
-## Chapter purpose
+*Assumes Chapter 33.*
 
-Present the complete governed application taxonomy for Horizon Bank and explain how enterprise and domain views connect. The landscape is a logical model of responsibilities and exchanges, not a vendor inventory or deployment diagram.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- distinguish a capability, logical application, deployable service and technology platform;
-- navigate a realistic full-bank application portfolio without reducing it to a few core systems;
-- distinguish engagement, orchestration, record, processing, insight and control responsibilities;
-- select an integration style from the business timing, ownership and failure semantics;
-- trace a customer or transaction outcome across applications, interfaces, external networks and operational controls;
-- review lifecycle, authority, resilience and rationalisation decisions without assuming that one Banking Industry Architecture Network (BIAN) Service Domain equals one application.
-
-## Prerequisites and dependencies
-
-- Chapter 33: Enterprise Business Architecture of Horizon Bank
-- The governed Horizon Bank application, interface and external-network catalogues
-
-## Required models and artefacts
-
-This chapter uses `applications.md`, `interfaces.md`, `external-networks.md`, `systems-of-record.md`, `technology-resilience.md` and the master coverage matrix. At this checkpoint they contain 90 logical applications, 106 typed interfaces and 17 logical external-network classes.
-
-`FIG-34-01 Horizon Bank application and integration landscape` now implements its author-approved specification as editable source and an SVG export.
-
-## Worked examples
-
-- Customer onboarding across channel, identity, party, workflow, screening and evidence responsibilities
-- A cross-border payment across initiation, control, foreign exchange, clearing, correspondent banking, settlement and reconciliation
-
-## Source requirements
-
-The portfolio structure and application boundaries are a Horizon Bank author model. Basel Committee guidance supports the need to map dependencies, third parties and technology across critical operations, but it does not prescribe this application decomposition. [BCBS-OPERATIONAL-RESILIENCE-2021]
-
-BIAN 14.0 is a reference for banking responsibilities. It does not determine the number of applications, interfaces, teams, databases or deployable services in this fictional bank. [BIAN-SERVICE-LANDSCAPE-14]
-
-## Planned chapter structure
-
-The chapter starts with the application boundary, covers the complete portfolio and integration estate, and then demonstrates how to navigate it through end-to-end traces.
+This chapter presents the complete governed application taxonomy for Horizon Bank and explains how enterprise and domain views connect. The landscape is a logical model of responsibilities and exchanges, not a vendor inventory or deployment diagram.
 
 ## What an application landscape answers
 
@@ -263,20 +226,14 @@ A disposition such as invest, tolerate, migrate, replace or retire needs evidenc
 - Mixing current and target elements without lifecycle markers.
 - Retiring a system without migrating its records, interfaces and control evidence.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an application inventory that disagreed with reality, and by how much.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Horizon Bank's application architecture is a governed estate of 90 logical responsibilities connected by 106 typed interfaces and 17 logical external-network classes. The model covers customer interaction, products, transactions, finance, risk, control, data, integration, security and operations. Its purpose is not to prescribe ninety products. It preserves responsibilities and relationships so detailed domain, information, deployment and migration decisions can be made without losing enterprise coherence.
-
-## Completion checklist
-
-- [x] All 90 governed logical applications are represented in the portfolio index.
-- [x] All seven governed interface types and their catalogue counts are explained.
-- [x] All 17 external-network classes are represented without fabricated providers or memberships.
-- [x] Authority, orchestration, processing, insight and platform roles are distinguished.
-- [x] Onboarding and cross-border-payment traces use exact governed IDs.
-- [x] Current and target states, rationalisation and operational dependencies are covered.
-- [x] BIAN is not treated as an application or microservice decomposition.
-- [x] Diagram production is explicitly deferred under the specification-first workflow.
 
 ## Key takeaways
 
@@ -305,8 +262,3 @@ Trace a card purchase from `HB-APP-002 Retail Mobile Banking` and `HB-APP-040 Ca
 
 - [BCBS-OPERATIONAL-RESILIENCE-2021](../../research/banking/bcbs-operational-resilience-2021.md)
 - [BIAN-SERVICE-LANDSCAPE-14](../../research/bian/bian-service-landscape-14.0.md)
-
-## Drafting notes
-
-- `FIG-34-01` has editable source and an SVG export; final diagram approval remains with the author.
-- Enterprise-support logical applications and physical deployment relationships remain governed gaps, not implied coverage.

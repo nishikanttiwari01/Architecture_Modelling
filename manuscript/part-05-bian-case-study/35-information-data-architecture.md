@@ -9,49 +9,9 @@ last_updated: "2026-07-20"
 
 # 35. Enterprise Information and Data Architecture
 
-## Chapter purpose
+*Assumes Chapter 34.*
 
-Establish Horizon Bank's bank-wide information concepts, authority decisions and data movement before the domain chapters add detail. The chapter connects operational facts to accounting, reconciliation, risk, analytics and reporting without treating one data platform as authoritative for everything.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- distinguish conceptual, logical and physical data models;
-- navigate the bank's 20 governed data domains and 25 qualified authority decisions;
-- distinguish a source record, working copy, authoritative record, consolidated view and analytical publication;
-- qualify authority by purpose, lifecycle, legal entity and effective time;
-- trace operational information through accounting, reconciliation, analytics and reporting;
-- review identifiers, provenance, quality, protection, retention and correction paths;
-- explain why the BIAN Business Object Model can inform semantic comparison but is not a physical bank database design.
-
-## Prerequisites and dependencies
-
-- Chapter 34: Full Bank Application and Integration Landscape
-- The governed Horizon Bank data-domain, system-of-record, accounting-event and reconciliation catalogues
-
-## Required models and artefacts
-
-This chapter uses `data-domains.md`, `systems-of-record.md`, `applications.md`, `interfaces.md`, `accounting-events.md`, `reconciliations.md`, `controls.md` and the master coverage matrix.
-
-`FIG-35-01 Horizon Bank data-domain and authority map` now implements its author-approved specification as editable source and an SVG export.
-
-## Worked examples
-
-- Deposit-interest lineage from governed terms and balances to customer communication and the general ledger
-- Cross-border-payment lineage from instruction through settlement, accounting, reconciliation and reporting
-
-## Source requirements
-
-BCBS 239 supplies an official reference for governance, data architecture, aggregation, risk reporting, reconciliation and validation. Its original scope is not assumed for every fictional Horizon Bank entity. [BCBS-239]
-
-World Wide Web Consortium (W3C) provenance concepts support the distinction between an entity, the activity that produced or transformed it, and the responsible agent. This chapter uses the general provenance idea, not the full PROV notation. [W3C-PROV-DM-2013]
-
-BIAN 14.0 supplies versioned reference semantics. Horizon Bank remains accountable for its local concepts, authority and physical implementation. [BIAN-SERVICE-LANDSCAPE-14]
-
-## Planned chapter structure
-
-The chapter moves from meaning and model level to authority, movement, quality, control and two end-to-end information traces.
+This chapter establishes Horizon Bank's bank-wide information concepts, authority decisions and data movement before the domain chapters add detail. The chapter connects operational facts to accounting, reconciliation, risk, analytics and reporting without treating one data platform as authoritative for everything.
 
 ## Data architecture is an accountability model
 
@@ -295,20 +255,14 @@ Copying data into a new platform is not migration completion. Completion require
 - Copying BIAN information concepts directly into physical tables.
 - Using `Cross-border` scope as evidence that transfer is permitted.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an argument about which system was the system of record.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Horizon Bank's information architecture governs 20 data domains and 25 lifecycle-qualified authority decisions. Operational facts remain separate from working copies, consolidated views, accounting records and analytical publications. Identifiers, effective time, provenance, quality, accounting, reconciliation, protection and correction make the architecture reviewable from customer event to report.
-
-## Completion checklist
-
-- [x] All 20 governed data domains are represented.
-- [x] All 25 authority records are represented and authority is qualified.
-- [x] Conceptual, logical and physical models are distinguished.
-- [x] Operational, accounting, reconciliation, analytical and reporting responsibilities are connected.
-- [x] Deposit-interest and cross-border-payment lineages use governed IDs.
-- [x] Identifiers, effective time, provenance, protection and retention are covered.
-- [x] BIAN semantics are not presented as a physical schema.
-- [x] Diagram production is deferred under the specification-first workflow.
 
 ## Key takeaways
 
@@ -339,8 +293,3 @@ Trace `HB-SCN-10 Authorise, Clear and Dispute a Card Purchase`. Identify the rel
 - [BCBS-239](../../research/banking/bcbs-239-risk-data-aggregation.md)
 - [W3C-PROV-DM-2013](../../research/data/w3c-prov-dm-2013.md)
 - [BIAN-SERVICE-LANDSCAPE-14](../../research/bian/bian-service-landscape-14.0.md)
-
-## Drafting notes
-
-- `FIG-35-01` has editable source and an SVG export; final diagram approval remains with the author.
-- Attribute-level authority, jurisdiction variants and several explicit event consumers remain governed gaps.

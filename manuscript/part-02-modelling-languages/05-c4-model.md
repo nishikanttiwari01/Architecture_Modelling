@@ -9,46 +9,9 @@ last_updated: "2026-06-28"
 
 # 5. The C4 Model
 
-## Chapter purpose
+*Assumes Chapters 2 and 4.*
 
-Teach software architecture at four levels of zoom and show how to create clear context, container, component and code views.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain the purpose of the C4 model in plain language.
-- Distinguish a person, software system, container and component.
-- Choose between System Context, Container, Component, Code, Dynamic, Deployment and System Landscape views.
-- Read a C4 diagram without confusing abstraction levels.
-- Avoid the common mistake of treating a C4 container as a Docker container.
-- Apply C4 to both a simple online store and a Horizon Bank payments platform.
-
-## Prerequisites and dependencies
-
-Read Chapter 2 for the idea of an abstraction level, which C4 turns into its whole structure. You do not need Chapter 4 first: C4 is not a UML profile and does not depend on it. Reading them together is useful mainly for the contrast, because the two answer different questions.
-
-## Required models and artefacts
-
-- C4 System Context
-- C4 Container
-- C4 Component
-- C4 Dynamic
-- C4 Deployment
-- C4 System Landscape
-
-## Worked examples
-
-- Simple Online Store system context and container views
-- Simple Online Store API component view
-- Horizon Bank payments platform container, dynamic and deployment views
-- Horizon Bank system landscape view
-
-## Source requirements
-
-- `[C4-OFFICIAL]` supports C4 terminology and diagram types.
-- `[STRUCTURIZR-C4]` supports practical tooling and diagrams-as-code context.
-- `[C4-PLANTUML-2.9.0]` supports the local rendering dependency used for figures.
+This chapter teaches software architecture at four levels of zoom and shows how to create clear context, container, component and code views.
 
 ## What C4 is
 
@@ -240,6 +203,11 @@ The fifth mistake is treating the diagram as complete documentation. A C4 diagra
 | Deployment | Where does it run? | Platform, operations, security | Runtime environment affects the decision | Logical structure is the current question |
 | System Landscape | What systems exist in the wider estate? | Enterprise architects and senior stakeholders | Understanding many systems and dependencies | One focused system context is enough |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an argument about whether something was a container.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - C4 explains software architecture through levels of zoom.
@@ -283,8 +251,5 @@ Suggested answer:
 
 ## References and further reading
 
-Chapter source notes are maintained in the repository under `research/c4/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
-
 - `[C4-OFFICIAL]`: Official C4 model documentation.
-- `[STRUCTURIZR-C4]`: Structurizr documentation for practical C4 tooling and diagrams-as-code context.
 - `[C4-PLANTUML-2.9.0]`: Local C4-PlantUML library used for Chapter 5 diagrams.

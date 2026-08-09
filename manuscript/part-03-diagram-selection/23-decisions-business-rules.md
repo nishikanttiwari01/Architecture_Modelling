@@ -9,38 +9,9 @@ last_updated: "2026-07-11"
 
 # 23. Modelling Decisions and Business Rules
 
-## Chapter purpose
+*Assumes Chapters 9, 15, 22 and 24.*
 
-Help readers choose a focused artefact for a policy, repeatable business decision, rule set, decision dependency, architecture choice or downstream process action.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish policy, business rule, decision, decision logic, decision result and process action;
-- choose among a decision table, decision tree, Decision Requirements Diagram (DRD), Business Process Model and Notation (BPMN) view, Architecture Decision Record (ADR) and trade-off matrix;
-- connect decision authority, inputs, logic, results, implementation and evidence without duplicating rules; and
-- review a decision model set for clarity, ownership and traceability.
-
-## Prerequisites and dependencies
-
-- Chapter 9 introduces Decision Model and Notation (DMN), decision tables, decision trees, DRDs and the relationship between BPMN and DMN.
-- Chapter 15 explains process-model selection.
-- Chapter 22 explains transformation and migration views.
-- Chapter 24 follows with discovery and problem definition.
-
-## Required models and artefacts
-
-- `FIG-23-01`: Choosing the Right Decision and Business-Rule Artefact, specification, PlantUML source, Scalable Vector Graphics (SVG) export and Portable Network Graphics (PNG) review preview completed.
-
-## Worked examples
-
-- Simple Online Store delivery-option decision.
-- Horizon Bank payment-repair decision exercise.
-
-## Source requirements
-
-This chapter uses the Object Management Group (OMG) DMN 1.5 and BPMN 2.0.2 specifications for formal terminology. It uses Michael Nygard's original ADR article for the lightweight record pattern. Decision trees and trade-off matrices are presented as general techniques, not OMG notations. Detailed source notes are under `research/dmn/`, `research/bpmn/` and `research/other-modelling/`.
+This chapter helps you choose a focused artefact for a policy, repeatable business decision, rule set, decision dependency, architecture choice or downstream process action.
 
 ## Start with the question
 
@@ -187,6 +158,11 @@ The team tests boundary values below and at GBP 50, unavailable capacity, uncove
 - Recording an ADR without consequences, ownership or supersession.
 - Claiming a drawing is executable or standard-conformant without semantic validation.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a decision that was relitigated because the record did not say why.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Separate policy, rule, decision, logic, result and process action.
@@ -228,10 +204,7 @@ The example deliberately treats a missing screening result as `Unknown` and send
 - [ ] ADRs record context, decision, consequences and supersession.
 - [ ] Matrices expose criteria, evidence and assumptions.
 - [ ] Ownership, versions, tests, reason codes, overrides and traceability are proportionate.
-- [ ] Sources, terminology and diagrams are registered and checked.
 
 ## References and further reading
 
 - `[OMG-DMN-1.5]`: OMG Decision Model and Notation 1.5 formal specification.
-- `[OMG-BPMN]`: OMG Business Process Model and Notation 2.0.2 formal specification.
-- `[NYGARD-ADR-2011]`: Michael Nygard, *Documenting Architecture Decisions*.

@@ -9,43 +9,9 @@ last_updated: "2026-06-30"
 
 # 6. BPMN: Business Process Model and Notation
 
-## Chapter purpose
+*Assumes Chapters 2 and 3.*
 
-Explain how to model end-to-end business processes, participants, decisions, events, exceptions and collaboration.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain what Business Process Model and Notation (BPMN) is and where it helps architecture work.
-- Read common BPMN symbols without confusing process flow, message exchange and system structure.
-- Distinguish events, activities, gateways, sequence flows, message flows, pools and lanes.
-- Choose between a BPMN process diagram, a BPMN collaboration diagram and nearby alternatives such as UML activity diagrams.
-- Apply BPMN to the Simple Online Store and Horizon Bank examples.
-- Avoid common BPMN mistakes, especially over-detail, unclear ownership and mixing process models with software structure diagrams.
-
-## Prerequisites and dependencies
-
-Chapter 2 supplies view and viewpoint, and Chapter 3 supplies the reading habit. No prior process-modelling experience is assumed. If you have drawn flowcharts, you already have most of the intuition; what BPMN adds is precision about who performs each step and what happens when one fails.
-
-## Required models and artefacts
-
-- FIG-06-01: BPMN process diagram for online store order fulfilment
-- FIG-06-02: BPMN collaboration diagram for Horizon Bank customer onboarding
-- FIG-06-03: BPMN exception and timer collaboration for Horizon Bank payment repair
-
-## Worked examples
-
-- Order fulfilment
-- Customer onboarding
-- Cross-border payment
-
-## Source requirements
-
-- `[OMG-BPMN]` supports BPMN 2.0.2 terminology and notation.
-- `[BPMN-TOOL-GUIDANCE-2026]` supports practical BPMN modelling tool guidance.
-- Chapter guidance is the author's practical interpretation for beginner architecture work.
-- Diagrams are original teaching examples and must not reproduce OMG specification diagrams.
+This chapter explains how to model end-to-end business processes, participants, decisions, events, exceptions and collaboration.
 
 ## What BPMN is and is not
 
@@ -271,6 +237,11 @@ The sixth mistake is treating a BPMN diagram as complete procedure documentation
 | Data object | Process-level information item | Data affects the process | Do not model database schema |
 | Timer event | Wait or timeout | Deadlines matter | State what happens when time expires |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a process model drawn as a flowchart, and what broke because the swimlanes were missing.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - BPMN models business process behaviour, not software structure.
@@ -311,11 +282,7 @@ Suggested answer:
 - [ ] Important exception, timer or escalation paths are shown or explicitly excluded.
 - [ ] Data objects are process information, not database tables.
 - [ ] The diagram text explains what has been omitted.
-- [ ] Terminology, link, diagram-register and manuscript checks pass.
 
 ## References and further reading
 
-Chapter source notes are maintained in the repository under `research/bpmn/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
-
 - `[OMG-BPMN]`: Object Management Group BPMN 2.0.2 specification.
-- `[BPMN-TOOL-GUIDANCE-2026]`: Official BPMN tool source note for practical modeller and drawing-tool guidance.

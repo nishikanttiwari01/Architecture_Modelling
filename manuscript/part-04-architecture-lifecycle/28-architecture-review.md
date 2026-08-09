@@ -9,36 +9,9 @@ last_updated: "2026-07-11"
 
 # 28. Architecture Review
 
-## Chapter purpose
+*Assumes Chapters 12, 27 and 29.*
 
 An architecture review is a structured examination of a proposed or implemented architecture. It asks whether the design addresses its stated needs, risks and constraints, using appropriate evidence. A useful review improves a decision and makes follow-up visible. It is not a ceremonial gate, a search for perfect diagrams or an opportunity for a committee to redesign the solution.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- choose an appropriate review type and time;
-- define scope, stakeholders, questions and evidence;
-- review functional fit and important quality attributes;
-- distinguish a risk, decision, action and exception;
-- reach a proportionate outcome without claiming certainty; and
-- follow findings through implementation and operations.
-
-## Prerequisites and dependencies
-
-Read Chapter 27 first. Chapters 12, 18, 19, 20 and 21 provide deeper security, integration, data, deployment and security-review techniques. Chapter 29 continues into operations and support.
-
-## Required models and artefacts
-
-A proportionate review package may contain a scope statement, stakeholder concerns, selected architecture views, requirements and Architecture Decision Records (ADRs), risk and assumption records, interface and data evidence, verification results, and an action log. This is a menu, not a compulsory document pack.
-
-## Worked examples
-
-Online Store checkout continues the thread from Chapters 25 to 27. Horizon Bank cross-border payment shows how stronger regulatory, control and operational concerns widen participation and evidence.
-
-## Source requirements
-
-Architecture-description terminology follows ISO/IEC/IEEE 42010:2022. Quality-attribute questions build on the Software Engineering Institute scenario structure introduced in Chapter 25. Cybersecurity governance and risk treatment are informed by the National Institute of Standards and Technology (NIST) Cybersecurity Framework 2.0. The review workflow and outcome labels are the author's recommendations.
 
 ## Review for a decision, not for ceremony
 
@@ -197,6 +170,11 @@ At Horizon Bank, a cross-border payment review adds sanctions screening, ledger 
 - Calling an architecture universally approved when the decision covered one scope and version.
 - Treating a BIAN Service Domain as automatically one deployable service.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a review that changed a decision, or one that should have.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - A review exists to support a named decision.
@@ -215,7 +193,6 @@ A strong answer reviews before broad release, includes customer access, refund i
 
 ## Review checklist
 
-- [ ] Plain language precedes formal terminology.
 - [ ] Acronyms are defined at first use.
 - [ ] Review purpose, type, timing, scope and authority are explicit.
 - [ ] Each view answers a stakeholder question at a clear abstraction level.

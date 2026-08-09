@@ -9,37 +9,9 @@ last_updated: "2026-07-11"
 
 # 26. Solution Design
 
-## Chapter purpose
+*Assumes Chapters 5, 25 and 27.*
 
 Solution design turns analysed needs into a coherent explanation of how a solution could work. It identifies important boundaries, responsibilities, interactions, information, controls and deployment choices. It also preserves alternatives and trade-offs. Design is iterative: models expose questions, experiments provide evidence and requirements are refined when learning changes what is feasible.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- identify architectural drivers and compare credible solution options;
-- assign responsibilities to clear boundaries without assuming a mandatory method;
-- connect interaction, data, security and deployment views;
-- explain how quality attributes influence design choices;
-- record significant choices in an Architecture Decision Record (ADR);
-- trace requirements through design responses to planned evidence; and
-- assemble a proportionate model set and assess readiness for detailed design.
-
-## Prerequisites and dependencies
-
-Read Chapter 25 first. Chapters 5, 8, 10, 11, 12, 16, 18, 19, 20, 21 and 23 provide deeper guidance on C4, data, domain, deployment, security, software structure, runtime behaviour and decisions. Chapter 27 takes the architectural intent established here into implementable detail.
-
-## Required models and artefacts
-
-A useful solution design baseline normally includes the design drivers, evaluated options, selected boundaries and responsibilities, important interactions, logical information ownership, security and trust considerations, deployment intent, ADRs, risks and traceability. The set is tailored to the decision and its risk.
-
-## Worked examples
-
-The Online Store checkout continues the trace from Chapter 25. Horizon Bank cross-border payments show how the reasoning scales to regulated, multi-party change.
-
-## Source requirements
-
-Formal notation claims rely on the official C4 guidance and Object Management Group (OMG) Unified Modeling Language (UML) specification. Quality attribute reasoning uses primary Software Engineering Institute guidance. ADR guidance uses Michael Nygard's original article. The model-set, option-assessment and gate guidance are the author's practical recommendations.
 
 ## Start with drivers, not a favourite solution
 
@@ -182,6 +154,11 @@ Use this gate as a readiness conversation, not a one-way hand-off.
 - Producing physical schemas and deployment manifests before architectural uncertainty is resolved.
 - Allowing ADRs, models and requirements to contradict one another.
 - Treating a gate as permission to stop learning.
+
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a decision that was right and recorded so badly it got relitigated.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
 
 ## Key takeaways
 

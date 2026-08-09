@@ -9,37 +9,19 @@ last_updated: "2026-07-20"
 
 # 38. Deposits, Accounts, Term Deposits, Interest, Fees, Statements and Correspondence
 
-## Chapter purpose
+*Assumes Chapters 33, 35 and 37.*
 
-Explain the complete non-credit deposit and account lifecycle, from product selection and agreement creation through funding, balance servicing, interest, fees, statements, maturity and closure. The chapter shows how a bank keeps the customer agreement, operational account record and financial books consistent.
+This chapter explains the complete non-credit deposit and account lifecycle, from product selection and agreement creation through funding, balance servicing, interest, fees, statements, maturity and closure. The chapter shows how a bank keeps the customer agreement, operational account record and financial books consistent.
 
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- distinguish a deposit product, agreement, account, balance, posting and statement;
-- model transaction accounts and term deposits without mixing them with credit facilities;
-- allocate account processing, accrual, correspondence, subledger and general-ledger responsibilities;
-- trace deposit events through interfaces, accounting consequences, reconciliation and controls;
-- identify resilience and transition requirements for an account-processing estate.
-
-## Prerequisites and dependencies
-
-Chapter 37 establishes the party and customer foundation that every account sits on, so read it first. The enterprise baseline in Chapters 33 to 36 supplies the landscape, and the Horizon Bank catalogues supply the identifiers. Deposits are where accounting consequences first become unavoidable, so Chapter 35 on information and authority repays a second look.
-
-## Required models and artefacts
+## The governed thread for this chapter
 
 This chapter uses `HB-DOM-030 Deposits and Accounts`, `HB-CAP-030 Deposit and Account Management`, `HB-PRD-01 Deposits and Accounts`, `HB-VS-03 Acquire and Service Deposit or Account` and `HB-PROC-02 Originate and Service Deposits`. Detailed records are drawn from the application, interface, data, authority, accounting, reconciliation, control, critical-operation and resilience catalogues.
 
 The organisational trace starts with `HB-ORG-08 Retail Banking` for retail deposit outcomes and `HB-ORG-27 Product, Proposition and Pricing` for governed product terms. `HB-ORG-15 Banking Operations` performs account fulfilment and exception repair, while `HB-ORG-12 Finance, Accounting, Tax and Reporting` owns the books and financial-control responsibilities. These responsibilities meet at controlled hand-offs; none of the four organisations is the sole owner of the complete lifecycle.
 
-No new diagram source is generated. Candidate state, process, information and accounting views remain textual until a Chapter 38 diagram specification is approved.
-
-## Worked examples
+## Governed scenario traces
 
 The main example opens and services a retail transaction account. A second thread shows why a term deposit needs additional placement, maturity, rollover and early-termination states. Both are fictional Horizon Bank designs whose terms and accounting policies require legal-entity approval.
-
-### Governed scenario traces
 
 The worked threads use two catalogue scenarios rather than an unnamed generic account journey:
 
@@ -50,13 +32,9 @@ The worked threads use two catalogue scenarios rather than an unnamed generic ac
 
 The entries are architectural traceability fields, not a single runtime sequence. The transaction-account thread tests agreement creation, initial funding and account-to-ledger consistency. The term-deposit thread adds rate agreement, accrual, maturity instruction and early-break or rollover exceptions.
 
-## Source requirements
+## What the cited standards do not settle
 
 This is primarily a governed case-study design. It does not prescribe deposit-insurance eligibility, disclosure wording, tax treatment, interest conventions or consumer rules. Those matters depend on jurisdiction and product contract. Banking Industry Architecture Network (BIAN) mappings remain candidates under Service Landscape 14.0. [BIAN-SERVICE-LANDSCAPE-14]
-
-## Planned chapter structure
-
-The chapter follows the lifecycle from product definition to closure, then connects it to applications, information, accounting, controls and operations.
 
 ## A deposit is both a customer service and a bank obligation
 
@@ -284,18 +262,14 @@ Replacing the customer channel while leaving undocumented posting behaviour unch
 - Treating statement generation and message delivery as one status.
 - Setting one recovery target for channels, account processing, statements and analytics without impact analysis.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an interest or fee calculation that was right in the spec and wrong in the ledger.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Deposit architecture joins customer service to a controlled financial record. Product, price, agreement, account, posting, accounting event and statement each have a distinct meaning and authority. Horizon Bank uses explicit applications, interfaces, controls and reconciliations so the operational account and financial books can be explained and repaired.
-
-## Completion checklist
-
-- [x] Transaction accounts and term deposits are covered across their lifecycle.
-- [x] Deposits remain separate from the credit value stream.
-- [x] Product, agreement, account, balance, posting and statement are distinguished.
-- [x] Applications, interfaces, accounting, controls, reconciliations and resilience use governed IDs.
-- [x] BIAN mapping remains a versioned candidate rather than an application prescription.
-- [x] Jurisdiction rules, quantitative targets and journal details remain explicit gaps.
 
 ## Key takeaways
 
@@ -326,8 +300,3 @@ A strong answer identifies which product and price versions are booked, how matu
 ## References and further reading
 
 - [BIAN-SERVICE-LANDSCAPE-14](../../research/bian/bian-service-landscape-14.0.md)
-
-## Drafting notes
-
-- Exact deposit BIAN 14.0 object mappings and confidence remain pending in `HB-BIAN-01`.
-- Deposit product variants, country rules and accounting policies require later governed expansion.

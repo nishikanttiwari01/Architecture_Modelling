@@ -9,50 +9,9 @@ last_updated: "2026-07-02"
 
 # 12. Security Modelling
 
-## Chapter purpose
+*Assumes Chapters 2 and 11.*
 
-Teach practical modelling of trust boundaries, identity, access authorisation, threats, controls, privacy concerns and security flows without turning every architecture diagram into a security diagram.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain security viewpoints, trust boundaries, authentication, access authorisation, threat modelling, STRIDE, attack trees, threat-model Data Flow Diagrams (DFDs), control mapping, privacy modelling and data classification in plain language.
-- Identify the architecture question answered by each security model.
-- Distinguish authentication from access authorisation, access authorisation from business approval, and business approval from payment-provider authorisation.
-- Connect assets, security objectives, threat scenarios, controls, evidence and residual risk.
-- Review simple security models for missing assets, unclear trust assumptions, weak access decisions, hidden data movement and vague mitigations.
-- Apply security modelling to both the Simple Online Store and Horizon Bank examples.
-
-## Prerequisites and dependencies
-
-Chapter 2 supplies the vocabulary. Chapter 11 is useful but not required, since security concerns cut across every layer rather than sitting on top of infrastructure. What this chapter does assume is that you are willing to model what an attacker can do, not only what a user is supposed to do.
-
-## Required models and artefacts
-
-- FIG-12-01: Online Store Trust Boundary View, source created, SVG exported and PNG preview rendered for review.
-- FIG-12-02: Online Store Customer Authentication Sequence, source created, SVG exported and PNG preview rendered for review.
-- TABLE-12-01: Horizon Bank Payment Action Access-Control Matrix, manuscript table. It replaces the retired planned figure `FIG-12-03`.
-- FIG-12-04: Horizon Bank Payment Threat-Model DFD, source created, SVG exported and PNG preview rendered for review.
-- FIG-12-05: Horizon Bank Payment Attack Tree, source created, SVG exported and PNG preview rendered for review.
-
-## Worked examples
-
-- Simple Online Store customer login and checkout.
-- Horizon Bank outgoing retail payment access decisions.
-- Horizon Bank payment threat review, privacy review and control mapping.
-
-## Source requirements
-
-- `[NIST-CSF-2.0]` supports the connection between security modelling and broader cybersecurity risk management.
-- `[NIST-SP-800-207]` supports trust, identity and explicit access-decision guidance drawn from zero trust architecture.
-- `[NIST-SP-800-53R5]` supports security and privacy control mapping as control-catalogue context, not as a universal mandatory baseline.
-- `[NIST-PRIVACY-FRAMEWORK-1.0]` supports privacy risk framing and the distinction between security and privacy concerns.
-- `[OWASP-THREAT-MODELLING-2026]` supports the threat-modelling workflow and the use of DFDs with trust boundaries.
-- `[OWASP-ASVS-5.0.0]` supports application security verification framing for identity, authentication, access control and data protection.
-- `[OWASP-AUTH-CHEATSHEETS-2026]` supports authentication, session-management and authorisation review concerns.
-- `[MICROSOFT-STRIDE-2026]` supports the six STRIDE threat categories.
-- `[SCHNEIER-ATTACK-TREES-1999]` supports attack-tree roots, branches and AND/OR path semantics.
+This chapter teaches practical modelling of trust boundaries, identity, access authorisation, threats, controls, privacy concerns and security flows without turning every architecture diagram into a security diagram.
 
 ## Why security needs its own models
 
@@ -177,7 +136,7 @@ Use "access authorisation" for security permission decisions. Keep it separate f
 
 An access-control matrix is a practical beginner artefact. It can list subjects and actions, then record whether access is allowed, denied or conditional. In more advanced designs, the model may use attributes, policies, relationship-based access or central policy decision and enforcement points. The beginner principle stays the same: make the access decision visible.
 
-Table `TABLE-12-01` replaces the former planned figure `FIG-12-03`. It remains a manuscript table because the content is tabular and does not need a publication SVG unless the author later requests one.
+Table `TABLE-12-01` shows the shape. Keep it as a table rather than a diagram: the content is a grid of decisions, and a picture of a grid is harder to read than the grid.
 
 | Subject | Action | Resource | Access decision | Condition | Enforcement point | Review concern |
 |---|---|---|---|---|---|---|
@@ -388,6 +347,11 @@ The twelfth mistake is trying to show every security concern on one diagram. Use
 | Control map | Which control addresses which risk? | Audit and risk traceability | Naming controls without evidence |
 | Privacy and data classification | Which data processing and handling needs review? | Privacy and data protection review | Colour-only classification |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a control that existed on the diagram and not in production.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Security models make assumptions visible so they can be reviewed.
@@ -431,7 +395,6 @@ Suggested answer:
 - [ ] The audience and abstraction level are clear.
 - [ ] Formal terms are introduced after a plain-language explanation.
 - [ ] Assets, objectives, actors, assumptions, dependencies, consequences and evidence are visible where needed.
-- [ ] Authentication, access authorisation, business approval and payment-provider authorisation are separated.
 - [ ] Trust boundaries show a change in trust basis, not decorative grouping.
 - [ ] Threats are linked to assets, flows, boundaries, controls and owners.
 - [ ] STRIDE categories are used consistently and not treated as a complete architecture by themselves.
@@ -443,13 +406,8 @@ Suggested answer:
 - [ ] The simple and banking examples are consistent with repository example files.
 - [ ] Comparisons do not imply that one notation is universally superior.
 - [ ] Common mistakes are concrete and actionable.
-- [ ] Required sources and diagram specifications are registered.
-- [ ] Diagram source and SVG/PNG exports exist for `FIG-12-01`, `FIG-12-02`, `FIG-12-04` and `FIG-12-05`, and the figures remain in Review pending author and page-layout review.
-- [ ] Terminology, link and word-count checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/security/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[NIST-CSF-2.0]`: National Institute of Standards and Technology, Cybersecurity Framework 2.0.
 - `[NIST-SP-800-207]`: National Institute of Standards and Technology, Zero Trust Architecture.

@@ -9,36 +9,9 @@ last_updated: "2026-08-06"
 
 # 57. How to Choose the Right Diagram
 
-## Chapter purpose
+*Assumes Chapters 2, 58 and 59.*
 
-Give a repeatable, question-first method for selecting the smallest set of models that makes a real decision reviewable. This chapter opens the reference part and works alone: a reader with a meeting tomorrow and no time for Parts II and III should still choose well.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- turn a vague request for "a diagram" into an architecture question that could be contradicted;
-- name the audience, decision and deadline that constrain the answer;
-- pick one abstraction level and keep a diagram inside it;
-- select one primary notation and defend it against nearby alternatives;
-- add complementary views only where they answer something the first view cannot; and
-- review a model set for gaps and unnecessary detail before drawing.
-
-## Prerequisites and dependencies
-
-Chapter 2, *Model, View and Viewpoint*, supplies the vocabulary used here. Part II describes each notation, and Part III works through subject areas such as processes, software structure, data, security and decisions. This chapter compresses those into a selection method rather than repeating notation detail. Chapter 58, *Minimum Diagram Sets*, applies the method to whole project types; Chapters 59 and 60 deal with how well a diagram is drawn, a separate question.
-
-## Required models and artefacts
-
-No new figure is needed. The working artefact is a five-line selection record kept beside the diagrams it justifies: the architecture question; the audience and the decision they own; the decision date; the abstraction level and primary notation, with a reason for each; and the complementary views, each with the question it adds. It takes five minutes and prevents most unreviewable diagrams.
-
-## Worked examples
-
-The Simple Online Store gives first exposure: a checkout failure whose cause is unknown. Horizon Bank gives the realistic case: introducing the proposed `HB-APP-034 Payment Orchestration` into the estate supporting `HB-PROC-04 Execute and Settle Payments`.
-
-## Source requirements
-
-Notation facts come from primary sources: the Object Management Group (OMG) for the Unified Modeling Language, Business Process Model and Notation (BPMN) and Decision Model and Notation (DMN); The Open Group for ArchiMate; the official C4 documentation; ISO/IEC/IEEE 42010:2022 for views and viewpoints; and Kruchten's 1995 paper for the multiple-view argument. The selection method itself is author guidance.
+This chapter gives a repeatable, question-first method for selecting the smallest set of models that makes a real decision reviewable. This chapter opens the reference part and works alone: a reader with a meeting tomorrow and no time for Parts II and III should still choose well.
 
 ## Start with the architecture question
 

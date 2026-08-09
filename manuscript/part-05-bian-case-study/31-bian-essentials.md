@@ -9,43 +9,9 @@ last_updated: "2026-07-20"
 
 # 31. BIAN Essentials and the Case-Study Method
 
-## Chapter purpose
+*Assumes Chapters 4 and 30.*
 
-Introduce the Banking Industry Architecture Network (BIAN) concepts needed in Part V and explain how Horizon Bank will combine them with business, application, data and technology models.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- explain why BIAN provides a banking reference architecture;
-- distinguish Service Landscape, Business Area, Business Domain, Service Domain, Business Scenario and Service Operation;
-- explain why a Service Domain is not automatically a microservice, application or team;
-- combine BIAN with ArchiMate, Business Process Model and Notation (BPMN), C4, Unified Modeling Language (UML), Decision Model and Notation (DMN) and data models;
-- assess a proposed Horizon Bank mapping by evidence, status and confidence.
-
-## Prerequisites and dependencies
-
-- Chapter 30: Change and Migration
-- Chapters 4 to 10 for the modelling languages used in the case study
-
-## Required models and artefacts
-
-- BIAN 14.0 source notes
-- the governed Horizon Bank catalogues
-- the candidate BIAN mapping register
-- the `FIG-31-01` specification
-
-## Worked examples
-
-- Horizon Bank payment-initiation traceability thread
-
-## Source requirements
-
-Every exact BIAN object must be verified against official BIAN 14.0 material. The mapping record must preserve the source, version, rationale, record status, confidence and verification status. BIAN statements in this chapter use the official Service Landscape page, BIAN 14.0 release material and the current BIAN repository. [BIAN-SERVICE-LANDSCAPE-14] [BIAN-14-CORE-CONCEPTS-PV31]
-
-## Planned chapter structure
-
-The chapter first explains the reference architecture, then separates it from Horizon Bank's bank-owned model, and finally applies a repeatable traceability method.
+This chapter introduces the Banking Industry Architecture Network (BIAN) concepts needed in Part V and explains how Horizon Bank will combine them with business, application, data and technology models.
 
 ## The problem is shared meaning, not a shortage of diagrams
 
@@ -288,18 +254,14 @@ BIAN is also a poor substitute for discovery. If nobody can explain the local ou
 - Marking a mapping verified when only the spelling of its name was checked.
 - Hiding uncertainty by inventing an exact Service Domain name.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: the first time a reference architecture was mistaken for an implementation plan.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 BIAN contributes a versioned banking responsibility and semantic reference. Horizon Bank contributes the operating model, catalogue, controls and implementation. The case-study method connects them through qualified, evidence-backed relationships and then uses complementary models to answer process, software, data, decision and deployment questions.
-
-## Completion checklist
-
-- [x] BIAN's role and limits are explained.
-- [x] Core BIAN concepts are separated from bank-owned concepts.
-- [x] The many-to-many implementation principle is explicit.
-- [x] The case-study method uses governed Horizon Bank IDs.
-- [x] Unverified BIAN candidates remain visibly unverified.
-- [x] `FIG-31-01` source and SVG export implement the author-approved specification.
 
 ## Key takeaways
 
@@ -320,7 +282,6 @@ For every arrow, write one relationship phrase such as `uses`, `produces`, `is c
 - [ ] Does every exact BIAN object have a BIAN 14.0 source?
 - [ ] Are BIAN facts separated from Horizon Bank author-model decisions?
 - [ ] Are logical responsibility and physical implementation shown as separate questions?
-- [ ] Does every mapping include rationale, status, confidence and verification status?
 - [ ] Does the example include process, information, control and operation as well as applications?
 - [ ] Are uncertainty and gaps visible rather than replaced with invented precision?
 
@@ -328,8 +289,3 @@ For every arrow, write one relationship phrase such as `uses`, `produces`, `is c
 
 - [BIAN-SERVICE-LANDSCAPE-14]
 - [BIAN-14-CORE-CONCEPTS-PV31]
-
-## Drafting notes
-
-- The prose is catalogue-backed. Exact Horizon Bank Service Domain mappings remain intentionally pending in `bian-mapping-register.md` and must be completed through the Chapter 49 governance method.
-- `FIG-31-01` now has editable source and an SVG export; final diagram approval remains with the author.

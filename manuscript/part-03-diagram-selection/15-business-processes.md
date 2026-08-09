@@ -9,50 +9,9 @@ last_updated: "2026-07-07"
 
 # 15. Modelling Business Processes
 
-## Chapter purpose
+*Assumes Chapters 6 and 9.*
 
-Select and combine Business Process Model and Notation (BPMN), Unified Modeling Language (UML) activity diagrams, swimlane-style responsibility views and value streams when the architecture question is about business process.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain the difference between a value stream, a process architecture, a process model and a system behaviour flow.
-- Choose between a BPMN process diagram, a BPMN collaboration diagram, a UML activity diagram, a responsibility view and a value stream.
-- Select the right level of process detail for strategy, architecture, analysis and operational review.
-- Show responsibility, hand-offs, exceptions, controls and metrics without turning one diagram into everything.
-- Trace process models back to capabilities and forward to software, data, integration and decision models.
-- Review a process model critically for scope, audience, ownership, abstraction, exceptions and common misuse.
-
-## Prerequisites and dependencies
-
-Chapter 6 teaches the notation this chapter selects between, so read it first if BPMN is new to you. Chapter 9 helps when the process you are modelling turns on a decision. This chapter is about choosing, not about syntax, so a working familiarity is enough.
-
-## Required models and artefacts
-
-This chapter uses a mixed notation selection guide as manuscript tables and one original decision-guide figure. It also reuses existing figures from earlier chapters:
-
-- FIG-15-01: Choosing the Right Business Process Model.
-- FIG-06-01: Online Store order fulfilment BPMN process.
-- FIG-06-02: Horizon Bank customer onboarding BPMN collaboration.
-- FIG-06-03: Horizon Bank payment repair BPMN exception collaboration.
-- FIG-04-05: Horizon Bank payment validation activity diagram.
-- FIG-09-04: BPMN and DMN Responsibility Split.
-- FIG-13-02: Horizon Bank Customer Onboarding Value Stream.
-
-## Worked examples
-
-- Simple Online Store return handling and order fulfilment.
-- Horizon Bank onboarding, payment repair and payment validation.
-
-## Source requirements
-
-- `[OMG-BPMN]` supports BPMN 2.0.2 terminology for process, collaboration, events, activities, gateways, sequence flows, message flows, pools and lanes.
-- `[OMG-UML]` supports UML 2.5.1 activity diagram terminology at the diagram-type level reused from Chapter 4.
-- `[OMG-DMN-1.5]` supports the separation of repeatable decision logic from process flow when the chapter discusses BPMN with Decision Model and Notation (DMN).
-- `[OPEN-GROUP-BIZARCH-GUIDES-2022]` supports the value-stream framing reused from Chapters 13 and 14.
-- Chapter guidance is the author's practical interpretation for beginner architecture work.
-- Existing source notes are sufficient for this draft; no new source note is required.
+This chapter helps you select and combine Business Process Model and Notation (BPMN), Unified Modeling Language (UML) activity diagrams, swimlane-style responsibility views and value streams when the architecture question is about business process.
 
 ## Why process modelling follows capability modelling
 
@@ -342,6 +301,11 @@ The seventh mistake is treating process metrics as decorative labels. A metric s
 
 The eighth mistake is breaking traceability between process activities and capabilities. A process uses capabilities; it should not rename them casually or turn them into task lists.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a process everyone described differently until it was drawn.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Start with the process question before choosing BPMN, UML activity, value stream, DMN or a responsibility view.
@@ -387,14 +351,8 @@ Suggested answer:
 - [ ] Process activities trace to stable capability names where capability alignment matters.
 - [ ] The Simple Online Store and Horizon Bank examples are consistent with repository example files.
 - [ ] Comparisons do not imply that one notation is universally superior.
-- [ ] Required sources and reused diagrams are registered.
-- [ ] Terminology, link and word-count checks pass.
 
 ## References and further reading
 
-Chapter source notes are maintained under `research/bpmn/`, `research/uml/`, `research/dmn/` and `research/other-modelling/`, and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index.
-
 - `[OMG-BPMN]`: Object Management Group BPMN 2.0.2 specification.
-- `[OMG-UML]`: Object Management Group UML 2.5.1 specification.
 - `[OMG-DMN-1.5]`: Object Management Group DMN 1.5 formal specification.
-- `[OPEN-GROUP-BIZARCH-GUIDES-2022]`: The Open Group TOGAF Series Guides for Business Capabilities and Value Streams.

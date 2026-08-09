@@ -9,46 +9,9 @@ last_updated: "2026-07-04"
 
 # 14. Modelling Business Strategy and Capabilities
 
-## Chapter purpose
+*Assumes Chapters 2, 7 and 13.*
 
-Show how to choose and combine models that connect business strategy to the stable abilities an organisation needs. Part II introduced the notations. This chapter, the first in Part III, helps a reader select the right model when the architecture question is about goals, stakeholders, capabilities, value and investment, rather than software structure or runtime behaviour.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Separate plain-language strategy words from the formal ArchiMate concepts they map to.
-- Record drivers, goals and genuinely measurable outcomes, keeping a goal distinct from its outcome.
-- Read a capability map, use capability levelling, and explain why a capability is not a process, an organisation unit, an application or a project.
-- Cross-map a value stream to the capabilities that enable each stage.
-- Keep strategic importance, current condition, current funding and proposed priority as separate ideas on a heat map.
-- Trace a driver through a goal, outcome and capability to a funded change, using stable identifiers.
-- Select and combine strategy and capability models for a realistic situation, and review them critically.
-
-## Prerequisites and dependencies
-
-Chapter 2 supplies view and viewpoint, and Chapter 13 introduces capability and value-stream thinking in outline. If you have never had to explain to an executive why a capability is not a department or a system, start with Chapter 13. ArchiMate in Chapter 7 gives one formal way to express these ideas, but it is an option here rather than a requirement.
-
-## Required models and artefacts
-
-The reader meets two figures specified for this chapter, plus figures reused from earlier chapters:
-
-- FIG-14-01: Horizon Bank Strategy-to-Capability Traceability View, an ArchiMate-informed teaching view of the driver-to-work-package thread.
-- FIG-14-02: Horizon Bank Onboarding Value Stream to Capability Cross-Map, a capability-by-stage matrix.
-- Reused for reference: FIG-07-01 capability map, FIG-07-05 motivation view, FIG-13-02 onboarding value stream and FIG-13-05 capability heat map.
-
-## Worked examples
-
-- Simple Online Store strategy for a single goal, its enabling capability and one change.
-- Horizon Bank onboarding and payments strategy traced from four drivers through goals, measurable outcomes and capabilities to two funded work packages.
-
-## Source requirements
-
-- `[OPEN-GROUP-ARCHIMATE-4]` supports the motivation and strategy concept names used here (driver, goal, outcome, capability, course of action and work package) and the removal of the former `Constraint` element. It does not support formal relationship semantics in this book, because the licensed specification text is out of scope for this AI-assisted drafting; see the research note.
-- `[OPEN-GROUP-BIZARCH-GUIDES-2022]` supports capability maps and value streams as business architecture elements used for planning.
-- `[AUTHOR-HEAT-MAP-CONVENTIONS-2026]` records the local heat-map scoring and legend convention reused here.
-- `[ISO-42010]` supports the stakeholder and concern vocabulary from Chapter 2.
-- Controlled names come from `examples/horizon-bank/capabilities.md`, `examples/horizon-bank/actors.md` and `examples/simple-online-store/README.md`.
+This chapter shows how to choose and combine models that connect business strategy to the stable abilities an organisation needs. Part II introduced the notations. This chapter, the first in Part III, helps a reader select the right model when the architecture question is about goals, stakeholders, capabilities, value and investment, rather than software structure or runtime behaviour.
 
 ## Why this chapter exists
 
@@ -75,7 +38,7 @@ Everyday strategy language and formal modelling language are not the same, and m
 
 The word `initiative` is useful business language, and this chapter still uses it in prose. It is not, however, a substitute for a formal ArchiMate element. When a figure claims formal notation, the funded change should be shown as a `Work Package` (with the familiar initiative name as its label), not as a box simply captioned "initiative".
 
-One honest limitation shapes the whole chapter. The exact ArchiMate 4 relationship types, their allowed element pairs and their directions are defined in the licensed specification text, which this book does not incorporate into AI-assisted drafting because of the specification's usage restriction. This book can therefore use the ArchiMate concept names above, and can avoid the removed `Constraint` element, but it does not assert formal ArchiMate relationship semantics. For that reason, FIG-14-01 is presented as an **ArchiMate-informed strategy traceability teaching view**, and its connectors are simplified, directional teaching links, not formal ArchiMate relationship notation. The research note `research/archimate/open-group-archimate-4.md` records this decision.
+One honest limitation shapes the whole chapter. The exact ArchiMate 4 relationship types, their permitted element pairs and their directions live in the licensed specification text, which this book does not reproduce. So this chapter uses the ArchiMate concept names above, and avoids the removed `Constraint` element, but it does not assert formal ArchiMate relationship semantics. FIG-14-01 is therefore an **ArchiMate-informed strategy traceability teaching view**: its connectors are simplified directional teaching links, not formal ArchiMate relationship notation. If you need the validity matrix, read it in the specification, and see Chapter 7 for what ArchiMate 4 changed.
 
 ## Goals, drivers and outcomes
 
@@ -275,11 +238,16 @@ The sixth mistake is assuming a goal with no work package is invalid. It is a fi
 
 The seventh mistake is inconsistent capability names across views, which quietly breaks the shared vocabulary that holds the pack together.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a capability map commissioned to settle an argument that was really about budget.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Strategy and capability models are only useful when a visible thread runs from why the organisation is changing to what it will fund.
 - Everyday words such as driver, goal, outcome, capability and initiative map to ArchiMate concepts; when a figure claims formal notation, a funded change is a Work Package, not a box labelled "initiative".
-- This book uses ArchiMate concept names but not formal ArchiMate relationship semantics, because the licensed specification text is out of scope for AI-assisted drafting; FIG-14-01 is therefore a labelled teaching traceability view.
+- This chapter uses ArchiMate concept names but not formal ArchiMate relationship semantics, because it does not reproduce the licensed specification text; FIG-14-01 is therefore a labelled teaching traceability view.
 - An outcome is measurable only when its metric, baseline, target, scope and time horizon are stated; a goal is not the same as its outcome.
 - A capability is a stable ability, levelled to avoid double counting, and is not a process, unit, application, project or BIAN Service Domain.
 - A value-stream-to-capability cross-map points investment at named capabilities per stage.
@@ -315,12 +283,8 @@ Suggested answer:
 - [ ] The heat map keeps importance, condition, funding and priority separate, states its basis, and does not rely on colour alone.
 - [ ] Every work package names the goal it serves and the capabilities it lifts, and a goal with no work package is treated as a finding, not an error.
 - [ ] Comparisons do not imply that one notation is universally superior.
-- [ ] Required source notes and diagram specifications are registered, and figures are produced only after author approval of the specifications.
-- [ ] Terminology, link and word-count checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained under `research/archimate/` and `research/other-modelling/`, with related architecture-description vocabulary under `research/fundamentals/`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index.
 
 - `[OPEN-GROUP-ARCHIMATE-4]`: The Open Group, ArchiMate 4 Specification.
 - `[OPEN-GROUP-BIZARCH-GUIDES-2022]`: The Open Group, TOGAF Series Guides for Business Capabilities and Value Streams.

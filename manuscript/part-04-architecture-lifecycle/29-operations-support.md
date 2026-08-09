@@ -9,35 +9,9 @@ last_updated: "2026-07-11"
 
 # 29. Operations and Support
 
-## Chapter purpose
+*Assumes Chapters 11, 28 and 30.*
 
 Architecture continues after release. Runtime evidence, support experience and recovery exercises reveal how a design behaves under real demand, dependency failure and human intervention. This chapter shows how operational models connect service ownership, observability, response, continuity and learning back to architecture change.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- define operational readiness and service ownership;
-- select a small operational model set;
-- distinguish telemetry, indicators, objectives, alerts and dashboards;
-- model incidents, problems, changes, recovery and reconciliation; and
-- use operational feedback to revise architecture deliberately.
-
-## Prerequisites and dependencies
-
-Read Chapter 28 first. Chapters 11, 12, 18, 19 and 20 provide deeper deployment, security, runtime, data and infrastructure techniques. Chapter 30 uses operational evidence when planning change and migration.
-
-## Required models and artefacts
-
-A proportionate operational set can include an operational context, service ownership record, deployment and dependency view, observability view, service objectives, alert catalogue, runbooks, incident sequence, recovery view, data lineage and reconciliation procedure. This is a menu, not a compulsory pack.
-
-## Worked examples
-
-Online Store checkout continues the lifecycle thread. Horizon Bank outgoing payments illustrates stronger integrity, continuity, security and support concerns.
-
-## Source requirements
-
-Service-level indicator and objective guidance is based on Google's official Site Reliability Engineering material. Incident response follows National Institute of Standards and Technology (NIST) Special Publication 800-61 Revision 3 at a high level. Recovery terminology uses NIST SP 800-34 Revision 1 informatively. Observability concepts use official OpenTelemetry documentation. The model set and stage gate are author recommendations.
 
 ## Operations is part of architecture
 
@@ -190,6 +164,11 @@ For Horizon Bank outgoing payments, the same pattern adds ledger integrity, fina
 - Giving support broad production access for convenience.
 - Closing an incident without feeding material evidence into architecture.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an incident whose root cause was an architecture decision two years earlier.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Operations and support are part of architecture.
@@ -208,7 +187,6 @@ A strong answer distinguishes an accepted refund request from confirmed provider
 
 ## Review checklist
 
-- [ ] Plain language precedes formal terminology.
 - [ ] Acronyms are defined at first use.
 - [ ] Operational readiness and ownership are explicit.
 - [ ] Telemetry, indicators, objectives, dashboards and alerts are distinguished.
@@ -217,7 +195,6 @@ A strong answer distinguishes an accepted refund request from confirmed provider
 - [ ] Security, privacy and support paths are visible.
 - [ ] Operational learning can revise models and decisions.
 - [ ] Examples agree with earlier chapters and avoid false guarantees.
-- [ ] `FIG-29-01` remains no further than Review pending author approval.
 
 ## References and further reading
 

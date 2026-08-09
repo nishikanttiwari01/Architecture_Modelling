@@ -9,46 +9,9 @@ last_updated: "2026-06-29"
 
 # 4. UML: Unified Modeling Language
 
-## Chapter purpose
+*Assumes Chapter 2.*
 
-Explain the UML diagram families and teach the UML diagrams most useful in architecture work.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain what Unified Modeling Language (UML) is and where it helps architecture work.
-- Distinguish structure diagrams, behaviour diagrams and interaction diagrams.
-- Choose between use case, class, component, sequence, activity, state machine and deployment diagrams.
-- Read common UML notation without guessing what boxes and arrows mean.
-- Apply UML selectively to the Simple Online Store and Horizon Bank examples.
-- Avoid common UML mistakes, especially over-detail, mixed abstraction and confusing UML with process or enterprise-architecture modelling.
-
-## Prerequisites and dependencies
-
-Chapters 2 and 3 give you the vocabulary of views and the habit of reading a diagram before judging it, and both pay off here. You do not need any prior UML. If you have met UML before and disliked it, start at the section on which diagram families are actually worth your time, because the usual complaint is about the ones this book leaves out.
-
-## Required models and artefacts
-
-- FIG-04-01: UML use case diagram for online store returns
-- FIG-04-02: UML class diagram for online store order concepts
-- FIG-04-03: UML component diagram for online store order handling
-- FIG-04-04: UML sequence diagram for Horizon Bank payment submission
-- FIG-04-05: UML activity diagram for payment validation
-- FIG-04-06: UML state machine diagram for payment instruction lifecycle
-- FIG-04-07: UML deployment diagram for Horizon Bank payments runtime
-
-## Worked examples
-
-- Online order
-- Customer onboarding
-- Payment execution
-
-## Source requirements
-
-- `[OMG-UML]` supports UML 2.5.1 terminology and diagram taxonomy.
-- Chapter guidance is the author's practical interpretation for beginner architecture work.
-- Diagrams are original teaching examples and must not reproduce OMG specification diagrams.
+This chapter explains the UML diagram families and teaches the UML diagrams most useful in architecture work.
 
 ## What UML is and is not
 
@@ -364,6 +327,11 @@ The sixth mistake is copying specification-style complexity into beginner docume
 | State machine | What lifecycle states and transitions are valid? | Architects, developers, testers, operations | Status and lifecycle rules matter | The work is only a linear task sequence |
 | Deployment | Where do artefacts run? | Architects, platform, operations, security | Runtime placement affects the decision | Logical software structure is the current question |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a UML model that was rejected for being UML rather than for being wrong.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - UML is a modelling language, not a delivery method or enterprise framework.
@@ -398,11 +366,7 @@ A deployment diagram is not the best first choice unless the team is making runt
 - [ ] The simple and banking examples are consistent with repository example files.
 - [ ] Comparisons do not imply that one notation is universally superior.
 - [ ] Common mistakes are concrete and actionable.
-- [ ] Required sources and diagrams are registered.
-- [ ] Terminology, link and word-count checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/uml/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[OMG-UML]`: Object Management Group, Unified Modeling Language specification, version 2.5.1.

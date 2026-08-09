@@ -9,46 +9,9 @@ last_updated: "2026-06-30"
 
 # 7. ArchiMate
 
-## Chapter purpose
+*Assumes Chapters 2, 4 and 5.*
 
-Explain enterprise architecture modelling across strategy, business, application, technology and transformation domains.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain what ArchiMate is and where it helps enterprise architecture work.
-- Read basic ArchiMate 4 notation across strategy, business, application, technology, motivation and migration views.
-- Distinguish ArchiMate from The Open Group Architecture Framework (TOGAF), C4 and Business Process Model and Notation (BPMN).
-- Reuse the same ArchiMate model concepts across several stakeholder views.
-- Apply ArchiMate ideas to the Simple Online Store and Horizon Bank examples.
-- Avoid common ArchiMate mistakes, especially over-large diagrams, mixed abstraction and weak relationship semantics.
-
-## Prerequisites and dependencies
-
-Chapter 2 matters here, because ArchiMate is organised by layer and you need the idea of an abstraction level to see why. Chapter 4 and Chapter 5 are useful contrast rather than prerequisite. ArchiMate answers a question neither of them does, which is how business, application and technology concerns connect.
-
-## Required models and artefacts
-
-- FIG-07-01: Retail banking capability map, specification approved, source created and rendered for review
-- FIG-07-02: Horizon Bank layered architecture view, specification approved, source created and rendered for review
-- FIG-07-03: Horizon Bank application cooperation view, specification approved, source created and rendered for review
-- FIG-07-04: Horizon Bank technology view, specification approved, source created and rendered for review
-- FIG-07-05: Horizon Bank motivation view, specification approved, source created and rendered for review
-- FIG-07-06: Horizon Bank implementation and migration view, specification approved, source created and rendered for review
-
-## Worked examples
-
-- Retail bank capability map
-- Horizon Bank customer onboarding architecture
-
-## Source requirements
-
-- `[OPEN-GROUP-ARCHIMATE-4]` supports the current ArchiMate 4 version, terminology and public release changes.
-- `[OPEN-GROUP-ARCHIMATE-3.2]` remains a historical source note only and is not the current normative source for this chapter.
-- `[ARCHIMATE-TOOL-GUIDANCE-2026]` supports practical ArchiMate modelling tool guidance.
-- Chapter guidance is the author's practical interpretation for beginner architecture work.
-- Diagrams are original teaching examples and must not reproduce The Open Group specification diagrams.
+This chapter explains enterprise architecture modelling across strategy, business, application, technology and transformation domains.
 
 ## What ArchiMate is
 
@@ -387,6 +350,11 @@ The sixth mistake is using historical ArchiMate elements as if they were current
 | Motivation | Why is change needed? | Stakeholder, Driver, Assessment, Goal, Outcome, Requirement, Principle | Avoid vague goals |
 | Migration | How does architecture change over time? | Work Package, Deliverable, Plateau, Event | Do not use the removed Gap element as current notation |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an ArchiMate model nobody could open, or a derived relationship somebody invented.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - ArchiMate is an enterprise architecture modelling language for connecting business, application, technology, motivation and change.
@@ -422,7 +390,6 @@ Suggested answer:
 
 - [ ] The view has a stated purpose, audience, concern and scope.
 - [ ] The model concepts are reused consistently across capability, layered, application, technology, motivation and migration views.
-- [ ] Formal ArchiMate 4 terminology is used where the chapter refers to the current standard.
 - [ ] Business actors and roles are not confused.
 - [ ] Services in the Application domain are traced through assigned application behaviour unless a derived shortcut is explicitly stated.
 - [ ] Technology Node, System Software, Service in the Technology domain and Artifact are distinguished.
@@ -430,12 +397,8 @@ Suggested answer:
 - [ ] Capabilities describe abilities, not process steps.
 - [ ] Relationship types and directions are meaningful.
 - [ ] Removed ArchiMate 3.2 elements are not used as current ArchiMate 4 notation.
-- [ ] Diagram specifications are author-approved before source files are created.
-- [ ] Terminology, link, diagram-register and manuscript checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/archimate/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[OPEN-GROUP-ARCHIMATE-4]`: The Open Group ArchiMate 4 Specification, current normative source.
 - `[OPEN-GROUP-ARCHIMATE-3.2]`: The Open Group ArchiMate 3.2 Specification, retained as a historical source note.

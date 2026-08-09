@@ -9,50 +9,11 @@ last_updated: "2026-07-11"
 
 # 21. Modelling Security Architecture
 
-## Chapter purpose
+*Assumes Chapters 12, 20 and 22.*
 
-Help readers select and combine views for security context, trust, identity, threats,
+This chapter helps you select and combine views for security context, trust, identity, threats,
 controls, privacy, audit and monitoring without turning one diagram into a security
 product inventory.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- explain the question answered by each security view;
-- distinguish authentication, access authorisation and business approval;
-- select views for trust boundaries, threats, controls, privacy and monitoring;
-- connect threats and controls to assets, flows, owners and evidence; and
-- review a small, coherent security model set for the Simple Online Store or Horizon
-  Bank.
-
-## Prerequisites and dependencies
-
-- Chapter 12: Security Modelling introduces the techniques used here.
-- Chapter 20: Modelling Infrastructure and Deployment separates placement and network
-  concerns from security analysis.
-- Chapter 22: Modelling Transformation and Migration follows this chapter and addresses
-  change between architecture states.
-
-## Required models and artefacts
-
-- `FIG-21-01`: Choosing the Right Security Architecture View, specification, PlantUML
-  source, Scalable Vector Graphics (SVG) export and Portable Network Graphics (PNG)
-  review preview completed.
-
-## Worked examples
-
-- Simple Online Store support-access exercise.
-- Horizon Bank payment-release security review.
-
-## Source requirements
-
-The chapter reuses the registered security sources from Chapter 12. National Institute
-of Standards and Technology (NIST) guidance supports risk, zero-trust, control and
-privacy framing. Open Worldwide Application Security Project (OWASP) guidance supports
-threat modelling and verifiable application-security concerns. Microsoft documentation
-supports the STRIDE threat categories. These sources inform selection and review; they
-do not prescribe one mandatory diagram set.
 
 ## Start with the security question
 
@@ -338,6 +299,11 @@ views with stable identifiers and consistent scope.
 Use labels as well as colour for classifications and trust contexts. Do not publish real
 secrets, sensitive weaknesses or personal data in architecture diagrams.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a trust boundary that turned out to be drawn in the wrong place.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Start with an asset, security question, audience and boundary.
@@ -377,7 +343,6 @@ chosen question concerns flows and trust boundaries.
 ## Review checklist
 
 - [ ] The asset, question, audience, scope and abstraction level are explicit.
-- [ ] Authentication, access authorisation, business approval and payment-provider
   authorisation are not confused.
 - [ ] Trust boundaries represent a change in trust basis and crossings are directional.
 - [ ] Threats link to assets, flows, boundaries, consequences, mitigations and owners.
@@ -387,12 +352,8 @@ chosen question concerns flows and trust boundaries.
 - [ ] Audit and monitoring show action ownership, not only event storage.
 - [ ] Colour is not the only carrier of meaning and sensitive detail is excluded.
 - [ ] The worked example and exercise use stable repository names.
-- [ ] Required sources, diagram assets and reviews are registered.
 
 ## References and further reading
-
-Source notes are maintained under `research/security/` and registered in
-`SOURCE_REGISTER.md`.
 
 - `[NIST-CSF-2.0]`: NIST Cybersecurity Framework 2.0.
 - `[NIST-SP-800-207]`: NIST Special Publication 800-207, Zero Trust Architecture.

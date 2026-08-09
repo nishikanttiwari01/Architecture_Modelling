@@ -9,56 +9,9 @@ last_updated: "2026-07-01"
 
 # 11. Infrastructure and Deployment Modelling
 
-## Chapter purpose
+*Assumes Chapters 3, 4, 5 and 10.*
 
-Explain how to model runtime nodes, networks, cloud services, Kubernetes, resilience and environments without mixing them with business process, application structure or security design detail.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain infrastructure, deployment, runtime environment, network topology, cloud deployment, Kubernetes deployment, availability, resilience, disaster recovery and observability in plain language.
-- Identify the architecture question answered by a deployment diagram, network topology, cloud architecture view, Kubernetes view, environment view, resilience view and observability view.
-- Distinguish logical deployment from physical infrastructure detail.
-- Recognise when to use Unified Modeling Language (UML) deployment diagrams, C4 deployment diagrams, cloud views, Kubernetes views and network topology diagrams.
-- Review infrastructure and deployment models for unclear boundaries, missing dependencies, mixed abstraction, weak recovery assumptions and operational gaps.
-- Apply the ideas to both the Simple Online Store and Horizon Bank examples.
-
-## Prerequisites and dependencies
-
-- Chapter 4: UML
-- Chapter 5: C4 Model
-- Chapter 10: Domain and Event Modelling
-- Chapter 3: How to Read Architecture Diagrams is useful background for diagram review, but not required.
-
-## Required models and artefacts
-
-- FIG-11-01: Online Store UML Deployment View, specification created, PlantUML source created and rendered for review.
-- FIG-11-02: Online Store Network Topology View, specification created, PlantUML source created and rendered for review.
-- FIG-11-03: Online Store Kubernetes Deployment View, specification created, PlantUML source created and rendered for review.
-- FIG-11-04: Horizon Bank Hybrid Infrastructure and Placement View, specification created, PlantUML source created and rendered for review.
-- FIG-11-05: Horizon Bank Payment Resilience View, specification created, PlantUML source created and rendered for review.
-- FIG-11-06: Horizon Bank Payment Observability View, specification created, PlantUML source created and rendered for review.
-
-## Worked examples
-
-- Simple Online Store production deployment.
-- Simple Online Store network topology.
-- Simple Online Store Kubernetes deployment.
-- Horizon Bank hybrid payment deployment.
-- Horizon Bank payment resilience and recovery view.
-- Horizon Bank payment observability view.
-
-## Source requirements
-
-- `[OMG-UML]` is the primary source for UML deployment-diagram terminology.
-- `[C4-OFFICIAL]` is the source for C4 deployment-diagram framing.
-- `[NIST-SP-800-145]` supports cloud computing and cloud deployment-model terminology.
-- `[KUBERNETES-DOCS-2026]` supports Kubernetes terminology for Pods, Deployments, ReplicaSets, StatefulSets, Services, Nodes, Namespaces, Gateway API and Ingress.
-- `[AWS-WA-RELIABILITY-2026]` supports cloud reliability concerns used as practical guidance, without making the chapter AWS-specific.
-- `[NIST-SP-800-34R1]` is historical official NIST guidance used informatively for Recovery Time Objective (RTO), Recovery Point Objective (RPO) and contingency-planning terminology. It is not presented here as a current banking regulation or as an unqualified current normative source.
-- `[OPENTELEMETRY-DOCS-2026]` supports observability terminology for traces, metrics, logs, instrumentation, collection and export.
-- `[INFRA-DIAGRAM-TOOL-GUIDANCE-2026]` supports practical infrastructure diagram tool and icon-library guidance.
+This chapter explains how to model runtime nodes, networks, cloud services, Kubernetes, resilience and environments without mixing them with business process, application structure or security design detail.
 
 ## Infrastructure versus deployment views
 
@@ -448,6 +401,11 @@ The eleventh mistake is using colour as the only meaning carrier. Labels, bounda
 | Disaster recovery view | How is service restored after major disruption? | RTO, RPO, recovery and ownership review | Treating objectives as guarantees |
 | Observability view | How will behaviour be seen in production? | Operations and support readiness | Showing dashboards but no telemetry path |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a resilience diagram showing two boxes that shared one database.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Infrastructure and deployment models answer runtime, connectivity, platform, environment, resilience and operations questions.
@@ -494,7 +452,6 @@ Suggested answer:
 - [ ] UML deployment, C4 deployment, network topology, cloud architecture, Kubernetes deployment, environment, resilience and observability views are distinguished.
 - [ ] C4 containers are not confused with Docker containers.
 - [ ] Kubernetes Deployment, ReplicaSet, Pod, Service, Node, Namespace, Gateway API and Ingress are used consistently.
-- [ ] Cloud deployment wording is grounded in NIST terminology where formal cloud models are discussed.
 - [ ] Cloud responsibility boundaries are clear for IaaS, PaaS, SaaS and managed platform services.
 - [ ] Capacity and scalability guidance names assumptions, indicators, scaling approach and bottlenecks.
 - [ ] RTO and RPO are defined as objectives, not guarantees.
@@ -504,13 +461,8 @@ Suggested answer:
 - [ ] The simple and banking examples are consistent with repository example files.
 - [ ] Comparisons do not imply that one notation is universally superior.
 - [ ] Common mistakes are concrete and actionable.
-- [ ] Required sources, diagram specifications, sources and exports are registered.
-- [ ] Diagram sources and SVG or PNG exports exist for `FIG-11-01` through `FIG-11-06`.
-- [ ] Terminology, link and word-count checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/infrastructure/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[OMG-UML]`: Object Management Group, Unified Modeling Language specification, version 2.5.1.
 - `[C4-OFFICIAL]`: Official C4 model documentation.
@@ -519,4 +471,3 @@ Chapter source notes are maintained in the repository under `research/infrastruc
 - `[KUBERNETES-DOCS-2026]`: Kubernetes official documentation for core concepts.
 - `[AWS-WA-RELIABILITY-2026]`: AWS Well-Architected Framework, Reliability Pillar.
 - `[OPENTELEMETRY-DOCS-2026]`: OpenTelemetry official documentation.
-- `[INFRA-DIAGRAM-TOOL-GUIDANCE-2026]`: Official tool and icon-library pages for infrastructure diagram creation.

@@ -9,33 +9,17 @@ last_updated: "2026-07-20"
 
 # 40. Collateral, Limits, Exposure, Collections, Recovery and the Credit-Risk Lifecycle
 
-## Chapter purpose
+*Assumes Chapters 33, 35 and 39.*
 
-Complete the credit architecture begun in Chapter 39. This chapter follows approved credit through limit use, collateral, exposure monitoring, delinquency, collections, restructuring, recovery, impairment-related events, write-off and closure.
+This chapter completes the credit architecture begun in Chapter 39. This chapter follows approved credit through limit use, collateral, exposure monitoring, delinquency, collections, restructuring, recovery, impairment-related events, write-off and closure.
 
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- distinguish collateral, security interest, valuation, limit, utilisation and exposure;
-- explain why collections, restructuring, recovery and write-off are different lifecycle responsibilities;
-- allocate credit-risk responsibilities across applications, data authorities, interfaces and teams;
-- trace control, accounting, reconciliation and resilience requirements through distressed credit;
-- review whether a target architecture preserves a complete and explainable exposure history.
-
-## Prerequisites and dependencies
-
-Chapter 39 is the direct prerequisite, because collateral, limits and exposure only make sense once origination has been modelled. The enterprise baseline in Chapters 33 to 36 supplies the landscape. This chapter also depends more heavily than most on accounting consequence, which Chapter 35 sets up.
-
-## Required models and artefacts
+## The governed thread for this chapter
 
 This chapter uses `HB-DOM-043 Limits, Collateral and Exposure`, `HB-DOM-044 Collections, Restructuring and Recovery`, `HB-CAP-045 Limit Management`, `HB-CAP-046 Collateral Management`, `HB-CAP-047 Credit Exposure Management`, `HB-CAP-048 Collections Management`, `HB-CAP-049 Restructuring and Recovery Management`, `HB-VS-05` and `HB-PROC-03`. It also uses the governed credit applications, controls and reconciliations.
 
 The main operating responsibility is `HB-ORG-29 Credit, Collateral and Recovery Operations`. `HB-ORG-13 Enterprise and Financial Risk` provides independent risk oversight, `HB-ORG-12 Finance, Accounting, Tax and Reporting` governs impairment and write-off consequences in the books, and `HB-ORG-21 Legal` supports enforceability and recovery proceedings. Their decisions and evidence remain separate even when a shared case or data platform connects them.
 
-No diagram source is created. The lifecycle, exposure, collateral-allocation and collections interaction views remain textual pending an approved specification.
-
-## Worked examples
+## Governed scenario traces
 
 The worked thread begins with a mortgage secured on a property, adds a retail customer's missed payments, and compares the result with an SME facility supported by several collateral items and guarantees. The scenarios are author models. They do not prescribe enforcement, insolvency, customer-treatment or accounting rules for a real jurisdiction.
 
@@ -58,13 +42,9 @@ Classification:        HB-TECH-008
 
 This is a governed trace, not a claim that `HB-APP-076` directly invokes collections. It begins with a servicing-state change, continues through accepted collection and recovery work, and preserves separate accounting, reconciliation and customer-treatment evidence. The catalogue does not yet specify the event-platform subscription or delivery interface into `HB-APP-031`.
 
-## Source requirements
+## What the cited standards do not settle
 
 The Basel Committee's 2025 credit-risk principles support an architecture that includes administration, measurement, monitoring and controls after credit granting. [BCBS-CREDIT-RISK-PRINCIPLES-2025] International Financial Reporting Standards (IFRS) 9 is referenced only for the need to connect governed credit-risk information to expected credit loss accounting where applicable. [IFRS-9-2026]
-
-## Planned chapter structure
-
-The chapter first defines the exposure model, then follows normal monitoring into collections and recovery, and finally connects the lifecycle to accounting, controls, operations and transition.
 
 ## The credit lifecycle continues after disbursement
 
@@ -298,18 +278,14 @@ A real-time event platform does not make stale or incorrectly scoped source data
 - Letting a reconciliation or risk warehouse become an ungoverned transaction authority.
 - Assuming one BIAN candidate defines application or team boundaries.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: collateral counted twice, or a recovery nobody had modelled.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Credit remains an active architecture concern until commitments, exposures, collateral, customer treatment and financial consequences are resolved. Horizon Bank separates servicing, collateral, limits, exposure, collections and recovery so each has a clear owner and authoritative state. Interfaces and reconciliations connect them without hiding differences in purpose.
-
-## Completion checklist
-
-- [x] Limits, utilisation, exposure, collateral and security interest are distinguished.
-- [x] Monitoring, collections, restructuring, recovery, write-off and closure are separated.
-- [x] Applications, interfaces, authority, events, controls and reconciliations use governed IDs.
-- [x] ECL, delinquency and prudential exposure are not conflated.
-- [x] Resilience includes queues, evidence, accounting and failback reconciliation.
-- [x] BIAN mapping remains candidate and many-to-many.
 
 ## Key takeaways
 
@@ -329,7 +305,6 @@ A strong answer distinguishes original value from policy-adjusted collateral val
 ## Review checklist
 
 - [ ] Does every exposure amount have a type, purpose, currency, source and effective time?
-- [ ] Are limit approval, reservation, utilisation and release represented?
 - [ ] Are collateral ownership, valuation, eligibility, lien and allocation distinct?
 - [ ] Are alert, delinquency, default, restructuring, write-off and closure transitions governed?
 - [ ] Are collections and recovery actions linked to customer-treatment evidence?
@@ -342,8 +317,3 @@ A strong answer distinguishes original value from policy-adjusted collateral val
 - [BCBS-CREDIT-RISK-PRINCIPLES-2025](../../research/banking/part-v-37-40/bcbs-credit-risk-principles-2025.md)
 - [IFRS-9-2026](../../research/banking/part-v-37-40/ifrs-9-financial-instruments-2026.md)
 - [BIAN-SERVICE-LANDSCAPE-14](../../research/bian/bian-service-landscape-14.0.md)
-
-## Drafting notes
-
-- Exact BIAN 14.0 credit lifecycle mappings remain pending in `HB-BIAN-03`.
-- Attribute-level authority, netting, product policy, jurisdiction rules and recovery objectives remain governed gaps.

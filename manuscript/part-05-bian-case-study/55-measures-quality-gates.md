@@ -9,51 +9,15 @@ last_updated: "2026-07-20"
 
 # 55. Measures, Quality Gates and the Full-Bank Coverage Audit
 
-## Chapter purpose
+*Assumes Chapters 49, 50, 53 and 54.*
 
 Measures make architecture claims testable. Quality gates stop work from advancing when essential evidence is absent. A coverage audit asks whether the bank model connects every required viewpoint, not whether the repository contains many files.
 
 This chapter answers: **How can reviewers test that Horizon Bank's full-bank architecture is complete enough, internally consistent and useful for a decision?** It defines a reproducible audit method without inventing performance targets or claiming that an unresolved record is complete.
 
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish activity, coverage, quality, outcome and risk measures;
-- define a measure with scope, owner, calculation and evidence;
-- apply quality gates across business, data, application, integration, control and operations;
-- audit the master coverage matrix against the governed catalogues;
-- recognise false completeness and misleading percentages; and
-- record findings so that remediation can be verified.
-
-## Prerequisites and dependencies
-
-- Chapter 49, for traceability rules;
-- Chapters 50 to 52, for implementation and operational evidence;
-- Chapter 53, for transition evidence; and
-- Chapter 54, for decision rights and repository governance.
-
-## Required models and artefacts
-
-- controlled catalogue schemas and vocabularies;
-- master coverage matrix;
-- scenario catalogue;
-- metric definitions and evidence register;
-- quality-gate record;
-- review findings and decision log; and
-- automated validation results.
-
-## Worked examples
-
-The chapter audits `HB-SCN-09 Execute an Immediate Domestic Payment` and compares it with the present master coverage matrix. It also samples `HB-SCN-16 Close the Books and Submit a Regulatory Return` to show why accounting, reconciliation and reporting lineage need their own evidence.
-
-## Source requirements
-
-The Basel Committee on Banking Supervision (BCBS) principles numbered 239 support attention to governance, data architecture, accuracy, completeness, timeliness, reconciliation and validation in risk data aggregation and reporting [BCBS-239]. Basel operational-resilience guidance supports mapping critical operations and dependencies and testing continuity [BCBS-OPERATIONAL-RESILIENCE-2021]. Corporate-governance guidance supports clear decision rights and independent challenge [BCBS-CORPORATE-GOVERNANCE-2015]. The measures, gates and audit procedure below are author recommendations for Horizon Bank. Banking Industry Architecture Network (BIAN) mappings are governed separately.
-
 ## Measure what the architecture is meant to improve
 
-A measure needs a decision. “Number of APIs” can be counted, but it does not show that interfaces are understandable, controlled or reusable. “Number of BIAN mappings” can reward speculative mapping. “Percentage modernised” is meaningless until the denominator and evidence of completion are defined.
+A measure needs a decision. "Number of APIs" can be counted, but it does not show that interfaces are understandable, controlled or reusable. "Number of BIAN mappings" can reward speculative mapping. "Percentage modernised" is meaningless until the denominator and evidence of completion are defined.
 
 Use five measure families together:
 
@@ -130,7 +94,7 @@ Fail when a BIAN name is inferred from memory, a reference-model term replaces t
 
 Pass when the scenario has a trigger, observable outcome, accountable business owner, applications, information, interfaces, controls and operational consequences. Add accounting and reconciliation whenever the scenario creates or changes financial or governed state.
 
-Fail when the “happy path” ends at an application programming interface (API) response, or exceptions and customer communication are omitted.
+Fail when the "happy path" ends at an application programming interface (API) response, or exceptions and customer communication are omitted.
 
 ### Gate 4: Information and financial integrity
 
@@ -234,7 +198,7 @@ Structural failure stops coverage calculation before any percentage can be produ
 | Controls | `HB-CTRL-14`; `HB-CTRL-15` |
 | Critical operation and technology | `HB-CRIT-02`; `HB-TECH-009` |
 
-Coverage row `HB-COV-010` joins `HB-SCN-09` to all required matrix dimensions using governed IDs. Its gap states that network-finality and recovery-replay detail remains pending in the scenario catalogue. The correct audit conclusion is “required dimensions populated, named scenario detail still pending”, not “the payment architecture is complete”.
+Coverage row `HB-COV-010` joins `HB-SCN-09` to all required matrix dimensions using governed IDs. Its gap states that network-finality and recovery-replay detail remains pending in the scenario catalogue. The correct audit conclusion is "required dimensions populated, named scenario detail still pending", not "the payment architecture is complete".
 
 ## Review viewpoints
 
@@ -273,21 +237,14 @@ Check current, transition and target state, migration population, coexistence, t
 - Measuring output volume instead of outcome or risk.
 - Closing findings without rerunning the evidence-generating check.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a measure that was gamed, and what you replaced it with.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Measures and gates make architecture review repeatable. A full-bank audit starts from an independently defined required population, validates catalogue structure, tests row breadth and depth, checks semantic coherence and samples evidence from source to outcome. Horizon Bank's present matrix covers every governed scenario, while its row-level gaps keep unverified mappings and unresolved detail visible. Breadth must not be misreported as complete design evidence.
-
-## Completion checklist
-
-- [ ] Every measure states purpose, population, calculation, owner and evidence.
-- [ ] Targets are approved rather than invented.
-- [ ] Gate failures cannot be averaged away.
-- [ ] The audit denominator comes from governed required scope.
-- [ ] `Pending` is reported as a gap.
-- [ ] Typed references and semantic coherence are both tested.
-- [ ] Accounting, reconciliation, control and operational evidence are sampled.
-- [ ] Findings have severity, affected ID, owner and verification method.
-- [ ] Repairs are followed by fresh validation.
 
 ## Key takeaways
 
@@ -309,7 +266,6 @@ A strong answer will include `HB-APP-058`, `HB-APP-059`, `HB-APP-060`, `HB-APP-0
 
 - [ ] Does the review use an independently defined required population?
 - [ ] Are exact IDs used in every sampled trace?
-- [ ] Are owner, scope, source and verification status visible?
 - [ ] Are gaps separated from defects and accepted exceptions?
 - [ ] Does the reviewer inspect evidence beyond the matrix?
 - [ ] Are source guidance and author recommendations distinguished?

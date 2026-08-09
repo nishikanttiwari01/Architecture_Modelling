@@ -9,49 +9,11 @@ last_updated: "2026-07-20"
 
 # 43. Corporate Banking, Cash Management and Trade Finance
 
-## Chapter purpose
+*Assumes Chapters 37, 38, 39 and 41.*
 
 Corporate banking is not retail banking with larger balances. A corporate customer can contain many legal entities, accounts, authorised users, approval mandates, cash structures and cross-border obligations. Trade finance adds instruments, documents, contingent exposure and claims. This chapter explains how those responsibilities connect without treating trade finance as deposit acquisition.
 
 The central architecture question is: **how does the bank preserve corporate authority, liquidity visibility and trade obligations across organisations, applications and external parties?** Horizon Bank is fictional. Its cash structures and trade lifecycle are an author model, not legal, tax or documentary-credit advice.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- model corporate groups, service structures, mandates and authorised users;
-- distinguish account reporting, payment execution and corporate liquidity services;
-- explain cash concentration, sweeping, pooling and virtual-account responsibilities without assuming a particular legal arrangement;
-- trace a trade-finance instrument from request through closure;
-- connect applications, interfaces, data authority, exposure, accounting, reconciliation, control and resilience; and
-- apply BIAN as a candidate responsibility mapping rather than a physical solution template.
-
-## Prerequisites and dependencies
-
-- Chapter 37, for party, beneficial-owner and customer due-diligence concerns.
-- Chapter 38, for account and deposit servicing.
-- Chapters 39 and 40, for corporate credit, limits, collateral and exposure.
-- Chapter 41, for payment execution and foreign exchange.
-
-## Required models and artefacts
-
-- Governed corporate, cash-management and trade-finance domain records.
-- Corporate relationship, mandate, cash-structure and instrument-lifecycle views.
-- Logical applications, typed interfaces and external-network records.
-- Exposure, accounting-event, reconciliation, control and resilience records.
-
-The governed operating trace assigns corporate propositions and relationship outcomes to `HB-ORG-09 Business and Corporate Banking`. `HB-ORG-113 Trade Finance Director Role` is accountable for trade-finance products and instruments. `HB-ORG-30 Trade, Treasury and Securities Operations` performs document, settlement and asset-servicing work, while `HB-ORG-28 Payment and Card Operations` executes the related payment lifecycle. Product pricing remains governed through `HB-ORG-27 Product, Proposition and Pricing`.
-
-No new diagram source is required in this drafting pass. A later visual must follow the specification-first approval workflow.
-
-## Worked examples
-
-- Horizon Bank corporate cash structure with governed sweep instructions.
-- Horizon Bank trade instrument from request through closure.
-
-## Source requirements
-
-Documentary-credit practice uses official International Chamber of Commerce (ICC) guidance where cited. Banking Industry Architecture Network (BIAN) claims use the governed BIAN 14.0 note. Instrument rules, law, tax, pooling and network decisions remain unverified Horizon Bank assumptions.
 
 ## What is the corporate banking domain?
 
@@ -200,7 +162,7 @@ The register has no separate governed candidate for corporate cash management. T
 | Data lineage | How do instrument, exposure, cash and accounting records connect? |
 | Critical-operation dependency map | Which services and external parties must recover first? |
 
-An account hierarchy is not a process, and a BPMN flow is not a legal-ownership model. Use complementary views and state the question each answers. No diagram source is created in this pass.
+An account hierarchy is not a process, and a BPMN flow is not a legal-ownership model. Use complementary views and state the question each answers.
 
 ## Worked traceability: issue and settle a trade instrument
 
@@ -243,6 +205,11 @@ Do not use it as a pooling legal opinion, tax design, instrument rulebook, credi
 - Treating document storage as document examination or instrument authority.
 - Inventing BIAN names, network memberships or documentary-rule deadlines.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a letter of credit or a sweep structure that the architecture could not support.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Corporate structure and mandate are first-class architecture concerns.
@@ -267,14 +234,8 @@ Model a corporate group with two legal entities, three accounts and a two-person
 - [x] Applications, interfaces, information, accounting and controls use governed IDs.
 - [x] Legal, tax, network and instrument-rule assumptions are not fabricated.
 - [ ] Add a governed BIAN candidate for corporate cash management after 14.0 verification.
-- [ ] Diagram production remains deferred pending author-approved specifications.
-
 ## References and further reading
 
 - [BIAN-SERVICE-LANDSCAPE-14]
 - [ICC-UCP600-GUIDANCE-2023]
 - [CPMI-CORRESPONDENT-BANKING-2016]
-
-## Drafting notes
-
-- Before formal review, verify exact BIAN 14.0 candidates and obtain instrument, legal, tax and network decisions for each in-scope legal entity.

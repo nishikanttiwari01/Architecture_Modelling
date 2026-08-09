@@ -9,49 +9,9 @@ last_updated: "2026-06-30"
 
 # 8. Data Modelling
 
-## Chapter purpose
+*Assumes Chapter 2.*
 
-Teach conceptual, logical and physical data modelling, entity relationship diagrams, data flows, lineage and lifecycle views.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain why data often needs its own models alongside process, software and enterprise architecture views.
-- Distinguish conceptual, logical and physical data models.
-- Read a simple entity relationship diagram (ERD), including entities, attributes, keys, cardinality and optionality.
-- Distinguish an ERD from a data flow diagram (DFD), a data lineage view and a lifecycle view.
-- Decide when to use canonical, shared or local data models.
-- Apply data modelling ideas to the Simple Online Store and Horizon Bank examples.
-- Avoid common data modelling mistakes, especially mixing business meaning, database design and process flow in one view.
-
-## Prerequisites and dependencies
-
-Chapter 2 is enough preparation. Data modelling is where many readers arrive with existing habits from database design, so the more useful preparation is a willingness to separate the conceptual question, what things exist and how do they relate, from the physical one, how is that stored.
-
-## Required models and artefacts
-
-- FIG-08-01: Online Store conceptual data model, specification created, source created and rendered for review.
-- FIG-08-02: Online Store logical ERD, specification created, source created and rendered for review.
-- FIG-08-03: Online Store relational order implementation model, specification created, source created and rendered for review.
-- FIG-08-04: Online Store order data flow, specification created, source created and rendered for review.
-- FIG-08-05: Horizon Bank payment data lineage, specification created, source created and rendered for review.
-- FIG-08-06: Horizon Bank payment instruction data lifecycle, specification created, source created and rendered for review.
-
-## Worked examples
-
-- Online customer, basket, order, product, payment and shipment data.
-- Horizon Bank payment data movement, screening, posting and reporting lineage.
-
-## Source requirements
-
-- `[CHEN-ER-1976]` supports the entity, relationship and attribute basis for ER modelling.
-- `[CODD-RELATIONAL-1970]` supports the separation between logical relational thinking and physical storage detail.
-- `[W3C-PROV-DM-2013]` supports provenance and lineage concepts such as origin, activity and responsible agent.
-- `[DAMA-DMBOK2-2017]` provides practitioner context for wider data management, data modelling and lifecycle concerns.
-- `[DEMARCO-STRUCTURED-ANALYSIS-1979]` supports DFDs as a structured analysis technique.
-- Chapter guidance is the author's practical interpretation for beginner architecture work.
-- Diagrams are original teaching examples and do not reproduce source diagrams.
+This chapter teaches conceptual, logical and physical data modelling, entity relationship diagrams, data flows, lineage and lifecycle views.
 
 ## Why data needs separate models
 
@@ -268,6 +228,11 @@ The seventh mistake is ignoring ownership. Data that nobody owns becomes difficu
 | Canonical model | What shared meaning should be reused? | Enterprise terms and shared message concepts | Do not make it too broad to change |
 | Local model | What structure fits one application or bounded area? | System-specific entities and constraints | Do not let local meanings drift unmanaged |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: two systems that both called something a 'customer' and meant different things.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Data modelling explains information meaning, structure, movement, lineage and lifecycle.
@@ -308,15 +273,10 @@ Suggested answer:
 - [ ] The simple and banking examples are consistent with repository example files.
 - [ ] Canonical and local models are presented as complementary, not as universally superior alternatives.
 - [ ] Common mistakes are concrete and actionable.
-- [ ] Required sources and diagrams are registered.
-- [ ] Terminology, link, diagram-register and manuscript checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/data/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[CHEN-ER-1976]`: Peter Pin-Shan Chen, entity-relationship modelling source.
 - `[CODD-RELATIONAL-1970]`: E. F. Codd, relational model source.
 - `[W3C-PROV-DM-2013]`: W3C PROV Data Model Recommendation.
-- `[DAMA-DMBOK2-2017]`: DAMA-DMBOK second edition practitioner source.
 - `[DEMARCO-STRUCTURED-ANALYSIS-1979]`: Structured analysis and data flow diagram source.

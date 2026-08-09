@@ -9,49 +9,11 @@ last_updated: "2026-07-20"
 
 # 44. Wealth, Investments, Securities, Custody and Asset Servicing
 
-## Chapter purpose
+*Assumes Chapters 37, 41, 43 and 45.*
 
 An investment journey does not end when an order is executed. The bank must preserve the client mandate, suitability evidence, order and allocation, settlement obligation, custody holding, income and corporate-action outcome. This chapter separates those responsibilities so that a portfolio view cannot be mistaken for the authoritative securities position.
 
 The central architecture question is: **which responsibility owns each client, order, position and entitlement state from advice through safekeeping and asset servicing?** Horizon Bank is fictional. Jurisdictional advice duties, client-asset rules, market memberships and custody chains remain explicit assumptions.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish advice, portfolio management, order management, securities processing, custody and asset servicing;
-- model client mandate and suitability evidence separately from execution;
-- trace orders, allocations, settlement, holdings and corporate actions across applications and external parties;
-- identify authoritative records, accounting events, reconciliations and controls;
-- explain why client-asset protection and operational resilience require more than a portfolio screen; and
-- treat BIAN mappings as verified candidates rather than assumed software boundaries.
-
-## Prerequisites and dependencies
-
-- Chapter 37, for party, relationship and customer due diligence.
-- Chapter 41, for cash settlement, foreign exchange and external networks.
-- Chapter 43, for complex mandates and external document flows.
-- Chapter 45, for treasury market data and liquidity dependencies.
-
-## Required models and artefacts
-
-- Governed wealth, investment, securities, custody and asset-servicing records.
-- Client-mandate, order-state, position-authority and entitlement views.
-- Logical applications, typed interfaces and market-network boundaries.
-- Accounting-event, reconciliation, control, critical-operation and resilience records.
-
-The governed operating trace assigns wealth, investment and custody propositions to `HB-ORG-10 Wealth, Investments and Securities`. `HB-ORG-114 Securities Director Role` is accountable for custody, settlement and asset-servicing outcomes. `HB-ORG-30 Trade, Treasury and Securities Operations` performs post-trade and asset-servicing work, while `HB-ORG-14 Compliance, Financial Crime and Conduct` provides independent conduct oversight. `HB-ORG-12 Finance, Accounting, Tax and Reporting` owns the resulting financial records.
-
-No new diagram source is required in this drafting pass. A later visual must follow the specification-first approval workflow.
-
-## Worked examples
-
-- Horizon Bank advice and investment-order lifecycle through settlement.
-- Horizon Bank custody holding and corporate-action lifecycle.
-
-## Source requirements
-
-Suitability and client-asset claims use official International Organisation of Securities Commissions (IOSCO) material. Payment and securities settlement terminology uses Committee on Payments and Market Infrastructures (CPMI) material. Banking Industry Architecture Network (BIAN) statements use the governed BIAN 14.0 note. Jurisdiction, market, custody-chain and tax duties remain unverified Horizon Bank assumptions.
 
 ## Two related domains, not one application
 
@@ -186,7 +148,7 @@ When candidates are added, mappings will be many-to-many. Advice, portfolio, ord
 | Reconciliation matrix | Which records must agree, and who owns a break? |
 | Dependency and resilience view | Which market, identity, data and cash services support the critical outcome? |
 
-Do not show advice steps, application components, custody accounts and deployment nodes as though they were one notation. No diagram source is created in this pass.
+Do not show advice steps, application components, custody accounts and deployment nodes as though they were one notation.
 
 ## Worked traceability: advice through settlement
 
@@ -233,6 +195,11 @@ Do not use it as investment advice, a custody agreement, a market rulebook, a le
 - Assuming every client or asset uses the same suitability, custody or tax rules.
 - Mapping a BIAN candidate directly to a microservice or team.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a corporate action that broke a reconciliation.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Advice, portfolio, order, settlement, custody and asset servicing are distinct responsibilities.
@@ -256,14 +223,8 @@ Trace one investment order from recommendation to custody position, then add a l
 - [x] Client-asset, market and jurisdiction assumptions remain visible.
 - [x] Resilience is tied to business outcomes and deadlines.
 - [ ] Add governed BIAN 14.0 candidates for wealth and securities after verification.
-- [ ] Diagram production remains deferred pending author-approved specifications.
-
 ## References and further reading
 
 - [BIAN-SERVICE-LANDSCAPE-14]
 - [CPMI-PAYMENT-GLOSSARY-2016]
 - [IOSCO-CLIENT-ASSETS-SUITABILITY]
-
-## Drafting notes
-
-- Before formal review, verify exact BIAN 14.0 candidates and applicable advice, client-asset, market, custody and tax obligations.

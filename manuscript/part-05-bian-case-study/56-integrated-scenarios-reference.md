@@ -9,53 +9,11 @@ last_updated: "2026-07-20"
 
 # 56. Integrated End-to-End Scenarios and Practitioner Reference
 
-## Chapter purpose
+*Assumes Chapters 37, 49, 50 and 53.*
 
 An end-to-end scenario connects a business trigger to an observable outcome across responsibilities, applications, information, interfaces, financial consequences, controls and operations. It prevents each specialist view from appearing complete while the customer or bank outcome falls through the gaps.
 
 This final Part V chapter answers: **How does a practitioner assemble and review the minimum coherent model set for a full banking scenario?** It consolidates the Horizon Bank method, worked traces and reusable templates. It is not a substitute for the governed catalogues or for the technique guidance in earlier chapters.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- define an end-to-end scenario with a bounded trigger and outcome;
-- trace a scenario across all governed architecture dimensions;
-- select complementary ArchiMate-informed, Business Process Model and Notation (BPMN), C4, Unified Modeling Language (UML) and data views;
-- assess a Banking Industry Architecture Network (BIAN) candidate without turning it into an implementation boundary;
-- use practical templates for scenario, application and transition decisions; and
-- review integrated scenarios for gaps, contradictions and false precision.
-
-## Prerequisites and dependencies
-
-This chapter draws on the whole of Part V, especially Chapters 37 to 48 for banking domains, Chapter 49 for BIAN traceability, Chapters 50 to 52 for implementation and operations, and Chapters 53 to 55 for migration, governance and quality audit.
-
-## Required models and artefacts
-
-- governed scenario record;
-- scope and responsibility map;
-- process or collaboration view where human work matters;
-- runtime interaction view where ordering matters;
-- information, authority and lineage view;
-- accounting and reconciliation trace where financial state changes;
-- control and critical-operation trace;
-- transition view where current and target states differ; and
-- coverage row plus explicit gaps.
-
-## Worked examples
-
-Four scenario patterns are used:
-
-- relationship to deposit and payment, combining `HB-SCN-01`, `HB-SCN-04` and `HB-SCN-09`;
-- corporate trade finance, using `HB-SCN-03`;
-- investment and custody, combining `HB-SCN-13` and `HB-SCN-14`; and
-- financial close and recovery, using `HB-SCN-16` and `HB-SCN-19`.
-
-All are Horizon Bank author models. They deliberately avoid country-specific law, vendors, volumes and unapproved quantitative service targets.
-
-## Source requirements
-
-BIAN Service Landscape 14.0 is the version basis for the candidate mapping register [BIAN-SERVICE-LANDSCAPE-14]. Exact BIAN objects remain unverified where the register says so. Basel Committee on Banking Supervision (BCBS) operational-resilience guidance supports critical-operation and dependency thinking [BCBS-OPERATIONAL-RESILIENCE-2021]. BCBS 239 supports governed data, lineage, reconciliation and reporting concerns [BCBS-239]. Scenario composition and notation selection are author recommendations.
 
 ## The integrated scenario contract
 
@@ -129,7 +87,7 @@ This pattern crosses three governed scenarios.
 
 The joined information crosses `HB-DATA-01 Party and Customer`, `HB-DATA-02 Product and Agreement`, `HB-DATA-03 Account and Transaction` and `HB-DATA-08 Payments, Clearing and Settlement`. Authority changes by purpose: the party authority is `HB-SOR-01`, the account authority is `HB-SOR-02`, and payment processing uses `HB-SOR-08`.
 
-Financial integrity requires `HB-ACC-05 Deposit Principal Received` during funding and `HB-ACC-14 Payment Settlement Recognised` during payment. `HB-REC-002`, `HB-REC-003`, `HB-REC-012`, `HB-REC-013` and `HB-REC-014` test different alignments. None can be replaced by one generic “reconciled” flag.
+Financial integrity requires `HB-ACC-05 Deposit Principal Received` during funding and `HB-ACC-14 Payment Settlement Recognised` during payment. `HB-REC-002`, `HB-REC-003`, `HB-REC-012`, `HB-REC-013` and `HB-REC-014` test different alignments. None can be replaced by one generic "reconciled" flag.
 
 The key review question is whether identity, account and payment lifecycle states remain linked without making the onboarding orchestrator or operational data store authoritative for every purpose.
 
@@ -248,7 +206,7 @@ The tree does not select a universally best notation. It first makes the scenari
 - Starting the scenario at a user click and ending it at an API response.
 - Showing applications but omitting human decisions and operational queues.
 - Treating one system as authoritative for every use and lifecycle stage.
-- Hiding accounting and reconciliation behind “core banking”.
+- Hiding accounting and reconciliation behind "core banking".
 - Drawing external networks as generic clouds without contracts or ownership.
 - Listing controls without locating their decision or evidence point.
 - Claiming resilience without dependencies, degraded operation and recovery.
@@ -256,23 +214,14 @@ The tree does not select a universally best notation. It first makes the scenari
 - Presenting target applications as current capability.
 - Filling gaps with plausible but uncontrolled names.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: the scenario that exposed the gap none of the domain views showed.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 An integrated scenario is a controlled trace from trigger to observable outcome. It joins business responsibility, software, information, interaction, accounting, control and operations while keeping their meanings distinct. The practitioner reference helps select the minimum views, test BIAN candidates and expose transition gaps. The catalogues remain the source of truth.
-
-## Completion checklist
-
-- [ ] Trigger, outcome, scope and owner are explicit.
-- [ ] Business domain, capability, value stream, process and product are distinguished.
-- [ ] Every participating application has a named responsibility.
-- [ ] Data authority is stated by purpose and lifecycle stage.
-- [ ] Interfaces include type, direction and external network where relevant.
-- [ ] Accounting events and reconciliations cover financial or governed state changes.
-- [ ] Controls are connected to decisions and evidence.
-- [ ] Critical operations, support and recovery are included.
-- [ ] BIAN candidates have version, confidence and verification status.
-- [ ] Current, transition and target elements are not confused.
-- [ ] The coverage row records `Pending` and a gap where evidence is absent.
 
 ## Key takeaways
 

@@ -9,49 +9,11 @@ last_updated: "2026-07-20"
 
 # 41. Payments, Clearing, Settlement, Correspondent Banking and Foreign Exchange
 
-## Chapter purpose
+*Assumes Chapters 34, 35, 36 and 40.*
 
 A payment is not complete merely because a customer has pressed **Send**. The bank must accept an instruction, establish authority, control financial-crime risk, route the instruction, exchange it with other institutions, settle the resulting obligation, post the financial outcome and resolve exceptions. This chapter shows how to model those responsibilities without hiding them inside one box called `Payments`.
 
 The central architecture question is: **which business and application responsibility owns each state of a payment, and what evidence proves that money and status remain consistent?** Horizon Bank is fictional. Its catalogue is an author model, not a statement about a particular country's payment schemes or settlement law.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish initiation, execution, clearing and settlement;
-- explain the roles of correspondent banking and payment-related foreign exchange (FX);
-- trace an instruction through capabilities, processes, applications, data authorities, interfaces, accounting events, controls and reconciliations;
-- choose useful models for payment structure, behaviour and exception handling;
-- recognise where network, legal-entity and jurisdiction assumptions remain unresolved; and
-- review a payment architecture without assuming that a BIAN Service Domain equals an application or deployable service.
-
-## Prerequisites and dependencies
-
-- Chapter 34, for the full-bank application and integration landscape.
-- Chapter 35, for data authority and lineage.
-- Chapter 36, for critical operations and resilience.
-- Chapter 40, for limits and exposure concepts used at payment and correspondent boundaries.
-
-## Required models and artefacts
-
-- Governed payment domain, capability and process records.
-- Logical application, interface and external-network catalogues.
-- Payment-state, data-authority, accounting-event and reconciliation views.
-- Control, critical-operation and technology-resilience records.
-
-The governed operating trace starts with `HB-ORG-111 Payments Director Role` for payment propositions and network participation. `HB-ORG-28 Payment and Card Operations` performs clearing, settlement and investigation work. `HB-ORG-14 Compliance, Financial Crime and Conduct` provides independent financial-crime oversight, while `HB-ORG-12 Finance, Accounting, Tax and Reporting` owns accounting policy, books and financial control. These responsibilities meet at controlled hand-offs; none owns the whole payment lifecycle.
-
-No new diagram source is required in this drafting pass. A later visual must follow the specification-first approval workflow.
-
-## Worked examples
-
-- Horizon Bank cross-border payment with payment-related FX.
-- Horizon Bank immediate domestic payment as an exercise alternative.
-
-## Source requirements
-
-Payment terminology uses official CPMI material. Banking Industry Architecture Network (BIAN) statements use the governed BIAN 14.0 note. Network, finality, legal and accounting choices remain Horizon Bank assumptions until verified for the applicable arrangement.
 
 ## What is the payment domain?
 
@@ -202,8 +164,6 @@ Useful complementary models answer different questions:
 | Reconciliation catalogue | Which populations are compared and who resolves breaks? |
 | Deployment and resilience view | Where can failure occur and how is service recovered? |
 
-No new diagram source is created in this chapter pass. Any later figure must first be registered and specified, then approved by the author before source production.
-
 ## Worked traceability: a cross-border payment with FX
 
 `HB-SCN-02 Execute Cross-Border Payment` begins when an authorised customer submits a supported instruction. The instruction enters `HB-APP-033`, passes authentication, entitlement, duplicate, sanctions and applicable fraud controls, and reaches `HB-APP-034`. If conversion is needed, `HB-INT-038` obtains an expiring quote from `HB-APP-039`. Clearing and correspondent routing use `HB-APP-035`, `HB-APP-038`, `HB-INT-105` and the logical external networks.
@@ -241,6 +201,11 @@ Do not use the catalogue-level view as a network implementation specification, s
 - Omitting returns, repairs, recalls, suspense and reconciliation.
 - Copying candidate BIAN names into an application diagram as if they were verified deployable services.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a payment accepted, screened, and then not recallable.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Initiation, clearing and settlement are distinct responsibilities and lifecycle states.
@@ -266,15 +231,9 @@ Choose either an immediate domestic payment or a cross-border payment with FX. C
 - [x] BIAN is not equated with an application or microservice.
 - [x] Common mistakes and model-selection guidance are actionable.
 - [ ] Exact BIAN 14.0 payment objects remain to be verified in the mapping register.
-- [ ] Diagram production remains deferred pending author-approved specifications.
-
 ## References and further reading
 
 - [BIAN-SERVICE-LANDSCAPE-14]
 - [CPMI-PAYMENT-GLOSSARY-2016]
 - [CPMI-CORRESPONDENT-BANKING-2016]
 - [CPMI-PVP-2023]
-
-## Drafting notes
-
-- Before formal review, verify exact BIAN 14.0 payment mappings and the applicable network, finality and legal-entity decisions.

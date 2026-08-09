@@ -9,41 +9,9 @@ last_updated: "2026-07-20"
 
 # 52. Deployment, Security, Resilience, Observability and Operations
 
-## Chapter purpose
+*Assumes Chapters 11, 29, 50 and 51.*
 
-Explain how Horizon Bank turns logical applications and interfaces into an operable architecture. The chapter connects deployment, identity, security, resilience, observability, incident response, recovery and service ownership without claiming unsupported physical products or numerical objectives.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish logical application, software service, deployment unit, runtime environment and infrastructure node;
-- model deployment placement and trust without assuming that cloud, containers or internal networks are secure by default;
-- trace a critical operation through applications, data, interfaces, external networks and supporting services;
-- define useful observability from business outcomes, traces, metrics and logs;
-- connect alerts, incidents, runbooks, recovery, reconciliation and accountable ownership; and
-- identify evidence needed before assigning impact tolerances, service objectives, Recovery Time Objectives or Recovery Point Objectives.
-
-## Prerequisites and dependencies
-
-This chapter is where logical design meets a running estate, so it draws on more of the book than most. Chapter 50 supplies the boundary reasoning and Chapter 51 the contracts. Chapters 11 and 12 supply deployment and security modelling, and Chapter 29 supplies the operational view. Read Chapter 50 first if you read only one, because deployment questions are unanswerable until responsibility is settled.
-
-## Required models and artefacts
-
-- `examples/horizon-bank/technology-resilience.md`
-- `examples/horizon-bank/critical-operations.md`
-- Logical application, interface, external-network and system-of-record catalogues
-- Control and reconciliation catalogues
-- Deployment, trust-boundary, observability, dependency and recovery views
-- Operational ownership, service objectives, runbooks and exercise evidence
-
-## Worked examples
-
-- `HB-SCN-19 Recover Payment Service after Cyber Disruption`
-
-## Source requirements
-
-Security, observability, Kubernetes and operational-resilience claims use official sources. Horizon Bank deployment classifications and recovery choices are fictional author models. No architecture record invents a physical product, region, node count, impact tolerance, Recovery Time Objective (RTO) or Recovery Point Objective (RPO) [NIST-ZERO-TRUST-PV52] [OPENTELEMETRY-PV52-2026] [KUBERNETES-DEPLOYMENT-PV52-2026] [BCBS-RESILIENCE-PV52].
+This chapter explains how Horizon Bank turns logical applications and interfaces into an operable architecture. The chapter connects deployment, identity, security, resilience, observability, incident response, recovery and service ownership without claiming unsupported physical products or numerical objectives.
 
 ## The question this architecture answers
 
@@ -262,6 +230,11 @@ Recovery automation starts with rehearsed, deterministic steps. High-risk busine
 - Treating BIAN alignment as a deployment topology.
 - Equating technical recovery with complete critical-operation recovery.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an observability gap found during an incident rather than before one.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 An operable bank architecture connects logical responsibility to physical placement, explicit identity, protected data, observable behaviour and dependency-aware recovery. Horizon Bank starts with critical operations, preserves authority through interfaces and stores, and uses qualitative resilience classifications until evidence supports numerical objectives. The cyber-disruption example shows that recovery includes containment, trusted identity, compatible data, controlled traffic, reconciliation, communication and failback, not only starting processes.
@@ -307,7 +280,3 @@ A strong answer traces `HB-APP-022 Statement and Correspondence Management`, `HB
 - [OPENTELEMETRY-PV52-2026]
 - [KUBERNETES-DEPLOYMENT-PV52-2026]
 - [BCBS-RESILIENCE-PV52]
-
-## Deferred work
-
-No diagram source is created in this pass. Physical environments, products, regions, zones, deployment units, stores, service identities, network rules, supplier services, runbooks, quantitative workload evidence, impact tolerances, SLOs, RTOs and RPOs remain governed gaps. These must be added through approved physical-design and operational-governance work rather than inferred from the logical catalogue.

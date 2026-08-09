@@ -162,7 +162,7 @@ python scripts/check-diagram-register.py
 python scripts/check-links.py
 python scripts/check-terminology.py
 git diff --check
-git add diagrams manuscript/part-05-bian-case-study/31-introduction-to-bian.md manuscript/part-05-bian-case-study/32-bian-and-modelling-techniques.md manuscript/part-05-bian-case-study/33-full-banking-operating-model.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
+git add diagrams manuscript/part-05-bian-case-study/31-bian-essentials.md manuscript/part-05-bian-case-study/32-how-a-bank-works.md manuscript/part-05-bian-case-study/33-enterprise-business-architecture.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
 git commit -m "Add Part V BIAN and business architecture figures"
 ```
 
@@ -210,7 +210,7 @@ Expected: all commands exit `0`.
 - [ ] **Step 6: Commit**
 
 ```powershell
-git add diagrams manuscript/part-05-bian-case-study/34-bank-business-process-architecture.md manuscript/part-05-bian-case-study/35-bank-value-streams.md manuscript/part-05-bian-case-study/36-bian-business-scenarios.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
+git add diagrams manuscript/part-05-bian-case-study/34-application-integration-landscape.md manuscript/part-05-bian-case-study/35-information-data-architecture.md manuscript/part-05-bian-case-study/36-technology-security-resilience.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
 git commit -m "Add Part V application data and resilience figures"
 ```
 
@@ -247,7 +247,7 @@ python scripts/check-diagram-register.py
 python scripts/check-links.py
 python scripts/check-terminology.py
 git diff --check
-git add diagrams manuscript/part-05-bian-case-study/37-customer-onboarding-scenario.md manuscript/part-05-bian-case-study/38-current-account-opening-scenario.md manuscript/part-05-bian-case-study/39-cross-border-payment-scenario.md manuscript/part-05-bian-case-study/40-consumer-loan-origination-scenario.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
+git add diagrams manuscript/part-05-bian-case-study/37-customer-party-onboarding.md manuscript/part-05-bian-case-study/38-deposits-accounts.md manuscript/part-05-bian-case-study/39-lending-credit.md manuscript/part-05-bian-case-study/40-collateral-limits-recovery.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
 git commit -m "Add customer deposit and credit domain figures"
 ```
 
@@ -290,7 +290,7 @@ python scripts/check-diagram-register.py
 python scripts/check-links.py
 python scripts/check-terminology.py
 git diff --check
-git add diagrams manuscript/part-05-bian-case-study/41-card-fraud-investigation-scenario.md manuscript/part-05-bian-case-study/42-corporate-cash-management-scenario.md manuscript/part-05-bian-case-study/43-mapping-bian-to-applications.md manuscript/part-05-bian-case-study/44-bian-aligned-software-services.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
+git add diagrams manuscript/part-05-bian-case-study/41-payments.md manuscript/part-05-bian-case-study/42-cards-acquiring.md manuscript/part-05-bian-case-study/43-corporate-cash-trade.md manuscript/part-05-bian-case-study/44-wealth-securities-custody.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
 git commit -m "Add payments cards corporate and wealth figures"
 ```
 
@@ -329,7 +329,7 @@ python scripts/check-diagram-register.py
 python scripts/check-links.py
 python scripts/check-terminology.py
 git diff --check
-git add diagrams manuscript/part-05-bian-case-study/45-bian-semantic-apis.md manuscript/part-05-bian-case-study/46-bian-events.md manuscript/part-05-bian-case-study/47-bian-data-architecture.md manuscript/part-05-bian-case-study/48-bian-security-control-architecture.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
+git add diagrams manuscript/part-05-bian-case-study/45-treasury-markets-alm.md manuscript/part-05-bian-case-study/46-finance-accounting-gl.md manuscript/part-05-bian-case-study/47-risk-compliance-financial-crime.md manuscript/part-05-bian-case-study/48-channels-workflow-shared-services.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
 git commit -m "Add treasury finance risk and shared-services figures"
 ```
 
@@ -369,7 +369,7 @@ python scripts/check-links.py
 python scripts/check-terminology.py
 python scripts/validate_horizon_bank.py
 git diff --check
-git add diagrams manuscript/part-05-bian-case-study/49-bian-deployment-operations.md manuscript/part-05-bian-case-study/50-legacy-to-bian-migration.md manuscript/part-05-bian-case-study/51-bian-adoption-roadmap.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
+git add diagrams manuscript/part-05-bian-case-study/49-bian-mapping-method.md manuscript/part-05-bian-case-study/50-application-service-team-boundaries.md manuscript/part-05-bian-case-study/51-apis-events-batch-files.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
 git commit -m "Add BIAN mapping boundary and interaction figures"
 ```
 
@@ -408,7 +408,7 @@ python scripts/check-diagram-register.py
 python scripts/check-links.py
 python scripts/check-terminology.py
 git diff --check
-git add diagrams manuscript/part-05-bian-case-study/52-bian-governance.md manuscript/part-05-bian-case-study/53-bian-success-measures.md manuscript/part-05-bian-case-study/54-bian-common-mistakes.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
+git add diagrams manuscript/part-05-bian-case-study/52-deployment-security-resilience-ops.md manuscript/part-05-bian-case-study/53-legacy-modernisation.md manuscript/part-05-bian-case-study/54-governance-ownership-repository.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
 git commit -m "Add deployment transition and governance figures"
 ```
 
@@ -443,7 +443,7 @@ python scripts/check-diagram-register.py
 python scripts/check-links.py
 python scripts/check-terminology.py
 git diff --check
-git add diagrams manuscript/part-05-bian-case-study/55-bian-review-checklist.md manuscript/part-05-bian-case-study/56-bian-quick-reference.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
+git add diagrams manuscript/part-05-bian-case-study/55-measures-quality-gates.md manuscript/part-05-bian-case-study/56-integrated-scenarios-reference.md DIAGRAM_REGISTER.md reviews/part-05/part-v-diagram-review.md
 git commit -m "Add measures audit and integrated-practice figures"
 ```
 

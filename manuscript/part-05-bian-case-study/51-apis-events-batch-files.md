@@ -9,40 +9,9 @@ last_updated: "2026-07-20"
 
 # 51. APIs, Events, Commands, Batch, Files, Workflow and External Networks
 
-## Chapter purpose
+*Assumes Chapters 18, 34 and 50.*
 
-Explain how Horizon Bank selects and governs interaction styles across a full-service-bank estate. The chapter distinguishes synchronous Application Programming Interfaces (APIs), commands, events, messages, batch, files, workflow hand-offs and external-network exchanges, then connects each style to semantics, security, failure, reconciliation and operations.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- select an interaction style from the needs of the business exchange rather than platform preference;
-- distinguish a command, event and general asynchronous message;
-- define the minimum contract for APIs, events, batch, files and workflow;
-- adapt Banking Industry Architecture Network (BIAN) semantics without copying a specification into an unsuitable implementation;
-- model external networks as trust, timing and operating boundaries; and
-- trace failure, duplicate, correction, recovery and reconciliation behaviour.
-
-## Prerequisites and dependencies
-
-Chapter 50 establishes where a responsibility boundary should fall, and this chapter is about the contracts that cross it, so read them in that order. Chapter 18 supplies the integration vocabulary and Chapter 34 supplies the interface catalogue. If you are choosing between an interaction style and a delivery mechanism, the distinction is made in Chapter 18.
-
-## Required models and artefacts
-
-- `examples/horizon-bank/interfaces.md`
-- `examples/horizon-bank/external-networks.md`
-- Logical application and information-authority catalogues
-- Accounting-event, reconciliation, control and critical-operation catalogues
-- Versioned API or message contracts and operational ownership records
-
-## Worked examples
-
-- Interaction trace for `HB-SCN-02 Execute Cross-Border Payment`
-
-## Source requirements
-
-BIAN, OpenAPI, CloudEvents and AsyncAPI claims use official sources. Horizon Bank contracts, interfaces and external networks are fictional author models. The catalogue records logical exchanges and does not assert membership of a named scheme, provider or market infrastructure [BIAN-14-MAPPING-PV49-52] [OPENAPI-3.2-PV51] [EVENT-CONTRACTS-PV51].
+This chapter explains how Horizon Bank selects and governs interaction styles across a full-service-bank estate. The chapter distinguishes synchronous Application Programming Interfaces (APIs), commands, events, messages, batch, files, workflow hand-offs and external-network exchanges, then connects each style to semantics, security, failure, reconciliation and operations.
 
 ## The question this architecture answers
 
@@ -262,6 +231,11 @@ Migrate contracts by business value and risk. Preserve stable references, transl
 - Leaving dead-letter, late-file and replay work without an owner.
 - Describing a BIAN API as implemented because paths look similar.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a batch file that outlived the API meant to replace it.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Interaction design begins with meaning, authority and completion. APIs support immediate bounded exchanges; commands request action; events publish facts; general messages support broader asynchronous protocols; batch and files handle grouped work; workflow coordinates variable human work; and external networks introduce independent operating boundaries. Horizon Bank combines these styles in one payment scenario and governs each with security, versioning, failure, reconciliation and ownership.
@@ -305,7 +279,3 @@ A strong answer uses `HB-INT-082` for balanced subledger journals, `HB-INT-083` 
 - [BIAN-14-MAPPING-PV49-52]
 - [OPENAPI-3.2-PV51]
 - [EVENT-CONTRACTS-PV51]
-
-## Deferred work
-
-No diagram source is created in this pass. Physical protocols, endpoints, contract repositories, consumer inventories, message schemas, external participant memberships, cryptographic profiles, service objectives and jurisdiction-specific network rules remain governed gaps. Interface records should later link to versioned contract artefacts and test evidence.

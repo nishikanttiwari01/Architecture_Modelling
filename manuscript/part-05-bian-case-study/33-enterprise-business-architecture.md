@@ -9,39 +9,11 @@ last_updated: "2026-07-20"
 
 # 33. Enterprise Business Architecture of Horizon Bank
 
-## Chapter purpose
+*Assumes Chapters 14 and 32.*
 
-Establish the governed business architecture baseline that later domain chapters will refine.
+This chapter establishes the governed business architecture baseline that later domain chapters will refine.
 
 The Banking Industry Architecture Network (BIAN) provides the industry reference used for qualified mappings in this chapter.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to distinguish stakeholder outcomes, value streams, capabilities, processes, products and organisation; navigate Horizon Bank's business coverage; and explain how ownership and candidate BIAN mappings are recorded.
-
-## Prerequisites and dependencies
-
-Chapter 32 supplies the banking vocabulary this chapter arranges into an architecture, so read it first if the terms are new. Chapter 14 supplies capability and value-stream modelling. The Horizon Bank catalogues under `examples/horizon-bank/` are the reference throughout, and it is worth opening them alongside this chapter.
-
-## Required models and artefacts
-
-- controlled business-line, segment, product and value-stream catalogues
-- hierarchical business-domain, capability, process and organisation catalogues
-- ownership and candidate BIAN mapping records
-- the `FIG-33-01` specification
-
-## Worked examples
-
-- Horizon Bank customer-management architecture thread
-- Horizon Bank transaction-execution architecture thread
-
-## Source requirements
-
-Official business-architecture guidance supports the use of capability and value-stream views. BIAN 14.0 supplies a separate banking reference architecture. Horizon Bank's taxonomy, identifiers, boundaries and ownership choices are fictional author models. [OPEN-GROUP-BIZARCH-GUIDES-2022] [BIAN-SERVICE-LANDSCAPE-14]
-
-## Planned chapter structure
-
-The chapter establishes modelling distinctions, introduces the governed portfolio, explains how to navigate it and demonstrates two cross-catalogue traces.
 
 ## Enterprise business architecture is a connected model
 
@@ -305,19 +277,14 @@ Do not use a capability map to prescribe task order. Do not use a process map as
 - Adding maturity colours without evidence, scale, date and owner.
 - Mapping a similar BIAN name before defining the local responsibility.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a capability model that cut across the org chart and what happened next.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Horizon Bank's enterprise business architecture is a set of connected, governed viewpoints. Ten value streams describe value progression. Hierarchical domains and capabilities establish whole-bank coverage. Processes describe work, products describe commercial offers, and organisation records accountability. Candidate BIAN mappings remain qualified references.
-
-## Completion checklist
-
-- [x] Stakeholder outcomes, value streams, domains, capabilities, processes, products and organisation are distinguished.
-- [x] The whole-bank domain portfolio is represented with governed IDs.
-- [x] Product hierarchy and cards boundary decisions are explicit.
-- [x] Process and capability hierarchies use the controlled catalogues.
-- [x] Ownership types and candidate BIAN status are explicit.
-- [x] Customer and transaction threads are catalogue-backed.
-- [x] `FIG-33-01` source and SVG export implement the author-approved specification.
 
 ## Key takeaways
 
@@ -348,8 +315,3 @@ For every connection, write the relationship in words. Explain why `HB-VS-04 Exe
 
 - [OPEN-GROUP-BIZARCH-GUIDES-2022]
 - [BIAN-SERVICE-LANDSCAPE-14]
-
-## Drafting notes
-
-- The business-domain, capability, process, product and organisation catalogues now provide the governed baseline required by this chapter. Exact BIAN mappings and country-specific product variants remain explicit gaps.
-- `FIG-33-01` now has editable source and an SVG export; final diagram approval remains with the author.

@@ -9,39 +9,7 @@ last_updated: "2026-06-28"
 
 # 1. What Is Architecture Modelling?
 
-## Chapter purpose
-
-Introduce architecture modelling, why it matters, and how models support communication, analysis and decision-making.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain why architecture modelling is useful.
-- Distinguish architecture, model, diagram, view, viewpoint, notation, method and framework.
-- Explain why every model is a deliberate simplification.
-- Identify the audience and question for a model before choosing a diagram.
-- Recognise common mistakes when people use diagrams as if they were complete architecture.
-- Apply the idea to a simple online store and to Horizon Bank.
-
-## Prerequisites and dependencies
-
-- No specialist prerequisite. Read Part I first when new to architecture modelling.
-
-## Required models and artefacts
-
-- Conceptual model, view and reality diagram
-- Stakeholder-to-view table
-
-## Worked examples
-
-- Simple Online Store
-- Horizon Bank
-
-## Source requirements
-
-- `[ISO-42010]` supports vocabulary for architecture descriptions, stakeholders, concerns, views and viewpoints.
-- Chapter examples are original and use the repository's Simple Online Store and Horizon Bank case studies.
+This chapter introduces architecture modelling, why it matters, and how models support communication, analysis and decision-making.
 
 ## Why architecture needs models
 
@@ -256,7 +224,5 @@ Suggested answer:
 - [ ] The model supports a decision, explanation or review.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/fundamentals/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[ISO-42010]`: ISO/IEC/IEEE 42010:2022, architecture-description vocabulary and concepts.

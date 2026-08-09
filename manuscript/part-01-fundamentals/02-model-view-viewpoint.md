@@ -9,40 +9,9 @@ last_updated: "2026-06-28"
 
 # 2. Model, View and Viewpoint
 
-## Chapter purpose
+*Assumes Chapter 1.*
 
-Build a precise vocabulary for describing architecture representations and selecting stakeholder-oriented views.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain the difference between a model, a view and a viewpoint.
-- Connect stakeholders and concerns to the views they need.
-- Use a viewpoint specification to guide modelling work.
-- Maintain consistency between related views.
-- Create a small viewpoint map and cross-view traceability matrix.
-- Apply the ideas to the Simple Online Store and Horizon Bank examples.
-
-## Prerequisites and dependencies
-
-You need only Chapter 1, and only its central idea: a model is a deliberate simplification kept for a purpose. Everything else here is built from scratch. If the words view, viewpoint and model already feel interchangeable to you, that is the confusion this chapter exists to clear up.
-
-## Required models and artefacts
-
-- Viewpoint map
-- Cross-view traceability matrix
-- FIG-02-01: From Stakeholder Concerns to Architecture Views
-
-## Worked examples
-
-- Online store viewpoints
-- Banking transformation viewpoints
-
-## Source requirements
-
-- `[ISO-42010]` supports vocabulary for architecture descriptions, stakeholders, concerns, architecture views, architecture viewpoints, architecture models, model kinds and correspondences.
-- Chapter examples are original and use the repository's Simple Online Store and Horizon Bank case studies.
+This chapter builds a precise vocabulary for describing architecture representations and selecting stakeholder-oriented views.
 
 ## Why these terms are often confused
 
@@ -263,6 +232,11 @@ Use these scenario-based questions to test understanding:
 
 If the reader can answer those questions, later chapters on UML, C4, BPMN, ArchiMate, data and BIAN will be easier to understand.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an argument about whether something was a view or a model, and what it cost to leave unresolved.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - A model selects facts for a purpose.
@@ -310,7 +284,5 @@ The exact answer can vary. A strong answer connects each view to a stakeholder c
 - [ ] Source keys are preserved for normative vocabulary.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/fundamentals/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[ISO-42010]`: ISO/IEC/IEEE 42010:2022, architecture-description vocabulary and concepts.

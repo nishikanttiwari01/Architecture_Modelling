@@ -9,48 +9,11 @@ last_updated: "2026-07-20"
 
 # 42. Cards and Merchant Acquiring
 
-## Chapter purpose
+*Assumes Chapters 37, 38 and 41.*
 
 A card purchase joins two customer relationships. An issuer serves the cardholder, while an acquirer serves the merchant. Between them, processing and network responsibilities carry authorisation, clearing, settlement and dispute information. This chapter shows how to model those responsibilities without treating `Cards` as one product or one application.
 
 The central architecture question is: **who owns the cardholder, merchant, transaction and financial states from credential issuance to final settlement and dispute resolution?** The Horizon Bank catalogue is a fictional author model. Card-network participation, licences, rules and deadlines remain unverified.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish card issuing, card processing and merchant acquiring;
-- trace authorisation, presentment, clearing, settlement, fraud and disputes;
-- assign data authority without storing every card concern in one system;
-- connect applications to interfaces, accounting events, controls, reconciliations and resilience classes;
-- explain why a scheme or processor boundary is not automatically a bank application boundary; and
-- identify the models needed for card product, behaviour, data and operational decisions.
-
-## Prerequisites and dependencies
-
-- Chapter 37, for party onboarding and customer due diligence.
-- Chapter 38, for deposit accounts used by debit cards and merchant settlement.
-- Chapter 41, for payment clearing and settlement concepts.
-
-## Required models and artefacts
-
-- Governed card product hierarchy, capability and process records.
-- Issuer, processor, acquirer, interface and external-network catalogues.
-- Card-state, data-authority, accounting-event and reconciliation views.
-- Fraud, dispute, security and resilience control records.
-
-The governed operating trace assigns proposition accountability to `HB-ORG-112 Cards Portfolio Owner Role`. `HB-ORG-28 Payment and Card Operations` performs card clearing, settlement, disputes and merchant funding. `HB-ORG-14 Compliance, Financial Crime and Conduct` provides independent fraud and conduct oversight, while `HB-ORG-12 Finance, Accounting, Tax and Reporting` owns accounting and financial control. Issuer and acquirer profit accountability remains a recorded organisational gap.
-
-No new diagram source is required in this drafting pass. A later visual must follow the specification-first approval workflow.
-
-## Worked examples
-
-- Horizon Bank card purchase from authorisation through a later dispute.
-- Horizon Bank merchant onboarding and funding lifecycle.
-
-## Source requirements
-
-Card-data-security claims use official PCI Security Standards Council material. Banking Industry Architecture Network (BIAN) claims use the governed BIAN 14.0 note. Scheme membership, transaction rules, deadlines and legal duties remain unverified Horizon Bank assumptions.
 
 ## What is the card and acquiring domain?
 
@@ -174,7 +137,7 @@ Use different models for different questions:
 | Reconciliation matrix | Which issuer, scheme, acquirer and merchant populations must agree? |
 | Resilience view | What can degrade safely and what evidence must be restored? |
 
-Do not combine these into one unreadable diagram. No diagram source is created in this pass.
+Do not combine these into one unreadable diagram.
 
 ## Worked traceability: purchase and later dispute
 
@@ -213,6 +176,11 @@ Do not use it as a scheme certification plan, detailed message specification, PC
 - Assuming a card scheme, processor, BIAN Service Domain, application and microservice are the same boundary.
 - Ignoring reversals, partial presentments, late items, chargebacks and negative merchant funding.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a chargeback lost on a deadline.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Card issuing, card processing and merchant acquiring have different owners and customers.
@@ -237,14 +205,8 @@ Create three swimlanes for issuer, shared processing and acquirer responsibiliti
 - [x] Security and resilience limitations are stated.
 - [x] Scheme participation and deadlines are not fabricated.
 - [ ] Add governed BIAN 14.0 candidates for cards and acquiring after verification.
-- [ ] Diagram production remains deferred pending author-approved specifications.
-
 ## References and further reading
 
 - [BIAN-SERVICE-LANDSCAPE-14]
 - [CPMI-PAYMENT-GLOSSARY-2016]
 - [PCI-DSS-4.0.1]
-
-## Drafting notes
-
-- Before formal review, verify scheme-specific lifecycles, PCI DSS applicability and exact BIAN 14.0 mappings for the selected legal entities.

@@ -9,58 +9,11 @@ last_updated: "2026-07-07"
 
 # 17. Modelling User and System Interaction
 
-## Chapter purpose
+*Assumes Chapters 4 and 6.*
 
-Help beginner and practising architects choose the right interaction view when the main
+This chapter helps you choose the right interaction view when the main
 concern is how users, external actors, channels, systems and services interact over
 time.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain why interaction modelling needs several views rather than one all-purpose
-  diagram.
-- Choose between use case diagrams, user journeys, service blueprints, wireframes,
-  screen flows, sequence diagrams, C4 dynamic views, BPMN collaborations, activity
-  diagrams, state machines and application programming interface (API) interaction
-  views.
-- Distinguish user experience, business process, software runtime collaboration and
-  object lifecycle questions.
-- Use the Simple Online Store and Horizon Bank examples to select a useful first
-  interaction view.
-- Review an interaction view for actor clarity, boundary, sequence, channel,
-  responsibility, state, abstraction and common misuse.
-
-## Prerequisites and dependencies
-
-Chapter 4 supplies the sequence and use case diagrams this chapter selects between. Chapter 6 is worth having if the interaction you are modelling crosses an organisational boundary, because the choice between a process view and an interaction view is often the real question.
-
-## Required models and artefacts
-
-This chapter uses one original selection-guide figure and one manuscript selection
-table:
-
-- FIG-17-01: Choosing the Right User and System Interaction View.
-- User and system interaction view selection table.
-
-The chapter also refers to earlier Unified Modeling Language (UML), C4 and Business
-Process Model and Notation (BPMN) material, but it does not re-teach those notations.
-
-## Worked examples
-
-- Simple Online Store customer return and checkout interaction choices.
-- Horizon Bank digital onboarding and payment interaction choices.
-
-## Source requirements
-
-- `[OMG-UML]` supports UML use case, sequence, activity and state machine terminology
-  reused from Chapter 4.
-- `[C4-OFFICIAL]` supports the C4 dynamic view framing reused from Chapter 5.
-- `[OMG-BPMN]` supports BPMN collaboration terminology reused from Chapter 6.
-- User journey, service blueprint, wireframe, screen flow and API interaction guidance
-  is the author's practical interpretation for beginner architecture work.
-- Existing source notes are sufficient for this chapter; no new source note is required.
 
 ## From software structure to interaction over time
 
@@ -496,7 +449,11 @@ and infrastructure placement in one view without stating the reason.
   status behaviour.
 - [ ] The Simple Online Store and Horizon Bank examples use controlled names from the
   repository.
-- [ ] Source keys are registered and no unsupported standard wording is copied.
+
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a journey map and a sequence diagram that contradicted each other.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
 
 ## Key takeaways
 
@@ -550,11 +507,6 @@ not mix user experience, process responsibility, runtime message order and state
 lifecycle without explanation; and every important boundary is named.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/uml/`,
-`research/c4/` and `research/bpmn/`, and registered in `SOURCE_REGISTER.md`. Appendix H,
-[Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the
-intended publication location for the final source-key index.
 
 - `[OMG-UML]`: Object Management Group, Unified Modeling Language specification, version
   2.5.1.

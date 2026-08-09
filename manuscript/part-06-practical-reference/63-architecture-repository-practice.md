@@ -9,37 +9,9 @@ last_updated: "2026-08-06"
 
 # 63. Building and Maintaining an Architecture Repository
 
-## Chapter purpose
+*Assumes Chapters 23, 30, 61 and 62.*
 
-Show how to organise, govern and maintain architecture knowledge so that it stays true. Repositories rarely fail because the diagrams were badly drawn. They fail because, two years in, nobody can say which artefact is current, who owns it, or what evidence supports it. This chapter is about preventing that particular death.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- lay out a repository so that an artefact's location follows from its kind;
-- design identifiers that survive renames, reorganisations and rewrites;
-- build a traceable chain from a business outcome to the evidence behind it;
-- separate the original Architecture Decision Record (ADR) pattern from later extensions;
-- run status and ownership vocabularies without conflating them;
-- choose which rules are worth automating, and know what each check costs; and
-- retire an artefact without making the current view ambiguous.
-
-## Prerequisites and dependencies
-
-Chapter 61, *Modelling Tools and Diagrams as Code*, covers the tooling that produces artefacts, and Chapter 62, *Architecture Review Checklists*, covers judging one artefact. This chapter keeps a whole body of work trustworthy over years, drawing on Chapter 23, *Modelling Decisions and Business Rules*, and Chapter 30, *Change and Migration*.
-
-## Required models and artefacts
-
-A working repository needs a directory convention, an identifier scheme, registers for artefacts, sources and decisions, a status and ownership model, a review record per deliverable, and executable checks. Diagrams are the visible part and the smallest part.
-
-## Worked examples
-
-This book's own Git repository is the primary example, because it is a real architecture repository validated on every push. Horizon Bank supplies the traceability chain from `examples/horizon-bank/`.
-
-## Source requirements
-
-Nygard's original ADR article establishes what that pattern specifies, and the MADR template shows which fields arrived later. RFC 2026 supplies a precedent for supersession. The layout, identifier rules, status transitions and automation classes are author recommendations.
+This chapter shows how to organise, govern and maintain architecture knowledge so that it stays true. Repositories rarely fail because the diagrams were badly drawn. They fail because, two years in, nobody can say which artefact is current, who owns it, or what evidence supports it. This chapter is about preventing that particular death.
 
 ## Repository structure
 
@@ -270,6 +242,11 @@ If you are starting on Monday, do not begin by drawing. Begin by deciding where 
 
 After ninety days the repository is not finished. It is maintainable, which is the only state that lasts.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: the duplicate decision identifiers in this chapter are already a first-person admission; extend it.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Repositories die from unmaintained truth, not from bad diagrams. The fatal questions are which artefact is current, who owns it, and what evidence supports it.
@@ -293,17 +270,11 @@ Review criteria. A strong answer allocates identifiers before touching content a
 
 - [ ] Every artefact has an identifier, separate from its title and file path.
 - [ ] The reuse rule is stated, and no retired identifier has been reallocated.
-- [ ] Each register row points at a file that exists, and each file that should be registered is.
-- [ ] Record status and architecture state are separate fields with separate vocabularies.
-- [ ] Every status value has a transition rule and an owner entitled to apply it.
 - [ ] Every artefact has a named accountable owner, and unowned artefacts are escalated.
-- [ ] Decision records state context, decision, status and consequences, and later extensions are not attributed to the original pattern.
 - [ ] Superseded decisions are retained and linked to their replacements.
 - [ ] Every cited source has a note recording version, access date and the claims it supports.
 - [ ] At least one traceability chain runs end to end, with gaps recorded explicitly.
-- [ ] Checks can fail the build and cover links, terminology, structure and register consistency.
 - [ ] Published exports are reproducible from source, and drift between them fails the build.
-- [ ] Retired artefacts carry a terminal status, a mark on the artefact and removal from current views.
 
 ## References and further reading
 

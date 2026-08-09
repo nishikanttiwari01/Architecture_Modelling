@@ -9,28 +9,15 @@ last_updated: "2026-08-06"
 
 # 58. Minimum Diagram Sets
 
-## Chapter purpose
+*Assumes Chapters 23, 30 and 57.*
 
-Give a decisive default answer to "which diagrams do we need?" for eight recurring project contexts. Chapter 57, *How to Choose the Right Diagram*, gives a method for one question. This chapter gives a list you can copy into a project plan, plus what to refuse to draw.
+This chapter gives a decisive default answer to "which diagrams do we need?" for eight recurring project contexts. Chapter 57, *How to Choose the Right Diagram*, gives a method for one question. This chapter gives a list you can copy into a project plan, plus what to refuse to draw.
 
 A minimum set is not a minimum-effort set. It is the smallest collection that still lets the people funding, building, operating and reviewing the work decide with evidence. Anything beyond it must name a decision it supports.
 
-## Reader outcomes
+The composition of each set below is my recommendation. No standard mandates these lists, and a banking artefact named here is a Horizon Bank teaching design, not a regulatory requirement.
 
-By the end of this chapter, you should be able to:
-
-- name a defensible starting set for each of eight contexts, with notation and abstraction level;
-- justify each artefact by the decision it supports, not by convention;
-- state what you left out and why the omission is safe; and
-- decide what to add first when the context hardens.
-
-## Prerequisites and dependencies
-
-Chapter 57 establishes the question-first method compressed here into defaults. Part II supplies the notations used: the Unified Modeling Language (UML), Business Process Model and Notation (BPMN), Decision Model and Notation (DMN), ArchiMate and the C4 model. Chapter 23, *Modelling Decisions and Business Rules*, covers decision tables and Architecture Decision Records (ADRs), and Chapter 30, *Change and Migration*, supplies the transition and cutover discipline.
-
-The vocabulary of view, viewpoint, model kind and correspondence comes from ISO/IEC/IEEE 42010. A minimum set is an opinionated selection, not a claim about what that standard requires.
-
-## Required models and artefacts
+## The six artefact kinds
 
 Every set here is assembled from six artefact kinds, which matter more than the lists because a new context is usually a new mixture of the same six.
 
@@ -44,16 +31,6 @@ Every set here is assembled from six artefact kinds, which matter more than the 
 | Decision and quality record | Why it is like this, how well it must behave | ADR plus quality scenarios | Five to ten records |
 
 The arc42 template makes the same point: prefer relevance over completeness, and leave out parts of a system that are normal, simple or standardised. Quality attribute scenarios use the Software Engineering Institute six-part structure of source, stimulus, artefact, environment, response and response measure. A set with none is incomplete, not minimal.
-
-## Worked examples
-
-The Simple Online Store carries the small-application set, using its stable names. Horizon Bank carries the regulated-change set, using catalogued identifiers from `examples/horizon-bank/`.
-
-## Source requirements
-
-Notation facts come from the primary sources listed at the end of the chapter, including the Object Management Group, The Open Group, the official C4 documentation, the National Institute of Standards and Technology (NIST) and the Basel Committee on Banking Supervision.
-
-The composition of each set is the author's recommendation. No standard mandates these lists, and a banking artefact named here is a Horizon Bank teaching design, not a regulatory requirement.
 
 ## Small application
 
@@ -267,7 +244,6 @@ Review criteria. A strong answer treats this as a business-process transformatio
 - [ ] Contracts are machine-readable where a consumer depends on them.
 - [ ] Exclusions are written down with their reasons, and the set has an owner and a review trigger.
 - [ ] Quality attribute scenarios exist for the most demanding requirements, and in regulated contexts control placement and lineage exist before the target view is approved.
-- [ ] No artefact duplicates content already held authoritatively in code, manifests or a register, and the total count is justified against the budget.
 
 ## References and further reading
 

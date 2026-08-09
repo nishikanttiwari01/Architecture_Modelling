@@ -9,42 +9,9 @@ last_updated: "2026-06-29"
 
 # 3. How to Read Architecture Diagrams
 
-## Chapter purpose
+*Assumes Chapter 2.*
 
-Teach a repeatable method for interpreting architecture diagrams accurately and reviewing their quality.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Read a diagram by starting with its title, purpose, audience and viewpoint.
-- Identify scope, boundary, actors, systems, responsibilities and relationship direction.
-- Use notation, legends and labels without guessing.
-- Separate logical, physical, ownership and trust-boundary information.
-- Spot omissions, assumptions and common quality problems.
-- Apply a diagram-reading checklist to the Simple Online Store and Horizon Bank.
-
-## Prerequisites and dependencies
-
-Chapter 2 is the only thing you need, and mainly for one distinction: a view answers a question for somebody. This chapter is about the reader's side of that bargain, so bring a diagram you have been handed and never fully understood.
-
-## Required models and artefacts
-
-- FIG-03-01: Annotated online store context diagram
-- FIG-03-02: Flawed Horizon Bank Payment Diagram
-- FIG-03-03: Reviewed Horizon Bank Payment Diagram
-- Diagram-reading checklist
-
-## Worked examples
-
-- Online store diagram
-- Bank payment diagram
-
-## Source requirements
-
-- `[ISO-42010]` supports the vocabulary of views, viewpoints, stakeholders and concerns.
-- `[C4-OFFICIAL]` supports the C4 model (Context, Containers, Components and Code) System Context style used in the Simple Online Store example.
-- Chapter examples are original and use the repository's Simple Online Store and Horizon Bank case studies.
+This chapter teaches a repeatable method for interpreting architecture diagrams accurately and reviewing their quality.
 
 ## Start with title, purpose and audience
 
@@ -247,6 +214,11 @@ Suggested answer:
 - Detailed payment responses are deliberately omitted.
 - Payment authorisation and refund interactions may need more detail for security review if payment data, authorisation responsibility or trust assumptions change at the provider boundary.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a diagram you were handed and never fully understood, and what you did instead of admitting it.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Read the title, purpose and audience before reading the boxes.
@@ -285,7 +257,6 @@ Suggested answer:
 
 - [ ] The diagram title states the subject and viewpoint.
 - [ ] The purpose and audience are clear.
-- [ ] Owner, date, version, review status and state are clear enough for the intended use.
 - [ ] The scope boundary is visible or explained.
 - [ ] People, systems, data stores, processes and runtime nodes are not confused.
 - [ ] Relationships are labelled and direction is meaningful.
@@ -298,8 +269,6 @@ Suggested answer:
 - [ ] The diagram supports a decision, explanation or review.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[ISO-42010]`: ISO/IEC/IEEE 42010:2022, architecture-description vocabulary and concepts.
 - `[C4-OFFICIAL]`: Official C4 model documentation for context-diagram vocabulary used in the Simple Online Store example.

@@ -9,49 +9,9 @@ last_updated: "2026-06-30"
 
 # 10. Domain and Event Modelling
 
-## Chapter purpose
+*Assumes Chapter 8.*
 
-Introduce domain-driven design, bounded contexts, EventStorming and event-driven architecture models as practical ways to understand a business domain before choosing software, data or integration structures.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain domain models, Domain-Driven Design (DDD), bounded contexts, domain events and event-driven architecture in plain language.
-- Distinguish strategic DDD from tactical DDD.
-- Identify the architecture question answered by a domain model, context map, EventStorming board, event flow and event catalogue.
-- Distinguish a domain event from a command, technical notification, integration event and database change.
-- Use simple examples to identify entities, value objects, aggregates, aggregate roots, repositories, domain services, commands, events, policies and read models.
-- Recognise runtime concerns in event-driven architecture, including duplicate events, idempotency, ordering, retries, replay and schema compatibility.
-- Explain how event-driven architecture differs from Event Sourcing and Command Query Responsibility Segregation (CQRS).
-- Review domain and event models for unclear language, missing ownership, weak boundaries and over-technical detail.
-
-## Prerequisites and dependencies
-
-Chapter 8 is worth reading first, because domain and event modelling both concern themselves with meaning rather than storage, and the contrast makes each clearer. Beyond that, the only real prerequisite is a domain you know well enough to argue about.
-
-## Required models and artefacts
-
-- FIG-10-01: Online Store Order Domain Model, specification created, PlantUML source created and rendered for review.
-- FIG-10-02: Online Store Bounded Context Map, specification created, PlantUML source created and rendered for review.
-- FIG-10-03: Horizon Bank Payment EventStorming Board, specification created, PlantUML source created and rendered for review.
-- FIG-10-04: Horizon Bank Payment Event Flow, specification created, PlantUML source created and rendered for review.
-
-## Worked examples
-
-- Simple Online Store Ordering bounded context.
-- Simple Online Store bounded-context map.
-- Horizon Bank payment and fraud domains.
-- Horizon Bank `PaymentPosted` event-catalogue entry.
-
-## Source requirements
-
-- `[DDD-REFERENCE-2015]` is the primary source for DDD vocabulary used in this chapter.
-- `[EVENTSTORMING-BRANDOLINI-2026]` is the primary source for EventStorming provenance and method framing.
-- `[CNCF-CLOUDEVENTS-1.0.2]` is the verified CloudEvents source for event envelope terminology.
-- `[ASYNCAPI-3.1.0]` is the verified AsyncAPI source for message-driven application programming interface (API) contract terminology.
-- `[DOMAIN-EVENT-TOOL-GUIDANCE-2026]` supports practical tooling guidance for Context Mapper, Miro or physical workshop boards, PlantUML, diagrams.net, AsyncAPI Studio, AsyncAPI CLI and EventCatalog.
-- Chapter guidance distinguishes primary terminology, official specifications and the author's practical beginner recommendations.
+This chapter introduces domain-driven design, bounded contexts, EventStorming and event-driven architecture models as practical ways to understand a business domain before choosing software, data or integration structures.
 
 ## Why domain and event modelling matter
 
@@ -466,6 +426,11 @@ The eleventh mistake is using EventStorming output as final architecture without
 | EventStorming | What happens over time? | Discovery and shared understanding | Treating workshop notation as a formal standard |
 | Event catalogue | What events exist and who owns them? | Governance and reuse | Maintaining only a broker-topic list |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an EventStorming session that surfaced a disagreement two teams did not know they had.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Domain modelling starts with business meaning, not implementation structure.
@@ -529,12 +494,8 @@ Suggested answer:
 - [ ] Runtime guidance covers delivery, duplicates, idempotency, ordering, correlation, causation, retries, dead letters, replay, schema compatibility, eventual consistency and privacy.
 - [ ] The `PaymentPosted` event-catalogue entry includes ownership, meaning, producer, consumers, version, CloudEvents type, classification, retention, replay, compatibility, correlation, causation, ordering and support owner.
 - [ ] The simple and banking examples are consistent with repository example files.
-- [ ] Required sources, diagram specifications, sources and exports are registered.
-- [ ] Terminology, link, structure, diagram-register and word-count checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/domain-event/` and registered in `SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[DDD-REFERENCE-2015]`: Eric Evans / Domain Language, Domain-Driven Design Reference.
 - `[EVENTSTORMING-BRANDOLINI-2026]`: Alberto Brandolini / Avanscoperta, official EventStorming book information page.

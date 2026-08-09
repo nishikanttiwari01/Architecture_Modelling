@@ -9,36 +9,9 @@ last_updated: "2026-07-11"
 
 # 27. Detailed Design and Implementation
 
-## Chapter purpose
+*Assumes Chapters 4, 26 and 28.*
 
 Detailed design turns architectural intent into information that a team can build, configure, test and operate. It refines responsibilities, interfaces, data structures and controls while preserving their reasons. Implementation is also a source of learning. Measurements, tests and operational discoveries can change detailed design, an Architecture Decision Record (ADR), or even a requirement.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- refine architectural responsibilities into implementable components;
-- specify application programming interface (API) and event contracts at useful depth;
-- connect physical data, security, deployment and observability design;
-- keep implementation evidence traceable in a repository;
-- use ADRs when implementation reveals a significant choice; and
-- assess readiness for architecture review without claiming that design is frozen.
-
-## Prerequisites and dependencies
-
-Read Chapter 26 first. Chapters 4, 8, 10, 11, 12, 18, 19, 20, 21 and 23 provide deeper guidance on structure, data, events, deployment, security and decisions. Chapter 28 explains architecture review.
-
-## Required models and artefacts
-
-A proportionate set may include component responsibilities, interface contracts, event schemas, a physical data model, control specifications, deployment and configuration definitions, observability design, test cases, ADRs and trace links. It is not a mandatory document pack.
-
-## Worked examples
-
-Online Store checkout continues the trace from Chapters 25 and 26. Horizon Bank cross-border payment illustrates stronger control and evidence needs.
-
-## Source requirements
-
-Contract terminology uses official OpenAPI and AsyncAPI specifications. Deployment and observability statements use official Kubernetes and OpenTelemetry documentation. The stage gate and repository practice are the author's recommendations.
 
 ## Refine responsibilities before writing code
 
@@ -156,6 +129,11 @@ At Horizon Bank, a cross-border payment needs similarly linked contracts, ledger
 - Collecting telemetry without privacy rules, ownership or response actions.
 - Allowing diagrams, contracts, manifests and runtime behaviour to drift apart.
 - Treating a BIAN Service Domain as automatically one microservice.
+
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: the gap between what was designed and what was built, and who noticed first.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
 
 ## Key takeaways
 

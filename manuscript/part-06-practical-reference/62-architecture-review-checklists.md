@@ -9,30 +9,15 @@ last_updated: "2026-08-06"
 
 # 62. Architecture Review Checklists
 
-## Chapter purpose
+*Assumes Chapters 28, 30 and 59. Chapter 28 is the method behind these lists, including the distinction between a risk, a decision, an action and an exception; Chapter 30 supplies the wave, cutover and decommissioning vocabulary; Chapter 59 sits behind the diagram checklist.*
 
-Chapter 28, *Architecture Review*, explained how to run a review. This chapter is the instrument: nine domain checklists written so a reviewer can read an item aloud, point at an artefact and record `yes`, `no` or `not applicable`.
+Chapter 28, *Architecture Review*, explained how to run a review. This chapter is the instrument: nine domain checklists written so you can read an item aloud, point at an artefact and record `yes`, `no` or `not applicable`.
 
 Every item here is observable. "Is the integration design sound?" is not a checklist item: two competent people can disagree forever without either being wrong. "Every state-changing operation names its idempotency key and scope" is one, because the answer is written down or it is not.
 
-A checklist does not make an architecture good. It makes an omission visible and gives it a name, a severity and an owner.
+A checklist does not make an architecture good. It makes an omission visible and gives it a name, a severity and an owner. Where an item carries a source key, it traces to that authority; where it carries none, it is my practical recommendation and not a requirement of any standard cited here.
 
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- run a domain review from a checklist without inventing questions in the meeting;
-- tell an observable item from an opinion item, and rewrite the second kind;
-- give every finding a default severity and defend raising or lowering it;
-- decide whether a finding blocks the decision or is tracked after it;
-- work out which reviews should already have happened at a lifecycle stage; and
-- apply the checklists to Horizon Bank payment work.
-
-## Prerequisites and dependencies
-
-Chapter 28, *Architecture Review*, is the method behind these lists, including the distinction between a risk, a decision, an action and an exception. Chapter 30, *Change and Migration*, supplies the wave, cutover and decommissioning vocabulary. Chapter 59, *Diagram Quality Guidelines*, sits behind the diagram checklist.
-
-## Required models and artefacts
+## When each review is due
 
 Three things must exist before any checklist below is useful: the artefacts under review, a finding register recording severity and owner, and agreement about which reviews are due now. The last is the one teams skip.
 
@@ -47,6 +32,8 @@ Three things must exist before any checklist below is useful: the artefacts unde
 
 Reviews are cheap early and expensive late. A security review held after the interfaces are built produces correct findings nobody can afford, which is how review earns its reputation as an obstacle.
 
+## How to grade a finding
+
 Each item below carries a default severity, which travels with the item rather than the reviewer who raised it.
 
 | Severity | Meaning | Default treatment | Who may lower it |
@@ -59,14 +46,6 @@ Each item below carries a default severity, which travels with the item rather t
 Classify a finding as **blocking** when one of these holds: it makes a stated critical outcome unachievable or unsafe; it removes evidence the organisation must legally or contractually produce; the fix after go-live would need customer remediation or data correction; or it invalidates the decision under review. Otherwise the finding is not blocking, however irritating it is.
 
 A review ending in forty undifferentiated comments has failed: nobody can act on it, and the design owner will triage by taste. The Architecture Tradeoff Analysis Method shows the alternative. Separate risks from non-risks, sensitivity points and tradeoff points, then synthesise the risks into themes, each linked to the business driver it threatens [SEI-ATAM-2000]. Raise three or four themes such as "payment status has no single authority" rather than the forty instances, and hand the rest over as an editorial document.
-
-## Worked examples
-
-The Online Store carries the lighter illustrations, using stable names from `examples/simple-online-store/`. Horizon Bank carries the migration section and the worked example, using governed application, data, authority, control, interface and critical-operation entries from `examples/horizon-bank/`.
-
-## Source requirements
-
-Diagram items follow ISO/IEC/IEEE 42010:2022 and the Web Content Accessibility Guidelines. Data items follow the DAMA Data Management Body of Knowledge and the Basel principles for risk data aggregation and reporting. Security items follow OWASP threat modelling, the Application Security Verification Standard (ASVS), NIST Special Publications 800-207 and 800-53 Revision 5, and Cybersecurity Framework 2.0. Operational items follow NIST SP 800-61 Revision 3 and the Basel operational-resilience principles. An item with a source key traces to that authority. An item without one is the author's practical recommendation, not a requirement of any standard cited here.
 
 ## General diagram review
 

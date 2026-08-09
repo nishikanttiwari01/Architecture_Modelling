@@ -9,57 +9,11 @@ last_updated: "2026-07-11"
 
 # 19. Modelling Data Architecture
 
-## Chapter purpose
+*Assumes Chapters 8, 10 and 18.*
 
-Help beginner and practising architects choose views that explain data meaning,
+This chapter helps you choose views that explain data meaning,
 structure, movement, ownership and governance without forcing every concern into one
 diagram.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish conceptual, logical and physical data views;
-- choose between an entity relationship diagram (ERD), data flow diagram (DFD), data
-  lineage view, lifecycle view, ownership matrix and catalogue;
-- explain how master data and reference data differ from ordinary transaction data;
-- make ownership, stewardship, privacy, retention and data-quality implications visible;
-- combine a small set of views for the Simple Online Store and Horizon Bank; and
-- review a data architecture model for clarity, traceability and appropriate detail.
-
-## Prerequisites and dependencies
-
-Chapter 8 is the real prerequisite, since this chapter selects between the data views it teaches. Chapter 10 helps when ownership of meaning is contested, and Chapter 18 helps when data moves between systems rather than sitting still. Take the first, and the others as you need them.
-
-## Required models and artefacts
-
-This chapter uses one original selection-guide specification and one manuscript
-selection table:
-
-- FIG-19-01: Choosing the Right Data Architecture View.
-- Data architecture view selection table.
-
-`FIG-19-01` is specified, rendered as Scalable Vector Graphics (SVG), visually reviewed
-and registered at `Review`. The figure is not marked `Approved`.
-
-## Worked examples
-
-- Simple Online Store order data.
-- Horizon Bank payment and party data.
-
-## Source requirements
-
-- `[CHEN-ER-1976]` supports the entity, relationship and attribute foundation.
-- `[CODD-RELATIONAL-1970]` supports separation of logical structure from physical
-  storage concerns.
-- `[DEMARCO-STRUCTURED-ANALYSIS-1979]` supports the established use of DFDs to show
-  data movement and transformation.
-- `[W3C-PROV-DM-2013]` supports provenance concepts used in lineage guidance.
-- `[DAMA-DMBOK2-2017]` provides practitioner context for data architecture, ownership,
-  metadata, quality and lifecycle concerns.
-
-Existing source notes are sufficient. This chapter applies the techniques introduced in
-Chapter 8 and does not introduce a new normative notation or version-sensitive claim.
 
 ## Start with the data question
 
@@ -102,7 +56,7 @@ Party and Customer as synonyms. A person or organisation can be known to the ban
 party and play several roles, while a customer relationship has a more specific business
 meaning. The conceptual view should make such distinctions discussable.
 
-Entity–relationship modelling has long separated entities, relationships and attributes
+Entity-relationship modelling has long separated entities, relationships and attributes
 from later physical implementation [CHEN-ER-1976]. At conceptual level, use only the
 precision needed to settle business meaning. If a debate is about column types or
 indexes, the conversation has moved to a different view.
@@ -418,6 +372,11 @@ the decision.
 | Lifecycle view | What happens from creation to disposal? | Every business-process activity |
 | Data catalogue | What is the controlled definition, classification and source? | Uncontrolled free-text synonyms |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a report that two systems answered differently, and how long it took to find out why.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Start with the data question, audience, boundary and required decision.
@@ -475,17 +434,10 @@ message retry timing and the complete analytics warehouse schema.
 - [ ] Privacy, retention and quality rules are specific and appropriately qualified.
 - [ ] The Simple Online Store and Horizon Bank examples use controlled repository names.
 - [ ] Common mistakes are concrete and actionable.
-- [ ] Required sources and diagrams are registered or explicitly deferred.
-- [ ] Terminology, link, diagram-register and word-count checks pass.
 
 ## References and further reading
 
-Chapter source notes are maintained under `research/data/` and registered in
-`SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md),
-is the intended publication location for the final source-key index once completed.
-
-- `[CHEN-ER-1976]`: Peter Pin-Shan Chen, entity–relationship modelling source.
+- `[CHEN-ER-1976]`: Peter Pin-Shan Chen, entity-relationship modelling source.
 - `[CODD-RELATIONAL-1970]`: E. F. Codd, relational model source.
 - `[DEMARCO-STRUCTURED-ANALYSIS-1979]`: structured analysis and DFD source.
 - `[W3C-PROV-DM-2013]`: W3C PROV Data Model Recommendation.
-- `[DAMA-DMBOK2-2017]`: data-management practitioner reference.

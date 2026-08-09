@@ -119,32 +119,32 @@ A fictional full-service bank used to connect strategy, capabilities, business p
 
 ## Part V: Practical BIAN Implementation for a Full-Service Bank
 
-- [31. BIAN Essentials and the Case-Study Method](manuscript/part-05-bian-case-study/31-introduction-to-bian.md)
-- [32. How a Full-Service Bank Works](manuscript/part-05-bian-case-study/32-bian-and-modelling-techniques.md)
-- [33. Enterprise Business Architecture of Horizon Bank](manuscript/part-05-bian-case-study/33-full-banking-operating-model.md)
-- [34. Full Bank Application and Integration Landscape](manuscript/part-05-bian-case-study/34-bank-business-process-architecture.md)
-- [35. Enterprise Information and Data Architecture](manuscript/part-05-bian-case-study/35-bank-value-streams.md)
-- [36. Technology, Security, Resilience and Operating Architecture](manuscript/part-05-bian-case-study/36-bian-business-scenarios.md)
-- [37. Customer, Party, CRM, Sales, Onboarding, KYC and Customer Servicing](manuscript/part-05-bian-case-study/37-customer-onboarding-scenario.md)
-- [38. Deposits, Accounts, Term Deposits, Interest, Fees, Statements and Correspondence](manuscript/part-05-bian-case-study/38-current-account-opening-scenario.md)
-- [39. Lending and Credit: Consumer, Mortgage, SME and Corporate](manuscript/part-05-bian-case-study/39-cross-border-payment-scenario.md)
-- [40. Collateral, Limits, Exposure, Collections, Recovery and the Credit-Risk Lifecycle](manuscript/part-05-bian-case-study/40-consumer-loan-origination-scenario.md)
-- [41. Payments, Clearing, Settlement, Correspondent Banking and Foreign Exchange](manuscript/part-05-bian-case-study/41-card-fraud-investigation-scenario.md)
-- [42. Cards and Merchant Acquiring](manuscript/part-05-bian-case-study/42-corporate-cash-management-scenario.md)
-- [43. Corporate Banking, Cash Management and Trade Finance](manuscript/part-05-bian-case-study/43-mapping-bian-to-applications.md)
-- [44. Wealth, Investments, Securities, Custody and Asset Servicing](manuscript/part-05-bian-case-study/44-bian-aligned-software-services.md)
-- [45. Treasury, Markets, Funding, Liquidity, ALM and Capital](manuscript/part-05-bian-case-study/45-bian-semantic-apis.md)
-- [46. Finance, Accounting, General Ledger, Reconciliation, Tax and Reporting](manuscript/part-05-bian-case-study/46-bian-events.md)
-- [47. Risk, Compliance, Financial Crime, Fraud, Audit and Legal](manuscript/part-05-bian-case-study/47-bian-data-architecture.md)
-- [48. Channels, Communications, Documents, Workflow, Case Management and Shared Services](manuscript/part-05-bian-case-study/48-bian-security-control-architecture.md)
-- [49. BIAN Mapping Method and Full-Stack Traceability](manuscript/part-05-bian-case-study/49-bian-deployment-operations.md)
-- [50. BIAN-Aligned Application, Software-Service and Team Boundaries](manuscript/part-05-bian-case-study/50-legacy-to-bian-migration.md)
-- [51. APIs, Events, Commands, Batch, Files, Workflow and External Networks](manuscript/part-05-bian-case-study/51-bian-adoption-roadmap.md)
-- [52. Deployment, Security, Resilience, Observability and Operations](manuscript/part-05-bian-case-study/52-bian-governance.md)
-- [53. Legacy Modernisation, Data Migration and Transition Architecture](manuscript/part-05-bian-case-study/53-bian-success-measures.md)
-- [54. Governance, Ownership and the Architecture Repository](manuscript/part-05-bian-case-study/54-bian-common-mistakes.md)
-- [55. Measures, Quality Gates and the Full-Bank Coverage Audit](manuscript/part-05-bian-case-study/55-bian-review-checklist.md)
-- [56. Integrated End-to-End Scenarios and Practitioner Reference](manuscript/part-05-bian-case-study/56-bian-quick-reference.md)
+- [31. BIAN Essentials and the Case-Study Method](manuscript/part-05-bian-case-study/31-bian-essentials.md)
+- [32. How a Full-Service Bank Works](manuscript/part-05-bian-case-study/32-how-a-bank-works.md)
+- [33. Enterprise Business Architecture of Horizon Bank](manuscript/part-05-bian-case-study/33-enterprise-business-architecture.md)
+- [34. Full Bank Application and Integration Landscape](manuscript/part-05-bian-case-study/34-application-integration-landscape.md)
+- [35. Enterprise Information and Data Architecture](manuscript/part-05-bian-case-study/35-information-data-architecture.md)
+- [36. Technology, Security, Resilience and Operating Architecture](manuscript/part-05-bian-case-study/36-technology-security-resilience.md)
+- [37. Customer, Party, CRM, Sales, Onboarding, KYC and Customer Servicing](manuscript/part-05-bian-case-study/37-customer-party-onboarding.md)
+- [38. Deposits, Accounts, Term Deposits, Interest, Fees, Statements and Correspondence](manuscript/part-05-bian-case-study/38-deposits-accounts.md)
+- [39. Lending and Credit: Consumer, Mortgage, SME and Corporate](manuscript/part-05-bian-case-study/39-lending-credit.md)
+- [40. Collateral, Limits, Exposure, Collections, Recovery and the Credit-Risk Lifecycle](manuscript/part-05-bian-case-study/40-collateral-limits-recovery.md)
+- [41. Payments, Clearing, Settlement, Correspondent Banking and Foreign Exchange](manuscript/part-05-bian-case-study/41-payments.md)
+- [42. Cards and Merchant Acquiring](manuscript/part-05-bian-case-study/42-cards-acquiring.md)
+- [43. Corporate Banking, Cash Management and Trade Finance](manuscript/part-05-bian-case-study/43-corporate-cash-trade.md)
+- [44. Wealth, Investments, Securities, Custody and Asset Servicing](manuscript/part-05-bian-case-study/44-wealth-securities-custody.md)
+- [45. Treasury, Markets, Funding, Liquidity, ALM and Capital](manuscript/part-05-bian-case-study/45-treasury-markets-alm.md)
+- [46. Finance, Accounting, General Ledger, Reconciliation, Tax and Reporting](manuscript/part-05-bian-case-study/46-finance-accounting-gl.md)
+- [47. Risk, Compliance, Financial Crime, Fraud, Audit and Legal](manuscript/part-05-bian-case-study/47-risk-compliance-financial-crime.md)
+- [48. Channels, Communications, Documents, Workflow, Case Management and Shared Services](manuscript/part-05-bian-case-study/48-channels-workflow-shared-services.md)
+- [49. BIAN Mapping Method and Full-Stack Traceability](manuscript/part-05-bian-case-study/49-bian-mapping-method.md)
+- [50. BIAN-Aligned Application, Software-Service and Team Boundaries](manuscript/part-05-bian-case-study/50-application-service-team-boundaries.md)
+- [51. APIs, Events, Commands, Batch, Files, Workflow and External Networks](manuscript/part-05-bian-case-study/51-apis-events-batch-files.md)
+- [52. Deployment, Security, Resilience, Observability and Operations](manuscript/part-05-bian-case-study/52-deployment-security-resilience-ops.md)
+- [53. Legacy Modernisation, Data Migration and Transition Architecture](manuscript/part-05-bian-case-study/53-legacy-modernisation.md)
+- [54. Governance, Ownership and the Architecture Repository](manuscript/part-05-bian-case-study/54-governance-ownership-repository.md)
+- [55. Measures, Quality Gates and the Full-Bank Coverage Audit](manuscript/part-05-bian-case-study/55-measures-quality-gates.md)
+- [56. Integrated End-to-End Scenarios and Practitioner Reference](manuscript/part-05-bian-case-study/56-integrated-scenarios-reference.md)
 
 ## Part VI: Practical Architecture Reference Guide
 
@@ -1034,7 +1034,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 31. BIAN Essentials and the Case-Study Method
 
-- Manuscript file: `manuscript/part-05-bian-case-study/31-introduction-to-bian.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/31-bian-essentials.md`
 - Scope: Introduce the Banking Industry Architecture Network (BIAN) concepts needed in Part V and explain how Horizon Bank will combine them with business, application, data and technology models.
 - Subsections:
   - Chapter purpose
@@ -1068,7 +1068,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 32. How a Full-Service Bank Works
 
-- Manuscript file: `manuscript/part-05-bian-case-study/32-bian-and-modelling-techniques.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/32-how-a-bank-works.md`
 - Scope: Give readers the commercial and operational foundation needed to understand the architecture of Horizon Bank.
 - Subsections:
   - Chapter purpose
@@ -1102,7 +1102,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 33. Enterprise Business Architecture of Horizon Bank
 
-- Manuscript file: `manuscript/part-05-bian-case-study/33-full-banking-operating-model.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/33-enterprise-business-architecture.md`
 - Scope: Establish the governed business architecture baseline that later domain chapters will refine. The Banking Industry Architecture Network (BIAN) provides the industry reference used for qualified mappings in this chapter.- Subsections:
   - Chapter purpose
   - Reader outcomes
@@ -1134,7 +1134,7 @@ The subsection structure below records the approved 63-chapter plan currently re
   - Drafting notes
 #### 34. Full Bank Application and Integration Landscape
 
-- Manuscript file: `manuscript/part-05-bian-case-study/34-bank-business-process-architecture.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/34-application-integration-landscape.md`
 - Scope: Present the complete governed application taxonomy for Horizon Bank and explain how enterprise and domain views connect. The landscape is a logical model of responsibilities and exchanges, not a vendor inventory or deployment diagram.
 - Subsections:
   - Chapter purpose
@@ -1167,7 +1167,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 35. Enterprise Information and Data Architecture
 
-- Manuscript file: `manuscript/part-05-bian-case-study/35-bank-value-streams.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/35-information-data-architecture.md`
 - Scope: Establish Horizon Bank's bank-wide information concepts, authority decisions and data movement before the domain chapters add detail. The chapter connects operational facts to accounting, reconciliation, risk, analytics and reporting without treating one data platform as authoritative for everything.
 - Subsections:
   - Chapter purpose
@@ -1202,7 +1202,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 36. Technology, Security, Resilience and Operating Architecture
 
-- Manuscript file: `manuscript/part-05-bian-case-study/36-bian-business-scenarios.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/36-technology-security-resilience.md`
 - Scope: Explain how Horizon Bank's application and information estate runs securely, reliably and accountably across hybrid technology and third-party services. The chapter starts with critical operations and traces the technology, identity, control, observability, recovery and operating responsibilities needed to sustain them.
 - Subsections:
   - Chapter purpose
@@ -1240,7 +1240,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 37. Customer, Party, CRM, Sales, Onboarding, KYC and Customer Servicing
 
-- Manuscript file: `manuscript/part-05-bian-case-study/37-customer-onboarding-scenario.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/37-customer-party-onboarding.md`
 - Scope: Explain how a full-service bank establishes and maintains a governed relationship with a person or organisation. The chapter connects customer journeys to party identity, customer relationship management (CRM), sales, onboarding, Know Your Customer (KYC), customer due diligence, servicing, information authority, applications, controls and operations.
 - Subsections:
   - Chapter purpose
@@ -1274,7 +1274,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 38. Deposits, Accounts, Term Deposits, Interest, Fees, Statements and Correspondence
 
-- Manuscript file: `manuscript/part-05-bian-case-study/38-current-account-opening-scenario.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/38-deposits-accounts.md`
 - Scope: Explain the complete non-credit deposit and account lifecycle, from product selection and agreement creation through funding, balance servicing, interest, fees, statements, maturity and closure. The chapter shows how a bank keeps the customer agreement, operational account record and financial books consistent.
 - Subsections:
   - Chapter purpose
@@ -1309,7 +1309,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 39. Lending and Credit: Consumer, Mortgage, SME and Corporate
 
-- Manuscript file: `manuscript/part-05-bian-case-study/39-cross-border-payment-scenario.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/39-lending-credit.md`
 - Scope: Explain the lending domain from financing need through application, assessment, decision, contracting, disbursement and servicing. The chapter compares consumer, mortgage, small and medium-sized enterprise (SME), and corporate credit while preserving one governed credit lifecycle.
 - Subsections:
   - Chapter purpose
@@ -1344,7 +1344,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 40. Collateral, Limits, Exposure, Collections, Recovery and the Credit-Risk Lifecycle
 
-- Manuscript file: `manuscript/part-05-bian-case-study/40-consumer-loan-origination-scenario.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/40-collateral-limits-recovery.md`
 - Scope: Complete the credit architecture begun in Chapter 39. This chapter follows approved credit through limit use, collateral, exposure monitoring, delinquency, collections, restructuring, recovery, impairment-related events, write-off and closure.
 - Subsections:
   - Chapter purpose
@@ -1379,7 +1379,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 41. Payments, Clearing, Settlement, Correspondent Banking and Foreign Exchange
 
-- Manuscript file: `manuscript/part-05-bian-case-study/41-card-fraud-investigation-scenario.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/41-payments.md`
 - Scope: A payment is not complete merely because a customer has pressed **Send**. The bank must accept an instruction, establish authority, control financial-crime risk, route the instruction, exchange it with other institutions, settle the resulting obligation, post the financial outcome and resolve exceptions. This chapter shows how to model those responsibilities without hiding them inside one box called `Payments`. The central architecture question is: **which business and application responsibility owns each state of a payment, and what evidence proves that money and status remain consistent?** Horizon Bank is fictional. Its catalogue is an author model, not a statement about a particular country's payment schemes or settlement law.
 - Subsections:
   - Chapter purpose
@@ -1410,7 +1410,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 42. Cards and Merchant Acquiring
 
-- Manuscript file: `manuscript/part-05-bian-case-study/42-corporate-cash-management-scenario.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/42-cards-acquiring.md`
 - Scope: A card purchase joins two customer relationships. An issuer serves the cardholder, while an acquirer serves the merchant. Between them, processing and network responsibilities carry authorisation, clearing, settlement and dispute information. This chapter shows how to model those responsibilities without treating `Cards` as one product or one application. The central architecture question is: **who owns the cardholder, merchant, transaction and financial states from credential issuance to final settlement and dispute resolution?** The Horizon Bank catalogue is a fictional author model. Card-network participation, licences, rules and deadlines remain unverified.
 - Subsections:
   - Chapter purpose
@@ -1441,7 +1441,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 43. Corporate Banking, Cash Management and Trade Finance
 
-- Manuscript file: `manuscript/part-05-bian-case-study/43-mapping-bian-to-applications.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/43-corporate-cash-trade.md`
 - Scope: Corporate banking is not retail banking with larger balances. A corporate customer can contain many legal entities, accounts, authorised users, approval mandates, cash structures and cross-border obligations. Trade finance adds instruments, documents, contingent exposure and claims. This chapter explains how those responsibilities connect without treating trade finance as deposit acquisition. The central architecture question is: **how does the bank preserve corporate authority, liquidity visibility and trade obligations across organisations, applications and external parties?** Horizon Bank is fictional. Its cash structures and trade lifecycle are an author model, not legal, tax or documentary-credit advice.
 - Subsections:
   - Chapter purpose
@@ -1472,7 +1472,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 44. Wealth, Investments, Securities, Custody and Asset Servicing
 
-- Manuscript file: `manuscript/part-05-bian-case-study/44-bian-aligned-software-services.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/44-wealth-securities-custody.md`
 - Scope: An investment journey does not end when an order is executed. The bank must preserve the client mandate, suitability evidence, order and allocation, settlement obligation, custody holding, income and corporate-action outcome. This chapter separates those responsibilities so that a portfolio view cannot be mistaken for the authoritative securities position. The central architecture question is: **which responsibility owns each client, order, position and entitlement state from advice through safekeeping and asset servicing?** Horizon Bank is fictional. Jurisdictional advice duties, client-asset rules, market memberships and custody chains remain explicit assumptions.
 - Subsections:
   - Chapter purpose
@@ -1504,7 +1504,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 45. Treasury, Markets, Funding, Liquidity, ALM and Capital
 
-- Manuscript file: `manuscript/part-05-bian-case-study/45-bian-semantic-apis.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/45-treasury-markets-alm.md`
 - Scope: Show how to model the part of a full-service bank that manages funding, liquidity, market positions, balance-sheet structure and capital. The chapter separates business decisions from transaction execution, independent risk oversight, accounting and settlement, then traces those responsibilities through Horizon Bank's governed catalogues.
 - Subsections:
   - Chapter purpose
@@ -1533,7 +1533,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 46. Finance, Accounting, General Ledger, Reconciliation, Tax and Reporting
 
-- Manuscript file: `manuscript/part-05-bian-case-study/46-bian-events.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/46-finance-accounting-gl.md`
 - Scope: Explain how a full-service bank turns product and transaction activity into controlled accounting records, reconciled books, tax positions and approved reports. The chapter makes the boundaries between business events, accounting events, subledgers, the General Ledger and reporting datasets explicit.
 - Subsections:
   - Chapter purpose
@@ -1564,7 +1564,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 47. Risk, Compliance, Financial Crime, Fraud, Audit and Legal
 
-- Manuscript file: `manuscript/part-05-bian-case-study/47-bian-data-architecture.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/47-risk-compliance-financial-crime.md`
 - Scope: Show how to model oversight, control, investigation, assurance and legal responsibilities without collapsing them into one `risk system`. The chapter separates enterprise risk, compliance, financial crime, fraud, internal audit and legal work and traces their different authorities through Horizon Bank.
 - Subsections:
   - Chapter purpose
@@ -1598,7 +1598,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 48. Channels, Communications, Documents, Workflow, Case Management and Shared Services
 
-- Manuscript file: `manuscript/part-05-bian-case-study/48-bian-security-control-architecture.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/48-channels-workflow-shared-services.md`
 - Scope: Explain the shared capabilities through which customers and colleagues interact with a full-service bank. The chapter separates channels, identity, entitlement, communications, documents, workflow, rules and case management, then shows how they support product domains without taking over product authority.
 - Subsections:
   - Chapter purpose
@@ -1634,7 +1634,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 49. BIAN Mapping Method and Full-Stack Traceability
 
-- Manuscript file: `manuscript/part-05-bian-case-study/49-bian-deployment-operations.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/49-bian-mapping-method.md`
 - Scope: Explain how to map Horizon Bank responsibilities to the Banking Industry Architecture Network (BIAN) without turning a reference architecture into an implementation blueprint. The method connects a versioned BIAN candidate to business outcome, process, organisation, application, information, integration, accounting, control, resilience and operational evidence.
 - Subsections:
   - Chapter purpose
@@ -1660,7 +1660,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 50. BIAN-Aligned Application, Software-Service and Team Boundaries
 
-- Manuscript file: `manuscript/part-05-bian-case-study/50-legacy-to-bian-migration.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/50-application-service-team-boundaries.md`
 - Scope: Explain how Horizon Bank turns business and Banking Industry Architecture Network (BIAN) responsibilities into defensible application, software-service, deployment and team boundaries. The chapter keeps these boundaries separate, then shows how they can be aligned without assuming a one-to-one relationship.
 - Subsections:
   - Chapter purpose
@@ -1691,7 +1691,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 51. APIs, Events, Commands, Batch, Files, Workflow and External Networks
 
-- Manuscript file: `manuscript/part-05-bian-case-study/51-bian-adoption-roadmap.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/51-apis-events-batch-files.md`
 - Scope: Explain how Horizon Bank selects and governs interaction styles across a full-service-bank estate. The chapter distinguishes synchronous Application Programming Interfaces (APIs), commands, events, messages, batch, files, workflow hand-offs and external-network exchanges, then connects each style to semantics, security, failure, reconciliation and operations.
 - Subsections:
   - Chapter purpose
@@ -1725,7 +1725,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 52. Deployment, Security, Resilience, Observability and Operations
 
-- Manuscript file: `manuscript/part-05-bian-case-study/52-bian-governance.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/52-deployment-security-resilience-ops.md`
 - Scope: Explain how Horizon Bank turns logical applications and interfaces into an operable architecture. The chapter connects deployment, identity, security, resilience, observability, incident response, recovery and service ownership without claiming unsupported physical products or numerical objectives.
 - Subsections:
   - Chapter purpose
@@ -1762,7 +1762,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 53. Legacy Modernisation, Data Migration and Transition Architecture
 
-- Manuscript file: `manuscript/part-05-bian-case-study/53-bian-success-measures.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/53-legacy-modernisation.md`
 - Scope: Modernisation is the controlled movement of business responsibilities, data and operations from one architecture state to another. It is not a mass renaming of old systems and it is rarely a single cutover. This chapter answers: **How can a bank change a live estate without losing financial integrity, customer service, control evidence or a credible route back?** It provides a practical transition method for Horizon Bank, using its governed catalogues as an author model rather than claiming one universal migration sequence.
 - Subsections:
   - Chapter purpose
@@ -1789,7 +1789,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 54. Governance, Ownership and the Architecture Repository
 
-- Manuscript file: `manuscript/part-05-bian-case-study/54-bian-common-mistakes.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/54-governance-ownership-repository.md`
 - Scope: Architecture governance makes design information usable for decisions. It assigns authority, records evidence, controls change and makes exceptions visible. A repository supports that work, but a folder or modelling tool cannot govern itself. This chapter answers: **Who is accountable for the full-bank architecture model, how do records change, and what makes the repository trustworthy?** It applies those questions to Horizon Bank's controlled catalogues.
 - Subsections:
   - Chapter purpose
@@ -1818,7 +1818,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 55. Measures, Quality Gates and the Full-Bank Coverage Audit
 
-- Manuscript file: `manuscript/part-05-bian-case-study/55-bian-review-checklist.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/55-measures-quality-gates.md`
 - Scope: Measures make architecture claims testable. Quality gates stop work from advancing when essential evidence is absent. A coverage audit asks whether the bank model connects every required viewpoint, not whether the repository contains many files. This chapter answers: **How can reviewers test that Horizon Bank's full-bank architecture is complete enough, internally consistent and useful for a decision?** It defines a reproducible audit method without inventing performance targets or claiming that an unresolved record is complete.
 - Subsections:
   - Chapter purpose
@@ -1844,7 +1844,7 @@ The subsection structure below records the approved 63-chapter plan currently re
 
 #### 56. Integrated End-to-End Scenarios and Practitioner Reference
 
-- Manuscript file: `manuscript/part-05-bian-case-study/56-bian-quick-reference.md`
+- Manuscript file: `manuscript/part-05-bian-case-study/56-integrated-scenarios-reference.md`
 - Scope: An end-to-end scenario connects a business trigger to an observable outcome across responsibilities, applications, information, interfaces, financial consequences, controls and operations. It prevents each specialist view from appearing complete while the customer or bank outcome falls through the gaps. This final Part V chapter answers: **How does a practitioner assemble and review the minimum coherent model set for a full banking scenario?** It consolidates the Horizon Bank method, worked traces and reusable templates. It is not a substitute for the governed catalogues or for the technique guidance in earlier chapters.
 - Subsections:
   - Chapter purpose

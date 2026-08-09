@@ -9,51 +9,9 @@ last_updated: "2026-07-03"
 
 # 13. Other Useful Modelling Approaches
 
-## Chapter purpose
+*Assumes Chapter 2.*
 
-Introduce specialised modelling approaches that complement the main notations covered earlier in Part II. The chapter helps readers recognise when a focused technique is useful, when a simpler diagram is enough, and when a model should be treated as a conversation aid rather than a formal standard.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain SysML, capability maps, value streams, application landscapes, integration landscapes, roadmaps, heat maps, Wardley maps and Architecture Decision Records (ADRs) in plain language.
-- Identify the architecture question each approach answers.
-- Select an appropriate specialised model for a realistic situation.
-- Distinguish formal standards from practitioner techniques and local conventions.
-- Recognise common misuse and review each model critically.
-- Apply the approaches to the Simple Online Store and Horizon Bank examples.
-
-## Prerequisites and dependencies
-
-Read Chapters 2 and 3 first. Beyond that, this chapter is deliberately samplable: each approach stands on its own, and you can jump to the one you need. C4, ArchiMate, domain and event modelling and security modelling each get a fuller treatment elsewhere in Part II, and this chapter points to those rather than repeating them.
-
-## Required models and artefacts
-
-- FIG-13-01: Online Store SysML-style Requirement Traceability View (PlantUML source), SVG export and PNG preview created for review.
-- FIG-13-02: Horizon Bank Customer Onboarding Value Stream (Draw.io source), SVG export and PNG preview created for review.
-- FIG-13-03: Horizon Bank Application Landscape Map (Draw.io source), SVG export and PNG preview created for review.
-- FIG-13-04: Horizon Bank Platform Evolution Roadmap (Draw.io source), SVG export and PNG preview created for review.
-- FIG-13-05: Horizon Bank Capability Heat Map (Draw.io source), SVG export and PNG preview created for review.
-- FIG-13-06: Horizon Bank Payment Modernisation Wardley Map (Draw.io source), SVG export and PNG preview created for review.
-
-## Worked examples
-
-- Simple Online Store requirement traceability for checkout security and order fulfilment.
-- Horizon Bank customer onboarding value stream.
-- Horizon Bank application and integration landscape.
-- Horizon Bank platform evolution roadmap and capability heat map.
-- Horizon Bank payment modernisation Wardley map.
-
-## Source requirements
-
-- `[OMG-SYSML-2.0]` supports current SysML version, purpose and systems-modelling scope.
-- `[OPEN-GROUP-ARCHIMATE-4]` supports formal enterprise architecture concepts used when explaining capabilities, value streams, implementation and migration views.
-- `[OPEN-GROUP-BIZARCH-GUIDES-2022]` supports public official guide metadata for business capability and value-stream modelling.
-- `[C4-OFFICIAL]` supports system landscape framing where the landscape concern is software-system relationships.
-- `[WARDLEY-MAPS-OFFICIAL-2026]` supports Wardley map provenance, purpose and licence notes.
-- `[NYGARD-ADR-2011]` supports lightweight ADR practice and decision-log structure.
-- `[AUTHOR-HEAT-MAP-CONVENTIONS-2026]` records the local Chapter 13 heat-map scoring and legend convention.
+This chapter introduces specialised modelling approaches that complement the main notations covered earlier in Part II. The chapter helps readers recognise when a focused technique is useful, when a simpler diagram is enough, and when a model should be treated as a conversation aid rather than a formal standard.
 
 ## Why this chapter exists
 
@@ -369,6 +327,11 @@ The eighth mistake is deleting superseded decisions. A replaced decision is ofte
 | Wardley map | What strategic options follow from user need and evolution? | Strategy and situational awareness | Treating assumptions as objective facts |
 | ADR | Why was this decision made? | Rationale, governance and future review | Recording every minor preference |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a technique you tried once, that worked, and that you have never needed since.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Specialised models are useful when they answer a focused question better than the main notations.
@@ -413,18 +376,12 @@ Suggested answer:
 - [ ] The simple and banking examples are consistent with repository example files.
 - [ ] Comparisons do not imply that one notation is universally superior.
 - [ ] Common mistakes are concrete and actionable.
-- [ ] Required source notes and diagram specifications are registered.
-- [ ] Diagram sources and SVG/PNG exports exist for `FIG-13-01` through `FIG-13-06`, produced only after author approval of the specifications, and the figures remain in `Review` pending author and page-layout review.
-- [ ] Terminology, link and word-count checks pass.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/other-modelling/`, with related notes under `research/archimate/` and `research/c4/`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md), is the intended publication location for the final source-key index once the appendix is completed.
 
 - `[OMG-SYSML-2.0]`: Object Management Group, SysML, version 2.0.
 - `[OPEN-GROUP-ARCHIMATE-4]`: The Open Group, ArchiMate 4 Specification.
 - `[OPEN-GROUP-BIZARCH-GUIDES-2022]`: The Open Group, TOGAF Series Guides for Business Capabilities and Value Streams.
-- `[AUTHOR-HEAT-MAP-CONVENTIONS-2026]`: Repository-local Chapter 13 heat-map scoring and legend convention.
 - `[C4-OFFICIAL]`: Official C4 model documentation.
 - `[WARDLEY-MAPS-OFFICIAL-2026]`: Simon Wardley / SWARDLEYMAPS LTD, official Wardley Maps site and book resources.
 - `[NYGARD-ADR-2011]`: Michael Nygard, Documenting Architecture Decisions.

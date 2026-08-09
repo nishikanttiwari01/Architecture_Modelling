@@ -9,25 +9,11 @@ last_updated: "2026-07-20"
 
 # 39. Lending and Credit: Consumer, Mortgage, SME and Corporate
 
-## Chapter purpose
+*Assumes Chapters 9, 33, 37 and 38.*
 
-Explain the lending domain from financing need through application, assessment, decision, contracting, disbursement and servicing. The chapter compares consumer, mortgage, small and medium-sized enterprise (SME), and corporate credit while preserving one governed credit lifecycle.
+This chapter explains the lending domain from financing need through application, assessment, decision, contracting, disbursement and servicing. The chapter compares consumer, mortgage, small and medium-sized enterprise (SME), and corporate credit while preserving one governed credit lifecycle.
 
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- distinguish a credit application, decision, offer, facility, loan and exposure;
-- identify what is common across lending and what differs by product and segment;
-- allocate origination, decisioning, servicing, accounting and external-information responsibilities;
-- trace a lending outcome through interfaces, data authority, controls, reconciliation and resilience;
-- explain how lending relates to, but remains distinct from, collateral, limits, collections and recovery.
-
-## Prerequisites and dependencies
-
-Chapter 37 supplies the customer and party foundation, and Chapter 38 supplies the account and servicing pattern that lending reuses. The enterprise baseline in Chapters 33 to 36 remains the reference. Credit is the first domain where a decision, rather than a transaction, is the thing being modelled, so Chapter 9 on decision modelling is worth revisiting.
-
-## Required models and artefacts
+## The governed thread for this chapter
 
 The governing thread is `HB-DOM-040 Lending and Credit`, `HB-CAP-040 Lending and Credit Management`, `HB-PRD-04 Credit`, `HB-VS-05 Provide and Manage Credit` and `HB-PROC-03 Originate and Manage Credit`. This chapter concentrates on `HB-DOM-041 Credit Origination and Decisioning`, `HB-DOM-042 Credit Agreements and Servicing`, `HB-CAP-041 Credit Origination`, `HB-CAP-042 Credit Assessment and Decisioning`, `HB-CAP-043 Credit Agreement and Facility Management` and `HB-CAP-044 Loan Servicing`.
 
@@ -35,13 +21,9 @@ Chapter 40 develops `HB-DOM-043 Limits, Collateral and Exposure`, `HB-DOM-044 Co
 
 The organisational trace separates portfolio and control responsibilities. `HB-ORG-08 Retail Banking` owns retail lending outcomes, while `HB-ORG-09 Business and Corporate Banking` owns SME and corporate relationship outcomes. `HB-ORG-29 Credit, Collateral and Recovery Operations` performs fulfilment and servicing work. `HB-ORG-110 Chief Credit Officer Role` holds accountability for credit policy, authorities and origination standards, and `HB-ORG-12 Finance, Accounting, Tax and Reporting` owns the resulting books and financial controls.
 
-No new diagram source is produced. Candidate process, decision, state, information and interaction views are expressed in text pending the normal specification approval.
-
-## Worked examples
+## Governed scenario traces
 
 The main scenario follows a retail customer applying for an unsecured instalment loan. Comparison sections show how the same architecture must support a property-backed mortgage and an SME or corporate facility without forcing every case through one identical workflow.
-
-### Governed scenario traces
 
 Two catalogue scenarios anchor the comparison:
 
@@ -52,15 +34,11 @@ Two catalogue scenarios anchor the comparison:
 
 The fields show responsibility and evidence traceability, not one synchronous call chain. The first trace branches between consumer and mortgage origination. The second continues beyond approval into facility booking, utilisation and exposure monitoring.
 
-## Source requirements
+## What the cited standards do not settle
 
 The Basel Committee on Banking Supervision's 2025 principles describe credit-risk management across the risk environment, credit granting, administration, measurement and monitoring, and controls. This supports the chapter's lifecycle view but does not prescribe Horizon Bank's applications. [BCBS-CREDIT-RISK-PRINCIPLES-2025]
 
 The International Financial Reporting Standards (IFRS) 9 source supports the distinction between contractual financial assets and expected credit loss accounting where the standard applies. Horizon Bank's detailed accounting policy remains a legal-entity decision. [IFRS-9-2026]
-
-## Planned chapter structure
-
-The chapter starts with common lending concepts, compares portfolio types, then follows origination into servicing, accounting, operation and transition.
 
 ## Lending is a lifecycle, not a decision API
 
@@ -286,18 +264,14 @@ Moving decisions to a shared engine without improving source data, authority or 
 - Publishing an accounting event without idempotency or correction semantics.
 - Mapping BIAN Service Domains directly to applications, databases or teams.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a credit decision the model could explain and the customer could not.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Lending architecture connects a financing request to an authorised, documented, booked and serviced exposure. Product-specific origination can vary, while common party, decision, servicing, accounting and exposure semantics maintain coherence. The credit lifecycle continues into monitoring, collections and resolution, developed in Chapter 40.
-
-## Completion checklist
-
-- [x] Consumer, mortgage, SME and corporate differences are explicit.
-- [x] Application, decision, offer, facility, loan and exposure are distinguished.
-- [x] Origination, decisioning, servicing and accounting responsibilities use governed IDs.
-- [x] Interfaces, authority, controls, reconciliations and resilience are traced.
-- [x] Accounting and prudential concepts are not conflated.
-- [x] BIAN remains a candidate reference mapping.
 
 ## Key takeaways
 
@@ -316,7 +290,6 @@ A strong answer shows shared semantics and different workflow, identifies decisi
 
 ## Review checklist
 
-- [ ] Does the model cover the complete credit lifecycle rather than only approval?
 - [ ] Are product, segment and legal-entity variations stated?
 - [ ] Are decision, offer, agreement, facility, loan and exposure separate?
 - [ ] Are external data provenance and permitted use explicit?
@@ -330,8 +303,3 @@ A strong answer shows shared semantics and different workflow, identifies decisi
 - [BCBS-CREDIT-RISK-PRINCIPLES-2025](../../research/banking/part-v-37-40/bcbs-credit-risk-principles-2025.md)
 - [IFRS-9-2026](../../research/banking/part-v-37-40/ifrs-9-financial-instruments-2026.md)
 - [BIAN-SERVICE-LANDSCAPE-14](../../research/bian/bian-service-landscape-14.0.md)
-
-## Drafting notes
-
-- Exact BIAN 14.0 credit mappings remain pending in `HB-BIAN-03`.
-- Product-level policy, model, accounting and jurisdiction rules require governed expansion.

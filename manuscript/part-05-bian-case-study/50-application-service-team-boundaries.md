@@ -9,41 +9,9 @@ last_updated: "2026-07-20"
 
 # 50. BIAN-Aligned Application, Software-Service and Team Boundaries
 
-## Chapter purpose
+*Assumes Chapters 16, 34 and 49.*
 
-Explain how Horizon Bank turns business and Banking Industry Architecture Network (BIAN) responsibilities into defensible application, software-service, deployment and team boundaries. The chapter keeps these boundaries separate, then shows how they can be aligned without assuming a one-to-one relationship.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish a BIAN Service Domain, logical application, software service, deployment unit and team;
-- use business lifecycle, information authority, consistency, security, scale, change and operational factors to propose boundaries;
-- recognise valid one-to-many and many-to-one mappings;
-- assign business, product, data, control, application-service and operational accountability without inventing one universal owner;
-- assess a proposed service split against end-to-end behaviour and failure; and
-- avoid a distributed monolith disguised as BIAN alignment.
-
-## Prerequisites and dependencies
-
-Chapter 49 establishes how a candidate BIAN mapping is evidenced, and this chapter depends on that discipline rather than on its conclusions. Chapter 16 supplies the software-structure vocabulary. The distinction this chapter turns on, between a logical application, a deployable service and a team, is introduced in Chapter 34 and is worth revisiting.
-
-## Required models and artefacts
-
-- Governed domain, capability, process and organisation catalogues
-- `examples/horizon-bank/applications.md`
-- `examples/horizon-bank/interfaces.md`
-- Data-domain and system-of-record catalogues
-- Control, critical-operation and technology/resilience catalogues
-- A boundary decision record with alternatives and consequences
-
-## Worked examples
-
-- Payment initiation, orchestration, clearing, settlement and investigation across `HB-APP-033` to `HB-APP-039`
-
-## Source requirements
-
-BIAN concepts use official BIAN sources. The Horizon Bank logical estate and all proposed implementation choices are fictional author models. BIAN material can inform responsibility boundaries, but it does not establish the bank's physical application, service, database, deployment or team structure [BIAN-14-MAPPING-PV49-52].
+This chapter explains how Horizon Bank turns business and Banking Industry Architecture Network (BIAN) responsibilities into defensible application, software-service, deployment and team boundaries. The chapter keeps these boundaries separate, then shows how they can be aligned without assuming a one-to-one relationship.
 
 ## The question this architecture answers
 
@@ -257,6 +225,11 @@ Establish contracts, authority, telemetry and ownership before increasing deploy
 - Optimising for independent deployment without independent recovery.
 - Drawing a target decomposition without a coexistence and reconciliation plan.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a service boundary drawn around a team rather than a responsibility.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 BIAN alignment begins with banking responsibility, but implementation boundaries require additional decisions. Horizon Bank separates logical applications where lifecycle, authority and operations differ, then evaluates software-service, deployment and team boundaries using consistency, security, change, scale, resilience and ownership evidence. The payment example demonstrates a many-to-many architecture: several applications support an end-to-end outcome, one application may contain several services, and accountability crosses business and technology roles.
@@ -297,7 +270,3 @@ A strong answer considers instrument issuance, amendments, document examination,
 ## References and source notes
 
 - [BIAN-14-MAPPING-PV49-52]
-
-## Deferred work
-
-No diagram source is created in this pass. Horizon Bank has no governed software-service, deployment-unit or delivery-team catalogue yet. Physical product modules, service contracts, database boundaries, runtime topology, team missions and quantitative workload evidence remain explicit gaps for later design and governance.

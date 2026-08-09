@@ -28,10 +28,3 @@ status: "Planned"
 ## Cross-notation mapping
 
 > Build this quick-reference section after the corresponding main chapter is stable.
-
-## Completion checklist
-
-- [ ] Fits its intended quick-reference format.
-- [ ] Uses terminology consistent with the main manuscript.
-- [ ] Cross-references the relevant chapters.
-- [ ] Has been reviewed for accuracy and readability.

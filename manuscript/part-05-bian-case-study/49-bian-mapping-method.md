@@ -9,43 +9,9 @@ last_updated: "2026-07-20"
 
 # 49. BIAN Mapping Method and Full-Stack Traceability
 
-## Chapter purpose
+*Assumes Chapters 31, 33, 34 and 37.*
 
-Explain how to map Horizon Bank responsibilities to the Banking Industry Architecture Network (BIAN) without turning a reference architecture into an implementation blueprint. The method connects a versioned BIAN candidate to business outcome, process, organisation, application, information, integration, accounting, control, resilience and operational evidence.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish semantic alignment from name matching;
-- assess a candidate against the purpose, lifecycle and information of a BIAN Service Domain;
-- record source, confidence and verification status separately;
-- trace a mapping through the complete Horizon Bank architecture;
-- recognise when one responsibility needs several BIAN candidates or when one candidate spans several implementations; and
-- review a mapping without assuming that a Service Domain is an application, microservice, database or team.
-
-## Prerequisites and dependencies
-
-- Chapter 31: BIAN Essentials and the Case-Study Method
-- Chapter 33: Enterprise Business Architecture of Horizon Bank
-- Chapters 34 to 36: application, information, technology and operating foundations
-- Chapters 37 to 48: governed banking-domain responsibilities
-
-## Required models and artefacts
-
-- `examples/horizon-bank/bian-mapping-register.md`
-- The governed Horizon Bank business, application, information and operating catalogues
-- `examples/horizon-bank/scenario-catalogue.md`
-- `examples/horizon-bank/coverage-matrix.csv`
-- A versioned evidence record for each exact BIAN object assessed
-
-## Worked examples
-
-- `HB-SCN-02 Execute Cross-Border Payment` and candidate `HB-BIAN-02 Payment Responsibility Candidate`
-
-## Source requirements
-
-BIAN concepts and versions use official BIAN sources. Horizon Bank mappings are fictional author models. An exact Service Domain name, operation or relationship is not treated as verified unless the BIAN 14.0 artefact has been inspected and the evidence recorded [BIAN-14-MAPPING-PV49-52].
+This chapter explains how to map Horizon Bank responsibilities to the Banking Industry Architecture Network (BIAN) without turning a reference architecture into an implementation blueprint. The method connects a versioned BIAN candidate to business outcome, process, organisation, application, information, integration, accounting, control, resilience and operational evidence.
 
 ## The question this method answers
 
@@ -206,6 +172,11 @@ Do not use the method to bypass process discovery, product policy, data ownershi
 - Copying a mapping from an older BIAN release without review.
 - Hiding an unresolved relationship behind an empty field rather than an explicit gap.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: the first BIAN mapping that did not fit.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 A defensible BIAN mapping starts with a governed bank responsibility and a stated decision. It compares meaning against a versioned BIAN artefact, records source, confidence and verification separately, and connects the result to the complete business and technology stack. The cross-border payment example shows why a candidate can involve many capabilities, applications, data authorities, interfaces, controls and operational dependencies. BIAN supplies a semantic reference. Horizon Bank remains responsible for its implementation choices.
@@ -246,7 +217,3 @@ A strong answer starts with `HB-DOM-040`, `HB-CAP-040`, `HB-PROC-03`, `HB-PRD-06
 ## References and source notes
 
 - [BIAN-14-MAPPING-PV49-52]
-
-## Deferred work
-
-No diagram source is created in this pass. The mapping register now contains controlled confidence and verification fields. For `HB-BIAN-01` to `HB-BIAN-04`, those fields remain `Pending` and `Unverified`; exact BIAN 14.0 object identifiers, mapping evidence and review decisions are still required before any candidate can advance through formal review.

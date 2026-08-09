@@ -9,38 +9,9 @@ last_updated: "2026-07-20"
 
 # 48. Channels, Communications, Documents, Workflow, Case Management and Shared Services
 
-## Chapter purpose
+*Assumes Chapters 34 and 37.*
 
-Explain the shared capabilities through which customers and colleagues interact with a full-service bank. The chapter separates channels, identity, entitlement, communications, documents, workflow, rules and case management, then shows how they support product domains without taking over product authority.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish a channel from the product applications and records it exposes;
-- separate customer identity, employee identity, consent, mandates and transaction authorisation;
-- distinguish communications, documents, workflow, rules and cases by lifecycle and authority;
-- decide when a shared platform is suitable and when a specialist application should remain separate;
-- trace a complaint from channel intake through evidence, decision, communication and recovery; and
-- review security, accessibility, privacy and resilience across shared services.
-
-## Prerequisites and dependencies
-
-Channels and shared services touch every domain, so read this after any two of the domain chapters rather than before them. Chapter 34 supplies the application landscape and Chapter 37 supplies the party foundation. The recurring theme, that a shared capability must not quietly acquire domain authority, is easier to see once you have watched a domain claim it.
-
-## Required models and artefacts
-
-- Governed channel, identity, communication, document, workflow and case records
-- Interaction, authority, security, privacy and resilience traces
-- Scenario trace for `HB-SCN-18 Resolve a Customer Complaint and Redress Case`
-
-## Worked examples
-
-- Horizon Bank complaint and redress scenario across assisted and digital channels
-
-## Source requirements
-
-Identity, accessibility, security, resilience and BIAN claims use official primary sources. The chapter does not claim a legal conformance level or control applicability for an unspecified jurisdiction.
+This chapter explains the shared capabilities through which customers and colleagues interact with a full-service bank. The chapter separates channels, identity, entitlement, communications, documents, workflow, rules and case management, then shows how they support product domains without taking over product authority.
 
 ## The question this architecture answers
 
@@ -257,6 +228,11 @@ Use a journey map for experience across channels, a Business Process Model and N
 - Logging credentials or sensitive case content for convenience.
 - Claiming BIAN alignment from similar application names.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a shared service that became everybody's dependency and nobody's priority.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Channels and shared services provide interaction, coordination and evidence capabilities across the bank. Horizon Bank separates channel applications, identity, entitlement, consent, communications, content, workflow, rules and case management because each has a different question and authority. Shared platforms support product journeys without taking over product decisions. Security, accessibility, privacy and resilience are built into the relationships and lifecycles, not added as labels.
@@ -283,7 +259,6 @@ A strong answer uses a channel such as `HB-APP-006` or `HB-APP-004`, verifies id
 ## Review checklist
 
 - [ ] Each channel has a stated audience, trust boundary and authority limit.
-- [ ] Identity, entitlement, consent, mandate and approval are separate.
 - [ ] Product truth remains in product applications.
 - [ ] Communication request and delivery state are both modelled.
 - [ ] Documents have version, classification, retention and integrity evidence.
@@ -300,7 +275,3 @@ A strong answer uses a channel such as `HB-APP-006` or `HB-APP-004`, verifies id
 - [NIST-CSF-2.0]
 - [BCBS-OPERATIONAL-RESILIENCE-2021]
 - [BIAN-SERVICE-LANDSCAPE-14-PV45-48]
-
-## Deferred work
-
-No diagram source is created in this pass. Horizon Bank still needs approved channel journey variants, accessibility conformance decisions, communications-policy rules, case taxonomies, specialist access models, platform tenant boundaries, delivery-provider inventory, verified BIAN candidates and owner-approved resilience objectives.

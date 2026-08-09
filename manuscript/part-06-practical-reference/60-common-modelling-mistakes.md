@@ -9,37 +9,11 @@ last_updated: "2026-08-06"
 
 # 60. Common Modelling Mistakes
 
-## Chapter purpose
+*Assumes Chapters 57, 58, 59, 61, 62 and 63.*
 
-Turn vague discomfort with a diagram into a named defect, a stated harm and the smallest change that removes it.
+This chapter turns vague discomfort with a diagram into a named defect, a stated harm and the smallest change that removes it.
 
 Each mistake follows one shape: what it looks like on the page, the honest reason competent people produce it, the decision it damages, the smallest fix, a check a reviewer can run in under a minute, and the case where the apparently wrong thing is right. That last item matters, because a rule with no stated exception is dogma, and practitioners discard dogma the first time reality contradicts it.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- name nine recurring defects precisely enough to raise them without sounding subjective;
-- express each defect as a decision that becomes wrong, not as an appearance problem;
-- apply a one-minute detection test to a diagram you have never seen;
-- state the smallest correction, so a review produces an edit rather than a redraw; and
-- recognise when each defect is acceptable, and triage a diagram into a defect register.
-
-## Prerequisites and dependencies
-
-Chapter 57, *How to Choose the Right Diagram*, and Chapter 58, *Minimum Diagram Sets*, cover which diagram to draw at all. Chapter 59, *Diagram Quality Guidelines*, sets the positive standard for one diagram; this chapter is its diagnostic companion. Chapter 61, *Modelling Tools and Diagrams as Code*, treats the last defect here, Chapter 62, *Architecture Review Checklists*, embeds these checks in governed review, and Chapter 63, *Building and Maintaining an Architecture Repository*, addresses the ownership problem behind stale diagrams.
-
-## Required models and artefacts
-
-This reference chapter produces no new diagram. It uses four author instruments: a defect description per mistake, a fast triage table, a defect register, and a review checklist.
-
-## Worked examples
-
-The worked review uses a Horizon Bank retail payment view drawn from the bank's application and interface catalogues. The exercise uses the Simple Online Store. Both are deliberately flawed, because a corrected diagram teaches the standard but not the diagnosis.
-
-## Source requirements
-
-Claims about what a notation requires come from primary sources: the Object Management Group for UML and BPMN, official C4 documentation, The Open Group for ArchiMate, the World Wide Web Consortium for accessibility, and ISO/IEC/IEEE 42010 for architecture-description vocabulary. The detection tests, triage table and severity judgements are author guidance.
 
 ## Everything-on-one-page
 
@@ -212,6 +186,11 @@ Read the symptom column first, because a symptom is what a reviewer actually not
 | No date, owner or version | Stale diagram | Find the date and owner in ten seconds | Add a title block, or delete the diagram |
 | Every metamodel field populated | Tool-driven modelling | Ask what would be here without the tool | Curate one named view per question |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: the mistake in this catalogue you have made yourself.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - A defect is worth raising only if you can name the decision it damages. "It looks cluttered" is not a finding; "a reader cannot tell which system owns the customer record, so two teams both build it" is.
@@ -241,7 +220,6 @@ The suggested answer to the final question is the protocol and authority pair on
 - [ ] Integration lines state interaction style, contract reference and failure behaviour, or the viewpoint excludes technology.
 - [ ] Colour is either meaningless house style or accompanied by a key and a redundant cue.
 - [ ] Each shared information item names one authority, with other holders marked derived or the split qualified.
-- [ ] The diagram carries title, owner, date, version and status, or is an explicitly dated frozen baseline.
 - [ ] Generated content has been curated into a view that answers one question.
 - [ ] A reader who was not in the room can run the one-minute checks and reach the same findings.
 - [ ] Every finding names the decision it damages and proposes the smallest fix.

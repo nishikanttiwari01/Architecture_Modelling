@@ -9,40 +9,9 @@ last_updated: "2026-07-11"
 
 # 22. Modelling Transformation and Migration
 
-## Chapter purpose
+*Assumes Chapters 7, 13, 21, 23 and 30.*
 
-Help readers choose and combine views that explain where an architecture is now, where it might go, which intermediate states are viable, and what dependencies, risks and evidence influence the route.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish current, transition and target architecture states;
-- select views for gaps, roadmaps, dependencies, migration waves, cutover, decommissioning, benefits and risks;
-- show uncertainty without presenting an architecture roadmap as a guaranteed delivery commitment;
-- connect change items to owners, evidence and review points; and
-- review a coherent transformation model set for the Simple Online Store or Horizon Bank.
-
-## Prerequisites and dependencies
-
-- Chapter 7: ArchiMate introduces implementation and migration concepts.
-- Chapter 13: Other Useful Modelling Approaches introduces roadmaps, landscapes and heat maps.
-- Chapter 21: Modelling Security Architecture precedes this chapter.
-- Chapter 23: Modelling Decisions and Business Rules follows this chapter.
-- Chapter 30: Change and Migration will apply these views during the architecture lifecycle.
-
-## Required models and artefacts
-
-- `FIG-22-01`: Choosing the Right Transformation and Migration View, specification, PlantUML source, Scalable Vector Graphics (SVG) export and Portable Network Graphics (PNG) review preview completed.
-
-## Worked examples
-
-- Horizon Bank payment modernisation model set.
-- Simple Online Store fulfilment migration exercise.
-
-## Source requirements
-
-The chapter reuses the registered ArchiMate 4 source for formal implementation and migration concepts. The focused source note under `research/transformation/` records the practical interpretation used here. Roadmaps, dependency maps, wave plans, cutover views and benefit maps are presented as architecture viewpoints or local planning conventions unless a named notation is stated.
+This chapter helps you choose and combine views that explain where an architecture is now, where it might go, which intermediate states are viable, and what dependencies, risks and evidence influence the route.
 
 ## Start with the change question
 
@@ -214,6 +183,11 @@ Connect changes to measurable outcomes cautiously, with baselines, sources, owne
 
 Use linked views with stable identifiers. Keep business outcomes, application change, data movement and infrastructure detail separate unless the decision requires their relationship.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a target architecture that was never reached, and what the intermediate states actually looked like.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Start with the state, movement, constraint or outcome question.
@@ -253,7 +227,6 @@ Review whether the answer states authority for delivery status, labels assumptio
 - [ ] Cutover, fallback, reconciliation and decommission evidence are addressed where relevant.
 - [ ] Benefits and risks link to owners, baselines, measures and evidence.
 - [ ] The worked example and exercise use stable repository names and are materially different.
-- [ ] Required sources, diagram assets and reviews are registered.
 
 ## References and further reading
 

@@ -9,41 +9,9 @@ last_updated: "2026-07-11"
 
 # 24. Discovery and Problem Definition
 
-## Chapter purpose
+*Assumes Chapters 2, 14, 23 and 25.*
 
-Use models to establish why change may be needed, whose concerns matter, what exists now, where the problem lies and what evidence is still missing. Discovery reduces uncertainty before a team commits to detailed requirements or a solution.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- frame an architecture problem without assuming its solution;
-- identify stakeholders, concerns, scope, constraints and assumptions;
-- select focused current-state, capability and process discovery models;
-- assemble a proportionate discovery model set and evidence pack; and
-- judge whether the work is ready to proceed, needs another discovery loop or should stop.
-
-## Prerequisites and dependencies
-
-- Chapter 2 explains stakeholders, concerns, views and viewpoints.
-- Chapters 14 to 23 explain how to select models for particular architecture needs.
-- Chapter 23 separates policy, business rules and decisions.
-- Chapter 25 follows with requirements and analysis.
-
-Discovery can revisit earlier work at any point. These chapters describe a useful lifecycle, not one mandatory linear method.
-
-## Required models and artefacts
-
-- `FIG-24-01`: Discovery Evidence and Recommended Model Set, specification, PlantUML source, Scalable Vector Graphics (SVG) export and Portable Network Graphics (PNG) review preview completed.
-
-## Worked examples
-
-- Simple Online Store checkout-delay discovery.
-- Horizon Bank customer-onboarding discovery.
-
-## Source requirements
-
-This chapter uses ISO/IEC/IEEE 42010:2022 for architecture-description concepts, official C4 guidance for system context, The Open Group business-capability guidance, and Object Management Group (OMG) Business Process Model and Notation (BPMN) 2.0.2 for process terminology. The recommended discovery pack and gate are author guidance, not requirements imposed by those sources.
+This chapter shows how to use models to establish why change may be needed, whose concerns matter, what exists now, where the problem lies and what evidence is still missing. Discovery reduces uncertainty before a team commits to detailed requirements or a solution.
 
 ## What discovery is
 
@@ -59,13 +27,13 @@ A problem statement answers: **what undesirable situation occurs, who experience
 
 > [Stakeholder] experiences [observable problem] in [context], causing [measurable consequence], as shown by [evidence].
 
-For the Simple Online Store: “Customers using checkout experience delayed order confirmation during peak periods, increasing abandonment and support contacts, as shown by checkout timing and support-case data.” This does not prescribe a queue, cache or new service.
+For the Simple Online Store: "Customers using checkout experience delayed order confirmation during peak periods, increasing abandonment and support contacts, as shown by checkout timing and support-case data." This does not prescribe a queue, cache or new service.
 
 Add the desired outcome, scope and measures separately. An outcome might be faster, dependable confirmation without duplicate orders. Measures might include confirmation time, abandonment rate and duplicate-order incidents. A target needs an owner, baseline and measurement method before it can become a credible requirement.
 
 A motivation view can connect stakeholders, drivers, assessments, goals, outcomes, principles and requirements. It helps when people disagree about why change matters. It should not become a decorative web of vague ambitions.
 
-Avoid solution-shaped framing such as “the problem is that we do not have microservices”. That is an option disguised as evidence. Also distinguish symptoms from causes. Slow confirmation is observable. A database bottleneck is a hypothesis until evidence supports it.
+Avoid solution-shaped framing such as "the problem is that we do not have microservices". That is an option disguised as evidence. Also distinguish symptoms from causes. Slow confirmation is observable. A database bottleneck is a hypothesis until evidence supports it.
 
 ## Stakeholder map
 
@@ -88,13 +56,13 @@ A current-state context view answers: **what is inside the investigation boundar
 
 Keep the view wide and simple. Show major actors and systems, labelled relationships and the boundary under investigation. Add an application landscape only when several systems and owners must be compared. Add a data-flow or trust-boundary view only when information movement or security is the question.
 
-“Current state” means evidenced state within a stated scope, not every historical component in the organisation. Validate it with system owners, logs, operational records and people doing the work. Mark unknown ownership, uncertain interfaces and contradictory evidence as open questions rather than inventing precision.
+"Current state" means evidenced state within a stated scope, not every historical component in the organisation. Validate it with system owners, logs, operational records and people doing the work. Mark unknown ownership, uncertain interfaces and contradictory evidence as open questions rather than inventing precision.
 
 ## Capability assessment
 
 A business capability describes what an organisation is able to do. A capability map answers: **which abilities are relevant to the outcome, and where is there pain, risk or a gap?** The Open Group guidance treats capabilities as useful building blocks for business architecture [OPEN-GROUP-BIZARCH-GUIDES-2022].
 
-Assess only the relevant slice. State the rating dimension, scale, date, evidence and owner. “Red” is meaningless unless it says whether the concern is maturity, performance, cost, risk or strategic importance. Do not infer that a weak capability automatically requires a new application. Capability assessment identifies where to investigate or invest, not the implementation answer.
+Assess only the relevant slice. State the rating dimension, scale, date, evidence and owner. "Red" is meaningless unless it says whether the concern is maturity, performance, cost, risk or strategic importance. Do not infer that a weak capability automatically requires a new application. Capability assessment identifies where to investigate or invest, not the implementation answer.
 
 ## Business process discovery
 
@@ -108,7 +76,7 @@ EventStorming can help domain experts and delivery roles discover events, comman
 
 A **constraint** limits acceptable choices. An **assumption** is treated as true for now but needs confirmation. A **dependency** is something outside the immediate control of the work that affects progress or outcome. Record each with an identifier, owner, source, effect, review date and status.
 
-Examples include a regulatory deadline, an immovable external interface, assumed peak demand and dependency on a vendor release. Separate genuine constraints from preferences. “We always use product X” may be a principle or local convention, not an unavoidable limit.
+Examples include a regulatory deadline, an immovable external interface, assumed peak demand and dependency on a vendor release. Separate genuine constraints from preferences. "We always use product X" may be a principle or local convention, not an unavoidable limit.
 
 An assumption log is active work, not a parking place. Link important assumptions to affected models and decisions. Test high-impact, low-confidence assumptions early. If an assumption fails, update the problem, boundary or options.
 
@@ -148,7 +116,7 @@ Accessibility text: A top-to-bottom portrait flow starts with problem and eviden
 
 ## Worked example: Horizon Bank customer onboarding
 
-Horizon Bank sees slow and inconsistent retail customer onboarding. The initial request is “replace the onboarding platform”. The discovery team reframes it: retail customers and onboarding staff experience repeated information requests and unpredictable completion times, contributing to abandonment and manual follow-up. Journey data, case samples, complaints and operational queues are the evidence to test.
+Horizon Bank sees slow and inconsistent retail customer onboarding. The initial request is "replace the onboarding platform". The discovery team reframes it: retail customers and onboarding staff experience repeated information requests and unpredictable completion times, contributing to abandonment and manual follow-up. Journey data, case samples, complaints and operational queues are the evidence to test.
 
 The stakeholder map includes Retail Customer, Onboarding Analyst, Customer Support Agent, Compliance Officer, Financial Crime Operations Analyst, product owner, data owner, platform owner and risk reviewer. The team records concerns, decision authority and gaps in representation.
 
@@ -187,6 +155,11 @@ A gate can pass with documented uncertainty when the next activity is designed t
 - Treating the discovery gate as proof that the problem or solution is certain.
 - Assuming discovery finishes permanently when requirements or design begins.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a discovery that found the stated problem was not the real one.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Discovery turns an initial request into a reviewable problem, boundary and evidence base.
@@ -212,8 +185,6 @@ Suggested answer: begin with customers experiencing delayed confirmation, suppor
 - [ ] The examples use repository actors, capabilities and systems consistently.
 - [ ] Recommendations are distinguished from standards requirements.
 - [ ] Common mistakes are concrete and actionable.
-- [ ] Required sources and diagrams are registered.
-- [ ] Terminology, links, structure, diagrams and word count pass repository checks.
 
 ## References and further reading
 

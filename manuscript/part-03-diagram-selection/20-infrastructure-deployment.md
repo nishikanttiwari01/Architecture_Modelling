@@ -9,56 +9,10 @@ last_updated: "2026-07-11"
 
 # 20. Modelling Infrastructure and Deployment
 
-## Chapter purpose
+*Assumes Chapters 11, 19 and 21.*
 
-Help readers select and combine views for runtime placement, network topology, cloud
+This chapter helps you select and combine views for runtime placement, network topology, cloud
 services, Kubernetes, environments, availability, recovery and operational ownership.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- explain what each infrastructure and deployment view answers in plain language;
-- distinguish logical runtime placement from physical implementation detail;
-- select an appropriate view for cloud, network, Kubernetes, environment, availability,
-  recovery or ownership questions;
-- combine focused views without mixing application, process, security and infrastructure
-  concerns unnecessarily; and
-- review infrastructure and deployment models critically using the Simple Online Store
-  and Horizon Bank examples.
-
-## Prerequisites and dependencies
-
-- Chapter 11: Infrastructure and Deployment Modelling
-- Chapter 19: Modelling Data Architecture
-- Chapter 21: Modelling Security Architecture follows this chapter and adds trust,
-  threat and control concerns.
-
-## Required models and artefacts
-
-- `FIG-20-01`: Choosing the Right Infrastructure and Deployment View, specification,
-  PlantUML source and Scalable Vector Graphics (SVG) export completed and reviewed.
-
-## Worked examples
-
-- Simple Online Store production readiness.
-- Horizon Bank payment recovery design.
-
-## Source requirements
-
-- The Object Management Group (OMG) source `[OMG-UML]` supports Unified Modeling
-  Language (UML) deployment terminology.
-- `[C4-OFFICIAL]` supports C4 deployment-diagram framing.
-- National Institute of Standards and Technology (NIST) Special Publication 800-145,
-  recorded as `[NIST-SP-800-145]`, supports cloud service and deployment-model
-  terminology.
-- `[KUBERNETES-DOCS-2026]` supports Kubernetes object terminology.
-- Amazon Web Services (AWS) guidance, recorded as `[AWS-WA-RELIABILITY-2026]`, supports
-  cloud reliability concerns and is used as vendor-specific guidance rather than a
-  universal standard.
-- `[NIST-SP-800-34R1]` is historical official guidance used informatively for recovery
-  terminology and planning.
-- `[OPENTELEMETRY-DOCS-2026]` supports observability terminology.
 
 ## Start with the operational question
 
@@ -372,6 +326,11 @@ cross-cutting dependency is the stated purpose.
 | Recovery view | How is service restored? | Objectives without owners or procedures |
 | Ownership or observability view | Who knows, acts and escalates? | Dashboards without action |
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a deployment view that was accurate for one week.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - Start with the operational question, audience, boundary and abstraction level.
@@ -427,20 +386,11 @@ connections, and assigns action to a role.
       explicit where relevant.
 - [ ] Process, data, software, security and infrastructure concerns are not mixed without
       a stated reason.
-- [ ] Required sources and diagrams are registered or explicitly deferred.
-- [ ] Terminology, link, diagram-register and word-count checks pass.
 
 ## References and further reading
 
-Chapter source notes are maintained under `research/infrastructure/` and registered in
-`SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md),
-is the intended publication location for the final source-key index once completed.
-
-- `[OMG-UML]`: Object Management Group, UML specification, version 2.5.1.
-- `[C4-OFFICIAL]`: official C4 model documentation.
 - `[NIST-SP-800-145]`: NIST definition of cloud computing.
 - `[KUBERNETES-DOCS-2026]`: Kubernetes official documentation.
 - `[AWS-WA-RELIABILITY-2026]`: AWS Well-Architected Reliability Pillar.
 - `[NIST-SP-800-34R1]`: historical NIST contingency-planning guidance.
 - `[OPENTELEMETRY-DOCS-2026]`: OpenTelemetry official documentation.
-- `[INFRA-DIAGRAM-TOOL-GUIDANCE-2026]`: infrastructure diagram tooling guidance.

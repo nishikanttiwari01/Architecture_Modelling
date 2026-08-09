@@ -9,38 +9,9 @@ last_updated: "2026-07-20"
 
 # 47. Risk, Compliance, Financial Crime, Fraud, Audit and Legal
 
-## Chapter purpose
+*Assumes Chapters 12, 36 and 37.*
 
-Show how to model oversight, control, investigation, assurance and legal responsibilities without collapsing them into one `risk system`. The chapter separates enterprise risk, compliance, financial crime, fraud, internal audit and legal work and traces their different authorities through Horizon Bank.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- distinguish business ownership of risk from independent oversight and independent assurance;
-- separate compliance obligations, customer financial-crime controls, sanctions screening, transaction monitoring, fraud and investigations;
-- model cases, alerts, decisions, disclosures, audit findings and legal matters as different governed records;
-- trace the applications, data, interfaces, controls and resilience supporting an investigation;
-- protect internal-audit independence while enabling controlled information exchange; and
-- avoid unsupported regulatory and BIAN claims.
-
-## Prerequisites and dependencies
-
-Risk and financial crime cut across every domain, so this chapter is best read after at least two of Chapters 37 to 46, whichever match your work. Chapter 36 supplies the control architecture and Chapter 12 supplies the security modelling vocabulary. The three-lines material assumes no prior audit background.
-
-## Required models and artefacts
-
-- Governed risk, compliance, financial-crime, fraud, audit and legal responsibility records
-- Application-authority, alert-to-case, evidence, control and resilience traces
-- Scenario trace for `HB-SCN-17 Investigate a Financial-Crime Alert`
-
-## Worked examples
-
-- Horizon Bank financial-crime investigation scenario
-
-## Source requirements
-
-Risk, financial-crime, assurance and BIAN claims use official primary sources. Jurisdiction-specific obligations and the fictional bank's design choices are not presented as universal requirements.
+This chapter shows how to model oversight, control, investigation, assurance and legal responsibilities without collapsing them into one `risk system`. The chapter separates enterprise risk, compliance, financial crime, fraud, internal audit and legal work and traces their different authorities through Horizon Bank.
 
 ## The question this architecture answers
 
@@ -277,6 +248,11 @@ Use a responsibility model to test independence, a process model to show escalat
 - Bypassing mandatory controls during disruption without an approved fallback.
 - Mapping applications to BIAN from similar names.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a false-positive rate somebody had to defend to a regulator.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Risk, compliance, financial crime, fraud, internal audit and legal share information but have different purposes and authority. Horizon Bank separates their domains, capabilities, processes, applications and sources of record. Alert and case semantics, independent assurance, source lineage, access and resilience make the design reviewable. Jurisdictional obligations and BIAN candidates remain explicit verification work.
@@ -322,7 +298,3 @@ A strong answer retains the card decision in `HB-APP-043`, the monitoring alert 
 - [IIA-THREE-LINES-CURRENT]
 - [BCBS-OPERATIONAL-RESILIENCE-2021]
 - [BIAN-SERVICE-LANDSCAPE-14-PV45-48]
-
-## Deferred work
-
-No diagram source is created in this pass. Horizon Bank still needs jurisdiction-specific obligation and disclosure catalogues, approved risk taxonomy and appetite measures, model inventory, specialist access rules, detailed degraded-control procedures, verified BIAN candidates and owner-approved resilience objectives.

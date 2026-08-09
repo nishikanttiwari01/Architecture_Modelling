@@ -9,34 +9,9 @@ last_updated: "2026-08-06"
 
 # 59. Diagram Quality Guidelines
 
-## Chapter purpose
+*Assumes Chapters 57, 58 and 61.*
 
-Replace "this diagram looks fine" with a judgement that can be reproduced, disputed and repeated after a change. This chapter turns nine familiar pieces of diagram advice into rules with a threshold and a measurement, or, where no measurement exists, a named reviewer question.
-
-## Reader outcomes
-
-By the end of this chapter, you should be able to:
-
-- state the rule behind each common diagram complaint in a form a reviewer can check;
-- separate what can be measured from what needs judgement, and record both honestly;
-- apply the contrast, colour-redundancy and text-size rules that keep a figure usable in greyscale and for readers with colour vision deficiency; and
-- score a figure with a rubric, turn the score into a publish, revise or split decision, and write an equivalent standard for your own repository.
-
-## Prerequisites and dependencies
-
-Chapter 57, *How to Choose the Right Diagram*, and Chapter 58, *Minimum Diagram Sets*, decide which figures should exist. This chapter asks whether each figure is good enough to publish. Chapter 61, *Modelling Tools and Diagrams as Code*, supplies the toolchain that automates several checks below.
-
-## Required models and artefacts
-
-This chapter produces no figure. It produces four artefacts a team should hold instead: a written diagram standard with numeric thresholds, a legend convention, a review ledger with one row per figure, and an automated check that measures the exported file.
-
-## Worked examples
-
-The Simple Online Store supplies the small failures, using Web Application, API Application, Order Database, Notification Worker, Payment Provider System and Delivery Partner System. Horizon Bank supplies the realistic ones, using `HB-APP-033` Payment Initiation Service, `HB-APP-034` Payment Orchestration, `HB-APP-035` Payment Routing and Clearing, the interface `HB-INT-015`, the control `HB-CTRL-14` and `HB-EXT-003` Immediate Payment Network.
-
-## Source requirements
-
-Contrast and colour requirements come from the W3C Web Content Accessibility Guidelines 2.2, cited by success-criterion number and level. Prevalence figures come from the United States National Eye Institute and from Okabe and Ito. View and viewpoint vocabulary follows ISO/IEC/IEEE 42010, and notation conformance is referred to the Object Management Group, The Open Group and the official C4 documentation. The rubric and thresholds are author guidance.
+This chapter replaces "this diagram looks fine" with a judgement that can be reproduced, disputed and repeated after a change. This chapter turns nine familiar pieces of diagram advice into rules with a threshold and a measurement, or, where no measurement exists, a named reviewer question.
 
 ## One purpose per diagram
 
@@ -225,6 +200,11 @@ The ordering matters for cost. Gate 1 failures need the figure rethought; Gate 3
 
 To build the equivalent for your own repository, write the thresholds down first, then automate every check that reads geometry or arithmetic out of the exported file rather than the source.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: the labelling exercise in this chapter already hints at one; build outward from it.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Key takeaways
 
 - A quality rule without a threshold is a preference. Write the number down before the argument, not during it.
@@ -255,7 +235,6 @@ Review criteria: a strong answer scores 0 for legend, colour redundancy and prov
 - [ ] Every semantic role carries a non-colour cue, confirmed by a greyscale read-back.
 - [ ] Smallest placed text size is calculated for the page target and recorded as a number.
 - [ ] Every identifier validates against the governing catalogue, with one name form each.
-- [ ] Identifier, version, date, owner and state agree with the register, and exports regenerate identically from source.
 - [ ] The ledger separates measured from judged checks and gives a reason for every `Not assessed`.
 
 ## References and further reading

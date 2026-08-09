@@ -9,60 +9,10 @@ last_updated: "2026-07-08"
 
 # 18. Modelling Integration and Runtime Behaviour
 
-## Chapter purpose
+*Assumes Chapters 2, 4, 5 and 10.*
 
-Help beginner and practising architects choose the right view when the main concern is
+This chapter helps you choose the right view when the main concern is
 how systems exchange information and behave together at runtime.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- Explain why integration modelling needs more than one view.
-- Choose between integration context views, application programming interface (API)
-  interaction views, message-flow views, Unified Modeling Language (UML) sequence
-  diagrams, C4 dynamic views, event-flow views, data-flow views and interface
-  catalogues.
-- Distinguish synchronous request-response, asynchronous messaging, event publication,
-  queues, retries, timeout handling and later status updates.
-- Use the Simple Online Store and Horizon Bank examples to select useful integration
-  views.
-- Review integration and runtime behaviour models for ownership, direction, failure
-  behaviour, data responsibility and operational risk.
-
-## Prerequisites and dependencies
-
-Chapter 4 supplies sequence diagrams and Chapter 10 supplies the event vocabulary, and both earn their place here. Chapter 5 helps if you are working at container level. Integration is the subject where mixing abstraction levels does the most damage, so Chapter 2 is worth a second look.
-
-## Required models and artefacts
-
-This chapter uses one original selection-guide specification and one manuscript
-selection table:
-
-- FIG-18-01: Choosing the Right Integration and Runtime Behaviour View.
-- Integration and runtime behaviour view selection table.
-
-`FIG-18-01` is specified and registered, but source and SVG export are deferred until
-the author approves the diagram specification, as required by the repository diagram
-workflow.
-
-## Worked examples
-
-- Simple Online Store checkout, payment and delivery integration.
-- Horizon Bank payment submission, screening, posting, status update and event
-  publication.
-
-## Source requirements
-
-- `[OMG-UML]` supports UML sequence diagram terminology reused from Chapter 4.
-- `[C4-OFFICIAL]` supports C4 dynamic diagram terminology reused from Chapter 5.
-- `[OMG-BPMN]` supports BPMN message-flow terminology where business-process
-  collaboration is discussed.
-- `[CNCF-CLOUDEVENTS-1.0.2]` supports CloudEvents envelope terminology reused from
-  Chapter 10.
-- `[ASYNCAPI-3.1.0]` supports message-driven API contract terminology reused from
-  Chapter 10.
-- Existing source notes are sufficient for this chapter; no new source note is required.
 
 ## From interaction to integration behaviour
 
@@ -516,7 +466,11 @@ usually clearer.
   explicitly explains the combination.
 - [ ] The Simple Online Store and Horizon Bank examples use controlled names from the
   repository.
-- [ ] Source keys are registered and no unsupported standard wording is copied.
+
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: an integration that worked in every diagram and failed on timeouts.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
 
 ## Key takeaways
 
@@ -576,11 +530,6 @@ does not confuse immediate response with completed outcome; retry behaviour is t
 idempotency and reconciliation; and every important interface has an owner.
 
 ## References and further reading
-
-Chapter source notes are maintained in the repository under `research/uml/`,
-`research/c4/`, `research/bpmn/` and `research/domain-event/`, and registered in
-`SOURCE_REGISTER.md`. Appendix H, [Glossary and Source Notes](../appendices/appendix-h-glossary-sources.md),
-is the intended publication location for the final source-key index.
 
 - `[OMG-UML]`: Object Management Group, Unified Modeling Language specification,
   version 2.5.1.

@@ -9,38 +9,9 @@ last_updated: "2026-07-20"
 
 # 45. Treasury, Markets, Funding, Liquidity, ALM and Capital
 
-## Chapter purpose
+*Assumes Chapters 36, 41 and 46.*
 
-Show how to model the part of a full-service bank that manages funding, liquidity, market positions, balance-sheet structure and capital. The chapter separates business decisions from transaction execution, independent risk oversight, accounting and settlement, then traces those responsibilities through Horizon Bank's governed catalogues.
-
-## Reader outcomes
-
-By the end of this chapter, the reader should be able to:
-
-- explain funding, liquidity, markets, asset and liability management and capital in plain language;
-- distinguish treasury ownership from payments, finance and independent risk ownership;
-- model treasury decisions from governed positions, assumptions and limits through execution and evidence;
-- identify the applications, data authorities, interfaces, accounting events, controls and reconciliations needed for a credible treasury landscape;
-- trace a liquidity-shortfall scenario using exact Horizon Bank identifiers; and
-- recognise where a BIAN mapping is still unverified rather than inventing a Service Domain equivalence.
-
-## Prerequisites and dependencies
-
-Treasury sits between the domains, so this chapter assumes you have met the payments and settlement material in Chapter 41 and the accounting material in Chapter 46, at least in outline. Chapter 36 supplies the technology and control baseline. If you read only one of those first, make it Chapter 46, because the accounting consequence is what makes treasury modelling concrete.
-
-## Required models and artefacts
-
-- Governed treasury domain, capability, process, organisation and application records
-- Position, interface, accounting-event, reconciliation, control and resilience trace
-- Scenario trace for `HB-SCN-15 Manage a Treasury Liquidity Shortfall`
-
-## Worked examples
-
-- Horizon Bank treasury and liquidity-shortfall scenario
-
-## Source requirements
-
-Current treasury and BIAN claims use official primary sources. Horizon Bank structures are identified as an author model, and jurisdiction-specific thresholds remain deferred.
+This chapter shows how to model the part of a full-service bank that manages funding, liquidity, market positions, balance-sheet structure and capital. The chapter separates business decisions from transaction execution, independent risk oversight, accounting and settlement, then traces those responsibilities through Horizon Bank's governed catalogues.
 
 ## The question this architecture answers
 
@@ -233,6 +204,11 @@ Use a capability map to agree responsibilities, a process model to examine hand-
 - Claiming BIAN alignment without a versioned mapping record.
 - Publishing invented limits, capital ratios, RTOs or RPOs for the fictional bank.
 
+<!-- AUTHOR-VOICE: needed here, 60 to 150 words, first person, with a concrete
+     particular. Suggested hook: a position that looked flat in one system and not in another.
+     Anonymise the client, never the detail. Rule 12. Logged in
+     reviews/remediation/AUTHOR-INPUT-NEEDED.md. -->
+
 ## Chapter summary
 
 Treasury architecture connects decisions to positions, actions and evidence. Horizon Bank separates funding and liquidity, ALM and capital, markets and trading, and treasury operations while preserving interfaces to payments, finance and independent risk. Exact application, interface, accounting-event, reconciliation, control and resilience identifiers make the model testable. The remaining BIAN mapping is an explicit governance gap, not an invitation to guess.
@@ -275,7 +251,3 @@ A strong answer includes `HB-APP-036`, `HB-APP-054` and `HB-APP-056`; identifies
 - [BCBS-LIQUIDITY-RISK-2008]
 - [BCBS-IRRBB-2024]
 - [BIAN-SERVICE-LANDSCAPE-14-PV45-48]
-
-## Deferred work
-
-No diagram source is created in this pass. A future treasury position-and-control view requires an author-approved diagram specification. Horizon Bank still needs verified BIAN candidates, product coverage for markets activity, legal-entity decision rights, approved model inventory, market connectivity detail and owner-approved resilience objectives.
